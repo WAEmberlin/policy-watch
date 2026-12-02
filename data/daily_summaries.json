@@ -10487,5 +10487,389 @@
         }
       ]
     }
+  },
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "generated_at": "2026-12-02T22:06:42.252852+00:00",
+    "model": "phi-3:mini",
+    "prompt_version": "v1",
+    "summary": "60 legislative items recorded. U.S. Congress: 34 House bills and 26 Senate bills.",
+    "counts": {
+      "total": 60,
+      "kansas_house": 0,
+      "kansas_senate": 0,
+      "congress_house": 34,
+      "congress_senate": 26
+    },
+    "kansas": {
+      "house": [],
+      "senate": []
+    },
+    "congress": {
+      "house": [
+        {
+          "bill": "HR 3100",
+          "short_title": "To amend the National Child Protection Act of 1993 to ensure that businesses and organizations that work with vulnerable populations are able to request background checks for their contractors who work with those populations, as well as for individuals that the businesses or organizations license or certify to provide care for those populations.",
+          "action": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/3100"
+        },
+        {
+          "bill": "HR 2332",
+          "short_title": "SHARE Act of 2025",
+          "action": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2332"
+        },
+        {
+          "bill": "HR 1669",
+          "short_title": "To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.",
+          "action": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1669"
+        },
+        {
+          "bill": "HR 2347",
+          "short_title": "Survivor Justice Tax Prevention Act",
+          "action": "Motion to reconsider laid on the table Agreed to without objection.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347"
+        },
+        {
+          "bill": "HR 11142",
+          "short_title": "Stop Insider Trading Act",
+          "action": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11142"
+        },
+        {
+          "bill": "HR 973",
+          "short_title": "Setting Consumer Standards for Lithium-Ion Batteries Act",
+          "action": "Presented to President.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/973"
+        },
+        {
+          "bill": "HR 2478",
+          "short_title": "Financial Exploitation Prevention Act of 2025",
+          "action": "Presented to President.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2478"
+        },
+        {
+          "bill": "HR 5267",
+          "short_title": "American Franchise Act",
+          "action": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/5267"
+        },
+        {
+          "bill": "HR 3495",
+          "short_title": "Direct Seller and Real Estate Agent Harmonization Act",
+          "action": "Rules Committee Resolution H. Res. 1679 Reported to House. Rule provides for consideration of H.R. 11142, H.R. 3495 and H.R. 5267. The resolution provides for consideration of H.R. 11142, H.R. 3495, and H.R. 5267 under a closed rule. The resolution provides for one hour of debate and one motion to recommit on each bill.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/3495"
+        },
+        {
+          "bill": "HR 9503",
+          "short_title": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
+          "action": "Motion to reconsider laid on the table Agreed to without objection.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/9503"
+        },
+        {
+          "bill": "HR 2709",
+          "short_title": "Save Our Sequoias Act",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2709"
+        },
+        {
+          "bill": "HR 900",
+          "short_title": "Sinkhole Mapping Act of 2025",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/900"
+        },
+        {
+          "bill": "HR 1682",
+          "short_title": "Benefits that Endure for Lifetimes Of Service Act",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1682"
+        },
+        {
+          "bill": "HR 2317",
+          "short_title": "Northern Nevada Economic Development and Conservation Act of 2025",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2317"
+        },
+        {
+          "bill": "HR 1155",
+          "short_title": "Recovery of Stolen Checks Act",
+          "action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5896)",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1155"
+        },
+        {
+          "bill": "HR 185",
+          "short_title": "Responsible Legislating Act",
+          "action": "Received in the Senate.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        {
+          "bill": "HR 11183",
+          "short_title": "To require the Comptroller General of the United States report on the Acquisition Transformation Strategy of the Department of Defense, and for other purposes.",
+          "action": "Referred to the House Committee on Armed Services.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11183"
+        },
+        {
+          "bill": "HRES 1679",
+          "short_title": "Providing for consideration of the bill (H.R. 11142) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 3495) to amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents, and for other purposes; providing for consideration of the bill (H.R. 5267) to preserve the franchise business model; and for other purposes.",
+          "action": "POSTPONED PROCEEDINGS - At the conclusion of debate on H. Res. 1679, the Chair put the question on ordering the previous question and by voice vote, announced that the ayes had prevailed. Ms. Scanlon demanded the yeas and nays and the Chair postponed further proceedings until a time to be announced.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1679"
+        },
+        {
+          "bill": "HR 11173",
+          "short_title": "To authorize the VUGA Foundation, Inc. to establish a commemorative work in the District of Columbia and its environs, and for other purposes.",
+          "action": "Referred to the House Committee on Natural Resources.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11173"
+        },
+        {
+          "bill": "HR 11179",
+          "short_title": "To require State regulatory authorities to submit to the Energy Information Administration data and other relevant information on grid utilization, and for other purposes.",
+          "action": "Referred to the House Committee on Energy and Commerce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11179"
+        },
+        {
+          "bill": "HR 11182",
+          "short_title": "To amend the Internal Revenue Code of 1986 to make permanent the temporary special allowance for qualified production property.",
+          "action": "Referred to the House Committee on Ways and Means.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11182"
+        },
+        {
+          "bill": "HRES 1680",
+          "short_title": "Electing a Member to certain standing committees of the House of Representatives.",
+          "action": "Motion to reconsider laid on the table Agreed to without objection.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1680"
+        },
+        {
+          "bill": "HRES 1681",
+          "short_title": "Commemorating and supporting the goals of World AIDS Day.",
+          "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1681"
+        },
+        {
+          "bill": "HR 11172",
+          "short_title": "To require a study on the cost, production, and procurement of fire apparatus in the United States, and for other purposes.",
+          "action": "Referred to the House Committee on Science, Space, and Technology.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11172"
+        },
+        {
+          "bill": "HR 11174",
+          "short_title": "To prohibit lobbyists from investing in publicly traded companies represented by the lobbyist, and for other purposes.",
+          "action": "Referred to the House Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11174"
+        },
+        {
+          "bill": "HRES 1682",
+          "short_title": "Commemorating the 85th anniversary of the Civil Air Patrol.",
+          "action": "Referred to the House Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1682"
+        },
+        {
+          "bill": "HRES 1678",
+          "short_title": "Providing for consideration of the Senate amendment to the bill (H.R. 2347) to amend the Internal Revenue Code of 1986 to exclude from gross income any damages, other than punitive damages, received on account of any sexual acts or sexual contact.",
+          "action": "Motion to reconsider laid on the table Agreed to without objection.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1678"
+        },
+        {
+          "bill": "HR 11178",
+          "short_title": "To amend the Internal Revenue Code of 1986 to expand the advanced manufacturing production credit to include transformer components and electrical steel.",
+          "action": "Referred to the House Committee on Ways and Means.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11178"
+        },
+        {
+          "bill": "HR 11171",
+          "short_title": "To preserve the designation of John Wayne Airport in Orange County, California, modify the location identifiers of such airport, and for other purposes.",
+          "action": "Referred to the House Committee on Transportation and Infrastructure.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11171"
+        },
+        {
+          "bill": "HR 11175",
+          "short_title": "To establish within the Department of Energy an Office of Data Center Responsibility, and for other purposes.",
+          "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11175"
+        },
+        {
+          "bill": "HR 11181",
+          "short_title": "To increase language access to behavioral health services at eligible health centers, and for other purposes.",
+          "action": "Referred to the House Committee on Energy and Commerce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11181"
+        },
+        {
+          "bill": "HR 11176",
+          "short_title": "To improve the safety of infant formula through testing of infant formula for microorganisms, and for other purposes.",
+          "action": "Referred to the House Committee on Energy and Commerce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11176"
+        },
+        {
+          "bill": "HR 11177",
+          "short_title": "To amend the Immigration and Nationality Act to modify certain notification requirements.",
+          "action": "Referred to the House Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11177"
+        },
+        {
+          "bill": "HR 11180",
+          "short_title": "To award a Congressional Gold Medal to Gertrudejane Holliday Stone, in recognition of her contributions to the Nation.",
+          "action": "Referred to the House Committee on Financial Services.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11180"
+        }
+      ],
+      "senate": [
+        {
+          "bill": "S 5823",
+          "short_title": "A bill to improve safety for correctional officers, improve information sharing concerning organized retail crime, criminalize acts extorting children, and appropriately permit the scheduling of xylazine.",
+          "action": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 744.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5823"
+        },
+        {
+          "bill": "S 4489",
+          "short_title": "Dry-Redwater Regional Water Authorization Act",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4489"
+        },
+        {
+          "bill": "S 4103",
+          "short_title": "Save Our Sequoias Act",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4103"
+        },
+        {
+          "bill": "S 3467",
+          "short_title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+          "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 742.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3467"
+        },
+        {
+          "bill": "S 2644",
+          "short_title": "Camden National Battlefield Park Study Act",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2644"
+        },
+        {
+          "bill": "S 5289",
+          "short_title": "Right to Worship Act",
+          "action": "Committee on the Judiciary. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5289"
+        },
+        {
+          "bill": "S 5239",
+          "short_title": "American Glove Act of 2026",
+          "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 743.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239"
+        },
+        {
+          "bill": "S 4600",
+          "short_title": "South China Sea Strategy Act of 2026",
+          "action": "Passed Senate with an amendment by Voice Vote. (text of amendment in the nature of a substitute: CR S5897)",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4600"
+        },
+        {
+          "bill": "S 3542",
+          "short_title": "Upper Raritan River Watershed Wild and Scenic River Study Act of 2025",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3542"
+        },
+        {
+          "bill": "S 3501",
+          "short_title": "Calumet National Heritage Area Act",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3501"
+        },
+        {
+          "bill": "S 4767",
+          "short_title": "Renewing the African American Civil Rights Network Act",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4767"
+        },
+        {
+          "bill": "S 4595",
+          "short_title": "Mullica River Watershed Wild and Scenic River Study Act of 2026",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4595"
+        },
+        {
+          "bill": "S 2807",
+          "short_title": "RESPECT Act of 2025",
+          "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 741.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2807"
+        },
+        {
+          "bill": "S 2968",
+          "short_title": "Outdoor Americans with Disabilities Act",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2968"
+        },
+        {
+          "bill": "S 791",
+          "short_title": "Justice Thurgood Marshall National Historic Site Establishment Act of 2025",
+          "action": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/791"
+        },
+        {
+          "bill": "SRES 975",
+          "short_title": "A resolution recognizing and supporting individuals born with congenital disabilities or malformations due to thalidomide exposure.",
+          "action": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S5891)",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/975"
+        },
+        {
+          "bill": "S 5832",
+          "short_title": "A bill to reform the financing of Senate elections, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Finance. (Sponsor introductory remarks on measure: CR S5884-5885; text: CR S5885-5891)",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5832"
+        },
+        {
+          "bill": "S 5836",
+          "short_title": "A bill to amend the Federal Insecticide, Fungicide, and Rodenticide Act to reduce dependence on biotechnology from foreign countries of concern and prioritize the development of biotechnology in the United States, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5836"
+        },
+        {
+          "bill": "SRES 978",
+          "short_title": "A resolution commemorating and supporting the goals of World AIDS Day.",
+          "action": "Referred to the Committee on Foreign Relations. (text: CR S5892-5893)",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/978"
+        },
+        {
+          "bill": "S 5833",
+          "short_title": "A bill to require employers to provide for fair attendance policies for employees, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5833"
+        },
+        {
+          "bill": "SRES 979",
+          "short_title": "An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+          "action": "Placed on Senate Executive Calendar under Over, Under the Rule. Calendar No. 7.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/979"
+        },
+        {
+          "bill": "SRES 977",
+          "short_title": "A resolution recognizing the 85th anniversary of the Civil Air Patrol.",
+          "action": "Referred to the Committee on the Judiciary. (text: CR S5892)",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/977"
+        },
+        {
+          "bill": "S 5834",
+          "short_title": "A bill to amend the Public Health Service Act to require the Secretary of Health and Human Services to award grants to support rural and Tribal public health workforce pipelines, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5834"
+        },
+        {
+          "bill": "SRES 976",
+          "short_title": "A resolution supporting the goals and ideals of Red Ribbon Week during the period of October 23 through October 31, 2026.",
+          "action": "Referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S5891)",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/976"
+        },
+        {
+          "bill": "S 5835",
+          "short_title": "A bill to require SelectUSA to coordinate with State-level economic development organizations to increase foreign direct investment in semiconductor-related manufacturing and production.",
+          "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5835"
+        },
+        {
+          "bill": "S 5831",
+          "short_title": "A bill to increase language access to behavioral health services at eligible health centers, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5831"
+        }
+      ]
+    }
   }
 }
