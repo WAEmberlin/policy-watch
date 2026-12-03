@@ -1,8 +1,8 @@
 {
-  "week_start": "2026-11-20T22:26:34.028249-06:00",
-  "week_end": "2026-11-27T22:26:34.028249-06:00",
+  "week_start": "2026-11-26T14:12:45.495554-06:00",
+  "week_end": "2026-12-03T14:12:45.495554-06:00",
   "item_counts": {
-    "federal": 39,
+    "federal": 183,
     "ks": 0,
     "co": 0,
     "az": 0,
@@ -11,17 +11,17 @@
     "ne": 0,
     "md": 0,
     "pa": 0,
-    "ma": 57,
+    "ma": 10,
     "wv": 0,
-    "tn": 3,
+    "tn": 8,
     "nc": 0,
-    "mo": 0,
-    "ia": 0,
+    "mo": 948,
+    "ia": 8,
     "ga": 0,
     "ky": 0,
-    "tx": 16,
+    "tx": 53,
     "ct": 0,
-    "va": 0
+    "va": 9
   },
   "sections": [
     {
@@ -29,35 +29,36 @@
       "label": "Congress / Federal",
       "recap_lines": [
         "Congress / Federal:",
-        "HR 2347: Survivor Justice Tax Prevention Act",
-        "   Message on Senate action sent to the House.",
-        "HR 2302: Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
-        "   Presented to President.",
-        "HR 10234: To require the Securities and Exchange Commission to create forms for non-variable registered annuities and life insurance products, and for other purposes.",
-        "   Placed on the Union Calendar, Calendar No. 790.",
-        "   Plus 4 healthcare, 3 education, 3 economic, 3 defense, 2 technology, 1 infrastructure bills, and 20 others."
+        "HR 5267: American Franchise Act",
+        "   Motion to reconsider laid on the table Agreed to without objection.",
+        "HR 9503: Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
+        "   Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+        "HR 2317: Northern Nevada Economic Development and Conservation Act of 2025",
+        "   Placed on Senate Legislative Calendar under General Orders. Calendar No. 746.",
+        "   Plus 3 immigration, 17 healthcare, 4 education, 23 economic, 3 defense, 15 environmental, 5 technology, 9 tax, 1 infrastructure bills, and 68 others.",
+        "32 hearings scheduled."
       ],
-      "item_count": 39,
+      "item_count": 183,
       "veterans_highlight": {
-        "summary": "HR 11155: To amend title 38, United States Code, to establish a presumption that sarcoidosis is a service-connected disease for certain...; HR 11156: To direct the Secretary of Veterans Affairs to seek to enter into an agreement with the National Academies of Sciences,...; HR 11162: Collaborative Combat Aircraft Sustainment and Readiness Assessment Act of 2026; plus 2 more",
+        "summary": "HR 11195: To amend the Department of Agriculture Reorganization Act of 1994 to provide for increased interagency coordination with Under...; HR 11183: To require the Comptroller General of the United States report on the Acquisition Transformation Strategy of the Department of...; S 5829: A bill to require the use by the Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography...; plus 5 more",
         "items": [
           {
             "type": "bill",
-            "title": "HR 11155: To amend title 38, United States Code, to establish a presumption that sarcoidosis is a service-connected disease for certain...",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11155"
+            "title": "HR 11195: To amend the Department of Agriculture Reorganization Act of 1994 to provide for increased interagency coordination with Under...",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11195"
           },
           {
             "type": "bill",
-            "title": "HR 11156: To direct the Secretary of Veterans Affairs to seek to enter into an agreement with the National Academies of Sciences,...",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11156"
+            "title": "HR 11183: To require the Comptroller General of the United States report on the Acquisition Transformation Strategy of the Department of...",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11183"
           },
           {
             "type": "bill",
-            "title": "HR 11162: Collaborative Combat Aircraft Sustainment and Readiness Assessment Act of 2026",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11162"
+            "title": "S 5829: A bill to require the use by the Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography...",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5829"
           }
         ],
-        "total_matches": 5
+        "total_matches": 8
       }
     },
     {
@@ -129,9 +130,9 @@
       "label": "Massachusetts",
       "recap_lines": [
         "Massachusetts:",
-        "   8 committee actions, 4 hearings, 4 votes."
+        "   3 votes."
       ],
-      "item_count": 57
+      "item_count": 10
     },
     {
       "id": "wv",
@@ -146,9 +147,9 @@
       "label": "Tennessee",
       "recap_lines": [
         "Tennessee:",
-        "   3 bills introduced."
+        "   8 bills introduced."
       ],
-      "item_count": 3
+      "item_count": 8
     },
     {
       "id": "nc",
@@ -162,17 +163,40 @@
       "id": "mo",
       "label": "Missouri",
       "recap_lines": [
-        "Missouri: No new activity this week."
+        "Missouri:",
+        "   947 bills introduced."
       ],
-      "item_count": 0
+      "item_count": 948,
+      "veterans_highlight": {
+        "summary": "SB 111: Modifies provisions relating to compensation for services rendered in veterans benefits matters; SB 393: Modifies provisions relating to alternative therapies for veterans and first responders; SB 260: Modifies provisions relating to compensation for assisting or advising in veteran benefits matters; plus 15 more",
+        "items": [
+          {
+            "type": "bill",
+            "title": "SB 111: Modifies provisions relating to compensation for services rendered in veterans benefits matters",
+            "url": "https://openstates.org/mo/bills/2027/SB111/"
+          },
+          {
+            "type": "bill",
+            "title": "SB 393: Modifies provisions relating to alternative therapies for veterans and first responders",
+            "url": "https://openstates.org/mo/bills/2027/SB393/"
+          },
+          {
+            "type": "bill",
+            "title": "SB 260: Modifies provisions relating to compensation for assisting or advising in veteran benefits matters",
+            "url": "https://openstates.org/mo/bills/2027/SB260/"
+          }
+        ],
+        "total_matches": 18
+      }
     },
     {
       "id": "ia",
       "label": "Iowa",
       "recap_lines": [
-        "Iowa: No new activity this week."
+        "Iowa:",
+        "   8 bills updated."
       ],
-      "item_count": 0
+      "item_count": 8
     },
     {
       "id": "ga",
@@ -195,9 +219,9 @@
       "label": "Texas",
       "recap_lines": [
         "Texas:",
-        "   1 committee actions."
+        "   1 committee actions, 2 votes."
       ],
-      "item_count": 16
+      "item_count": 53
     },
     {
       "id": "ct",
@@ -211,13 +235,14 @@
       "id": "va",
       "label": "Virginia",
       "recap_lines": [
-        "Virginia: No new activity this week."
+        "Virginia:",
+        "   1 bills introduced, 8 committee actions."
       ],
-      "item_count": 0
+      "item_count": 9
     }
   ],
-  "script": "PolicyWatch weekly overview for November 20 through November 27, 2026.\n\nCongress / Federal:\nHR 2347: Survivor Justice Tax Prevention Act\nVeterans & Military highlight: HR 11155: To amend title 38, United States Code, to establish a presumption that sarcoidosis is a service-connected disease for certain...; HR 11156: To direct the Secretary of Veterans Affairs to seek to enter into an....\n   Message on Senate action sent to the House.\nHR 2302: Shingle Springs Band of Miwok Indians Land Transfer Act of 2025\n   Presented to President.\nHR 10234: To require the Securities and Exchange Commission to create forms for non-variable registered annuities and life insurance products, and for other purposes.\n   Placed on the Union Calendar, Calendar No. 790.\n   Plus 4 healthcare, 3 education, 3 economic, 3 defense, 2 technology, 1 infrastructure bills, and 20 others.\n\nKansas: No new activity this week.\n\nColorado: No new activity this week.\n\nArizona: No new activity this week.\n\nUtah: No new activity this week.\n\nMaine: No new activity this week.\n\nNebraska: No new activity this week.\n\nMaryland: No new activity this week.\n\nPennsylvania: No new activity this week.\n\nMassachusetts:\n   8 committee actions, 4 hearings, 4 votes.\n\nWest Virginia: No new activity this week.\n\nTennessee:\n   3 bills introduced.\n\nNorth Carolina: No new activity this week.\n\nMissouri: No new activity this week.\n\nIowa: No new activity this week.\n\nGeorgia: No new activity this week.\n\nKentucky: No new activity this week.\n\nTexas:\n   1 committee actions.\n\nConnecticut: No new activity this week.\n\nVirginia: No new activity this week.\n\nExplore full details at PolicyWatch.",
-  "generated_at": "2026-11-27T22:26:34.028249-06:00",
+  "script": "PolicyWatch weekly overview for November 26 through December 03, 2026.\n\nCongress / Federal:\nHR 5267: American Franchise Act\nVeterans & Military highlight: HR 11195: To amend the Department of Agriculture Reorganization Act of 1994 to provide for increased interagency coordination with Under...; HR 11183: To require the Comptroller General of the United States report on....\n   Motion to reconsider laid on the table Agreed to without objection.\nHR 9503: Officer Leslie Coffelt U.S. Secret Service Police Act of 2026\n   Received in the Senate and Read twice and referred to the Committee on the Judiciary.\nHR 2317: Northern Nevada Economic Development and Conservation Act of 2025\n   Placed on Senate Legislative Calendar under General Orders. Calendar No. 746.\n   Plus 3 immigration, 17 healthcare, 4 education, 23 economic, 3 defense, 15 environmental, 5 technology, 9 tax, 1 infrastructure bills, and 68 others.\n32 hearings scheduled.\n\nKansas: No new activity this week.\n\nColorado: No new activity this week.\n\nArizona: No new activity this week.\n\nUtah: No new activity this week.\n\nMaine: No new activity this week.\n\nNebraska: No new activity this week.\n\nMaryland: No new activity this week.\n\nPennsylvania: No new activity this week.\n\nMassachusetts:\n   3 votes.\n\nWest Virginia: No new activity this week.\n\nTennessee:\n   8 bills introduced.\n\nNorth Carolina: No new activity this week.\n\nMissouri:\n   947 bills introduced.\nVeterans & Military highlight: SB 111: Modifies provisions relating to compensation for services rendered in veterans benefits matters; SB 393: Modifies provisions relating to alternative therapies for veterans and first responders; SB 260: Modifies....\n\nIowa:\n   8 bills updated.\n\nGeorgia: No new activity this week.\n\nKentucky: No new activity this week.\n\nTexas:\n   1 committee actions, 2 votes.\n\nConnecticut: No new activity this week.\n\nVirginia:\n   1 bills introduced, 8 committee actions.\n\nExplore full details at PolicyWatch.",
+  "generated_at": "2026-12-03T14:12:45.495554-06:00",
   "audio_available": false,
   "audio_file": null
 }
