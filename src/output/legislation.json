@@ -809,7 +809,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Energy and Commerce.",
     "latest_action_date": "2026-12-04T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Energy and Commerce.",
+        "actionDate": "2026-12-04",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Submitted in House",
+        "actionDate": "2026-12-04",
+        "type": "IntroReferral",
+        "actionCode": "1025"
+      },
+      {
+        "text": "Submitted in House",
+        "actionDate": "2026-12-04",
+        "type": "IntroReferral",
+        "actionCode": "1025"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Energy and Commerce.",
@@ -6692,11 +6711,11 @@
         "rollNumber": 311,
         "chamber": "House",
         "date": "2026-09-16",
-        "result": "Passed",
+        "result": "",
         "yeas": 214,
         "nays": 208,
-        "motion": "On Passage",
-        "tally_text": "Passed 214\u2013208"
+        "motion": "On passage Passed by the Yeas and Nays: 214 - 208 (Roll no. 311). (text: CR H5953)",
+        "tally_text": ""
       },
       {
         "rollNumber": 291,
