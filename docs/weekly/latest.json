@@ -1,27 +1,27 @@
 {
-  "week_start": "2026-11-26T14:12:45.495554-06:00",
-  "week_end": "2026-12-03T14:12:45.495554-06:00",
+  "week_start": "2026-12-01T16:56:34.458303-06:00",
+  "week_end": "2026-12-08T16:56:34.458303-06:00",
   "item_counts": {
-    "federal": 183,
+    "federal": 217,
     "ks": 0,
-    "co": 0,
+    "co": 1,
     "az": 0,
-    "ut": 0,
+    "ut": 1,
     "me": 0,
     "ne": 0,
     "md": 0,
     "pa": 0,
-    "ma": 10,
+    "ma": 0,
     "wv": 0,
-    "tn": 8,
+    "tn": 1,
     "nc": 0,
-    "mo": 948,
+    "mo": 9,
     "ia": 8,
     "ga": 0,
     "ky": 0,
-    "tx": 53,
+    "tx": 15,
     "ct": 0,
-    "va": 9
+    "va": 0
   },
   "sections": [
     {
@@ -29,36 +29,36 @@
       "label": "Congress / Federal",
       "recap_lines": [
         "Congress / Federal:",
-        "HR 5267: American Franchise Act",
-        "   Motion to reconsider laid on the table Agreed to without objection.",
-        "HR 9503: Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
-        "   Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-        "HR 2317: Northern Nevada Economic Development and Conservation Act of 2025",
-        "   Placed on Senate Legislative Calendar under General Orders. Calendar No. 746.",
-        "   Plus 3 immigration, 17 healthcare, 4 education, 23 economic, 3 defense, 15 environmental, 5 technology, 9 tax, 1 infrastructure bills, and 68 others.",
-        "32 hearings scheduled."
+        "SRES 979: An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
+        "   Resolution agreed to in Senate without amendment by Yea-Nay Vote. 51 - 43. Record Vote Number: 294.",
+        "S 5865: A bill to extend the authorization of the EB-5 Immigrant Investor Program, and for other purposes.",
+        "   Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 770.",
+        "S 4631: Expanding Whistleblower Protections for Contractors Act of 2026",
+        "   Message on House action received in Senate and at desk: House amendment to Senate bill.",
+        "   Plus 2 immigration, 23 healthcare, 7 education, 28 economic, 12 defense, 6 environmental, 6 technology, 12 tax, 3 infrastructure bills, and 97 others.",
+        "18 hearings scheduled."
       ],
-      "item_count": 183,
+      "item_count": 217,
       "veterans_highlight": {
-        "summary": "HR 11195: To amend the Department of Agriculture Reorganization Act of 1994 to provide for increased interagency coordination with Under...; HR 11183: To require the Comptroller General of the United States report on the Acquisition Transformation Strategy of the Department of...; S 5829: A bill to require the use by the Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography...; plus 5 more",
+        "summary": "SRES 988: A resolution celebrating the 200th anniversary of Jefferson Barracks in Missouri and recognizing its contributions to the...; HR 11240: To amend the Agricultural Marketing Act of 1946 to modify the definition of the term \"hemp\", and for other purposes.; HR 11230: To direct the Secretary of Defense to conduct a study on the feasibility and effectiveness of the use of routine neuroimaging...; plus 15 more",
         "items": [
           {
             "type": "bill",
-            "title": "HR 11195: To amend the Department of Agriculture Reorganization Act of 1994 to provide for increased interagency coordination with Under...",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11195"
+            "title": "SRES 988: A resolution celebrating the 200th anniversary of Jefferson Barracks in Missouri and recognizing its contributions to the...",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/988"
           },
           {
             "type": "bill",
-            "title": "HR 11183: To require the Comptroller General of the United States report on the Acquisition Transformation Strategy of the Department of...",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11183"
+            "title": "HR 11240: To amend the Agricultural Marketing Act of 1946 to modify the definition of the term \"hemp\", and for other purposes.",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11240"
           },
           {
             "type": "bill",
-            "title": "S 5829: A bill to require the use by the Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography...",
-            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5829"
+            "title": "HR 11230: To direct the Secretary of Defense to conduct a study on the feasibility and effectiveness of the use of routine neuroimaging...",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11230"
           }
         ],
-        "total_matches": 8
+        "total_matches": 18
       }
     },
     {
@@ -73,9 +73,10 @@
       "id": "co",
       "label": "Colorado",
       "recap_lines": [
-        "Colorado: No new activity this week."
+        "Colorado:",
+        "   1 hearings."
       ],
-      "item_count": 0
+      "item_count": 1
     },
     {
       "id": "az",
@@ -89,9 +90,10 @@
       "id": "ut",
       "label": "Utah",
       "recap_lines": [
-        "Utah: No new activity this week."
+        "Utah:",
+        "   1 hearings."
       ],
-      "item_count": 0
+      "item_count": 1
     },
     {
       "id": "me",
@@ -129,10 +131,9 @@
       "id": "ma",
       "label": "Massachusetts",
       "recap_lines": [
-        "Massachusetts:",
-        "   3 votes."
+        "Massachusetts: No new activity this week."
       ],
-      "item_count": 10
+      "item_count": 0
     },
     {
       "id": "wv",
@@ -147,9 +148,9 @@
       "label": "Tennessee",
       "recap_lines": [
         "Tennessee:",
-        "   8 bills introduced."
+        "   1 bills introduced."
       ],
-      "item_count": 8
+      "item_count": 1
     },
     {
       "id": "nc",
@@ -164,30 +165,9 @@
       "label": "Missouri",
       "recap_lines": [
         "Missouri:",
-        "   947 bills introduced."
+        "   8 bills introduced."
       ],
-      "item_count": 948,
-      "veterans_highlight": {
-        "summary": "SB 111: Modifies provisions relating to compensation for services rendered in veterans benefits matters; SB 393: Modifies provisions relating to alternative therapies for veterans and first responders; SB 260: Modifies provisions relating to compensation for assisting or advising in veteran benefits matters; plus 15 more",
-        "items": [
-          {
-            "type": "bill",
-            "title": "SB 111: Modifies provisions relating to compensation for services rendered in veterans benefits matters",
-            "url": "https://openstates.org/mo/bills/2027/SB111/"
-          },
-          {
-            "type": "bill",
-            "title": "SB 393: Modifies provisions relating to alternative therapies for veterans and first responders",
-            "url": "https://openstates.org/mo/bills/2027/SB393/"
-          },
-          {
-            "type": "bill",
-            "title": "SB 260: Modifies provisions relating to compensation for assisting or advising in veteran benefits matters",
-            "url": "https://openstates.org/mo/bills/2027/SB260/"
-          }
-        ],
-        "total_matches": 18
-      }
+      "item_count": 9
     },
     {
       "id": "ia",
@@ -219,9 +199,9 @@
       "label": "Texas",
       "recap_lines": [
         "Texas:",
-        "   1 committee actions, 2 votes."
+        "   15 bills updated."
       ],
-      "item_count": 53
+      "item_count": 15
     },
     {
       "id": "ct",
@@ -235,14 +215,13 @@
       "id": "va",
       "label": "Virginia",
       "recap_lines": [
-        "Virginia:",
-        "   1 bills introduced, 8 committee actions."
+        "Virginia: No new activity this week."
       ],
-      "item_count": 9
+      "item_count": 0
     }
   ],
-  "script": "PolicyWatch weekly overview for November 26 through December 03, 2026.\n\nCongress / Federal:\nHR 5267: American Franchise Act\nVeterans & Military highlight: HR 11195: To amend the Department of Agriculture Reorganization Act of 1994 to provide for increased interagency coordination with Under...; HR 11183: To require the Comptroller General of the United States report on....\n   Motion to reconsider laid on the table Agreed to without objection.\nHR 9503: Officer Leslie Coffelt U.S. Secret Service Police Act of 2026\n   Received in the Senate and Read twice and referred to the Committee on the Judiciary.\nHR 2317: Northern Nevada Economic Development and Conservation Act of 2025\n   Placed on Senate Legislative Calendar under General Orders. Calendar No. 746.\n   Plus 3 immigration, 17 healthcare, 4 education, 23 economic, 3 defense, 15 environmental, 5 technology, 9 tax, 1 infrastructure bills, and 68 others.\n32 hearings scheduled.\n\nKansas: No new activity this week.\n\nColorado: No new activity this week.\n\nArizona: No new activity this week.\n\nUtah: No new activity this week.\n\nMaine: No new activity this week.\n\nNebraska: No new activity this week.\n\nMaryland: No new activity this week.\n\nPennsylvania: No new activity this week.\n\nMassachusetts:\n   3 votes.\n\nWest Virginia: No new activity this week.\n\nTennessee:\n   8 bills introduced.\n\nNorth Carolina: No new activity this week.\n\nMissouri:\n   947 bills introduced.\nVeterans & Military highlight: SB 111: Modifies provisions relating to compensation for services rendered in veterans benefits matters; SB 393: Modifies provisions relating to alternative therapies for veterans and first responders; SB 260: Modifies....\n\nIowa:\n   8 bills updated.\n\nGeorgia: No new activity this week.\n\nKentucky: No new activity this week.\n\nTexas:\n   1 committee actions, 2 votes.\n\nConnecticut: No new activity this week.\n\nVirginia:\n   1 bills introduced, 8 committee actions.\n\nExplore full details at PolicyWatch.",
-  "generated_at": "2026-12-03T14:12:45.495554-06:00",
+  "script": "PolicyWatch weekly overview for December 01 through December 08, 2026.\n\nCongress / Federal:\nSRES 979: An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.\nVeterans & Military highlight: SRES 988: A resolution celebrating the 200th anniversary of Jefferson Barracks in Missouri and recognizing its contributions to the...; HR 11240: To amend the Agricultural Marketing Act of 1946 to modify the definition....\n   Resolution agreed to in Senate without amendment by Yea-Nay Vote. 51 - 43. Record Vote Number: 294.\nS 5865: A bill to extend the authorization of the EB-5 Immigrant Investor Program, and for other purposes.\n   Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 770.\nS 4631: Expanding Whistleblower Protections for Contractors Act of 2026\n   Message on House action received in Senate and at desk: House amendment to Senate bill.\n   Plus 2 immigration, 23 healthcare, 7 education, 28 economic, 12 defense, 6 environmental, 6 technology, 12 tax, 3 infrastructure bills, and 97 others.\n18 hearings scheduled.\n\nKansas: No new activity this week.\n\nColorado:\n   1 hearings.\n\nArizona: No new activity this week.\n\nUtah:\n   1 hearings.\n\nMaine: No new activity this week.\n\nNebraska: No new activity this week.\n\nMaryland: No new activity this week.\n\nPennsylvania: No new activity this week.\n\nMassachusetts: No new activity this week.\n\nWest Virginia: No new activity this week.\n\nTennessee:\n   1 bills introduced.\n\nNorth Carolina: No new activity this week.\n\nMissouri:\n   8 bills introduced.\n\nIowa:\n   8 bills updated.\n\nGeorgia: No new activity this week.\n\nKentucky: No new activity this week.\n\nTexas:\n   15 bills updated.\n\nConnecticut: No new activity this week.\n\nVirginia: No new activity this week.\n\nExplore full details at PolicyWatch.",
+  "generated_at": "2026-12-08T16:56:34.458303-06:00",
   "audio_available": false,
   "audio_file": null
 }
