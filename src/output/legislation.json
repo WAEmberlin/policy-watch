@@ -461,6 +461,25 @@
     "latest_action_date": "2026-12-07T00:00:00",
     "actions": [
       {
+        "text": "Held at the desk.",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "14:18:44",
+        "actionCode": "H15000"
+      },
+      {
+        "text": "Received in the House.",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "14:06:45",
+        "actionCode": "H14000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-08",
+        "type": "Floor"
+      },
+      {
         "text": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6013-6015)",
         "actionDate": "2026-12-07",
         "type": "Floor"
@@ -478,11 +497,6 @@
       },
       {
         "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6012-6015)",
-        "actionDate": "2026-12-07",
-        "type": "Floor"
-      },
-      {
-        "text": "The committee substitute withdrawn by Unanimous Consent.",
         "actionDate": "2026-12-07",
         "type": "Floor"
       },
@@ -708,6 +722,25 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Held at the desk.",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "14:18:37",
+        "actionCode": "H15000"
+      },
+      {
+        "text": "Received in the House.",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "14:06:44",
+        "actionCode": "H14000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-08",
+        "type": "Floor"
+      },
+      {
         "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6027-6028; text: CR S6027)",
         "actionDate": "2026-12-07",
         "type": "Floor"
@@ -836,6 +869,25 @@
     "sponsor_district": "",
     "cosponsors": [],
     "actions": [
+      {
+        "text": "Held at the desk.",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "14:18:29",
+        "actionCode": "H15000"
+      },
+      {
+        "text": "Received in the House.",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "14:06:42",
+        "actionCode": "H14000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-08",
+        "type": "Floor"
+      },
       {
         "text": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6026-6027)",
         "actionDate": "2026-12-07",
@@ -547760,5 +547812,57 @@
     "congress": 119,
     "official_title": "Reserved for the Speaker.",
     "short_title": "Reserved for the Speaker."
+  },
+  {
+    "bill_number": "11244",
+    "bill_type": "HR",
+    "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+    "summary": "",
+    "sponsor_name": "Rep. Rogers, Mike D. [R-AL-3]",
+    "sponsor_party": "R",
+    "sponsor_state": "AL",
+    "sponsor_district": 3,
+    "cosponsors": [],
+    "latest_action": "Referred to the Committee on Armed Services, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latest_action_date": "2026-12-08T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [
+      "Armed Forces and National Security"
+    ],
+    "status": "Referred to the Committee on Armed Services, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "votes": [],
+    "introduced_date": "2026-12-08T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
+    "published": "2026-12-08T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-09T23:46:25.494353+00:00"
+  },
+  {
+    "bill_number": "11245",
+    "bill_type": "HR",
+    "title": "Foreign Intelligence Accountability Act",
+    "summary": "",
+    "sponsor_name": "Rep. Crawford, Eric A. \"Rick\" [R-AR-1]",
+    "sponsor_party": "R",
+    "sponsor_state": "AR",
+    "sponsor_district": 1,
+    "cosponsors": [],
+    "latest_action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latest_action_date": "2026-12-08T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [
+      "Armed Forces and National Security"
+    ],
+    "status": "Referred to the Committee on the Judiciary, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "votes": [],
+    "introduced_date": "2026-12-08T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
+    "published": "2026-12-08T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-09T23:46:25.837759+00:00"
   }
 ]
