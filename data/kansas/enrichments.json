@@ -176,7 +176,7 @@
         "occurred_datetime": "2026-02-10T15:18:11",
         "session_date": "2026-02-10",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2004_s_4581.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2004_s_4581.pdf"
       },
       {
         "action_code": "cref_cref_290",
@@ -231,7 +231,7 @@
         "occurred_datetime": "2025-03-19T10:55:35",
         "session_date": "2025-03-19",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2004_s_4581.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2004_s_4581.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -451,17 +451,17 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2004_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2004_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2004_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2004_00_0000/fisc_note_hb2004_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2004_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2004_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2004/hb2004_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2004_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2004_00_0000/fisc_note_hb2004_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:25.748690+00:00"
+    "enriched_at": "2026-12-09T07:52:18.027033+00:00"
   },
   "HB2005": {
     "bill_number": "HB2005",
@@ -600,7 +600,7 @@
         "occurred_datetime": "2026-03-09T11:41:40",
         "session_date": "2026-03-09",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2005/cr_2026_hb2005_h_4064.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2005/cr_2026_hb2005_h_4064.pdf"
       },
       {
         "action_code": "cref_cref_316",
@@ -620,7 +620,7 @@
         "occurred_datetime": "2025-03-14T12:03:36",
         "session_date": "2025-03-14",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2005/cr_2026_hb2005_h_4064.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2005/cr_2026_hb2005_h_4064.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -668,15 +668,15 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2005/hb2005_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2005_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2005/hb2005_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2005_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2005/hb2005_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2005_00_0000/fisc_note_hb2005_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2005/hb2005_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2005_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2005/hb2005_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2005_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2005/hb2005_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2005_00_0000/fisc_note_hb2005_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:26.807863+00:00"
+    "enriched_at": "2026-12-09T07:52:19.298919+00:00"
   },
   "HB2009": {
     "bill_number": "HB2009",
@@ -863,11 +863,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2009/hb2009_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2009_00_0000/fisc_note_hb2009_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2009/hb2009_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2009_00_0000/fisc_note_hb2009_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:27.903597+00:00"
+    "enriched_at": "2026-12-09T07:52:20.438504+00:00"
   },
   "HB2010": {
     "bill_number": "HB2010",
@@ -1050,11 +1050,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2010/hb2010_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2010_00_0000/fisc_note_hb2010_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2010/hb2010_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2010_00_0000/fisc_note_hb2010_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:29.053831+00:00"
+    "enriched_at": "2026-12-09T07:52:21.578881+00:00"
   },
   "HB2011": {
     "bill_number": "HB2011",
@@ -1085,7 +1085,7 @@
         "occurred_datetime": "2026-02-12T12:41:44",
         "session_date": "2026-02-12",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2011/cr_2026_hb2011_h_3559.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2011/cr_2026_hb2011_h_3559.pdf"
       },
       {
         "action_code": "cref_cref_500",
@@ -1116,7 +1116,7 @@
         "occurred_datetime": "2025-01-30T14:06:04",
         "session_date": "2025-01-30",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2011/cr_2026_hb2011_h_3559.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2011/cr_2026_hb2011_h_3559.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -1159,15 +1159,15 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2011/hb2011_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2011_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2011/hb2011_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2011_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2011/hb2011_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2011_00_0000/fisc_note_hb2011_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2011/hb2011_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2011_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2011/hb2011_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2011_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2011/hb2011_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2011_00_0000/fisc_note_hb2011_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:30.126922+00:00"
+    "enriched_at": "2026-12-09T07:52:22.844882+00:00"
   },
   "HB2018": {
     "bill_number": "HB2018",
@@ -1272,7 +1272,7 @@
         "occurred_datetime": "2026-03-17T16:38:32",
         "session_date": "2026-03-17",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2018/cr_2026_hb2018_s_4322.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2018/cr_2026_hb2018_s_4322.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -1348,7 +1348,7 @@
         "occurred_datetime": "2025-02-06T11:36:45",
         "session_date": "2025-02-06",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2018/cr_2025_hb2018_h_1150.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2018/cr_2025_hb2018_h_1150.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -1434,16 +1434,16 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2018/hb2018_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2018/hb2018_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2018_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2018/hb2018_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2018_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2018/hb2018_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2018_00_0000/fisc_note_hb2018_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2018/hb2018_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2018/hb2018_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2018_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2018/hb2018_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2018_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2018/hb2018_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2018_00_0000/fisc_note_hb2018_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:31.232131+00:00"
+    "enriched_at": "2026-12-09T07:52:24.007622+00:00"
   },
   "HB2029": {
     "bill_number": "HB2029",
@@ -2054,7 +2054,7 @@
         "occurred_datetime": "2025-03-04T14:43:05",
         "session_date": "2025-03-04",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2029_s_4670.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2029_s_4670.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -2170,7 +2170,7 @@
         "occurred_datetime": "2025-02-04T11:44:29",
         "session_date": "2025-02-04",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1170/fa_2025_hb2029_h_1170.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1170/fa_2025_hb2029_h_1170.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -2267,16 +2267,16 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2029/hb2029_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2029/hb2029_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2029_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2029/hb2029_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2029_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2029/hb2029_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2029_00_0000/fisc_note_hb2029_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2029/hb2029_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2029/hb2029_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2029_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2029/hb2029_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2029_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2029/hb2029_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2029_00_0000/fisc_note_hb2029_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:32.331199+00:00"
+    "enriched_at": "2026-12-09T07:52:25.188285+00:00"
   },
   "HB2034": {
     "bill_number": "HB2034",
@@ -2338,11 +2338,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2034/hb2034_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2034_00_0000/fisc_note_hb2034_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2034/hb2034_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2034_00_0000/fisc_note_hb2034_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:33.410300+00:00"
+    "enriched_at": "2026-12-09T07:52:26.300624+00:00"
   },
   "HB2036": {
     "bill_number": "HB2036",
@@ -2456,7 +2456,7 @@
         "occurred_datetime": "2026-03-17T13:18:49",
         "session_date": "2026-03-17",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2036/fa_2026_hb2036_h_4415.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2036/fa_2026_hb2036_h_4415.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -2514,15 +2514,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2036/hb2036_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2036_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2036/hb2036_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2036_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2036/hb2036_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2036_00_0000/fisc_note_hb2036_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2036/hb2036_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2036_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2036/hb2036_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2036_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2036/hb2036_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2036_00_0000/fisc_note_hb2036_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:34.496429+00:00"
+    "enriched_at": "2026-12-09T07:52:27.456865+00:00"
   },
   "HB2042": {
     "bill_number": "HB2042",
@@ -2693,7 +2693,7 @@
         "occurred_datetime": "2025-03-04T14:42:55",
         "session_date": "2025-03-04",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2042_s_4611.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2042_s_4611.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -2777,7 +2777,7 @@
         "occurred_datetime": "2025-01-30T14:05:11",
         "session_date": "2025-01-30",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2042/cr_2025_hb2042_h_0903.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2042/cr_2025_hb2042_h_0903.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -2877,16 +2877,16 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2042/hb2042_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2042_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2042_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2042/hb2042_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2042_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2042/hb2042_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2042_00_0000/fisc_note_hb2042_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2042/hb2042_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2042_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2042_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2042/hb2042_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2042_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2042/hb2042_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2042_00_0000/fisc_note_hb2042_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:35.605598+00:00"
+    "enriched_at": "2026-12-09T07:52:28.611352+00:00"
   },
   "HB2043": {
     "bill_number": "HB2043",
@@ -3133,7 +3133,7 @@
         "occurred_datetime": "2025-03-05T15:21:55",
         "session_date": "2025-03-05",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2043_s_4654.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2043_s_4654.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -3217,7 +3217,7 @@
         "occurred_datetime": "2025-01-30T14:05:22",
         "session_date": "2025-01-30",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2043/cr_2025_hb2043_h_0905.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2043/cr_2025_hb2043_h_0905.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -3317,16 +3317,16 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2043/hb2043_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2043/hb2043_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2043_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2043/hb2043_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2043_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2043/hb2043_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2043_00_0000/fisc_note_hb2043_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2043/hb2043_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2043/hb2043_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2043_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2043/hb2043_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2043_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2043/hb2043_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2043_00_0000/fisc_note_hb2043_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:36.694671+00:00"
+    "enriched_at": "2026-12-09T07:52:29.754789+00:00"
   },
   "HB2044": {
     "bill_number": "HB2044",
@@ -3539,7 +3539,7 @@
         "occurred_datetime": "2025-03-11T14:58:00",
         "session_date": "2025-03-11",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2044_s_4664.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2044_s_4664.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -3706,15 +3706,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2044/hb2044_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2044/hb2044_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2044_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2044/hb2044_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2044_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2044_00_0000/fisc_note_hb2044_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2044/hb2044_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2044/hb2044_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2044_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2044/hb2044_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2044_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2044_00_0000/fisc_note_hb2044_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:37.779301+00:00"
+    "enriched_at": "2026-12-09T07:52:30.945671+00:00"
   },
   "HB2046": {
     "bill_number": "HB2046",
@@ -3835,7 +3835,7 @@
         "occurred_datetime": "2025-03-11T14:58:16",
         "session_date": "2025-03-11",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2046/cr_2025_hb2046_s_1833.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2046/cr_2025_hb2046_s_1833.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -3895,7 +3895,7 @@
         "occurred_datetime": "2025-02-04T11:44:18",
         "session_date": "2025-02-04",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2046/cr_2025_hb2046_h_1100.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2046/cr_2025_hb2046_h_1100.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -3967,14 +3967,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2046/hb2046_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2046_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2046/hb2046_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2046_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2046_00_0000/fisc_note_hb2046_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2046/hb2046_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2046_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2046/hb2046_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2046_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2046_00_0000/fisc_note_hb2046_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:38.889936+00:00"
+    "enriched_at": "2026-12-09T07:52:32.127881+00:00"
   },
   "HB2048": {
     "bill_number": "HB2048",
@@ -4063,7 +4063,7 @@
         "occurred_datetime": "2025-03-11T14:59:33",
         "session_date": "2025-03-11",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2048/cr_2025_hb2048_s_1832.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2048/cr_2025_hb2048_s_1832.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -4202,14 +4202,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2048/hb2048_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2048_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2048/hb2048_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2048_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2048_00_0000/fisc_note_hb2048_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2048/hb2048_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2048_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2048/hb2048_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2048_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2048_00_0000/fisc_note_hb2048_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:39.969583+00:00"
+    "enriched_at": "2026-12-09T07:52:33.301191+00:00"
   },
   "HB2049": {
     "bill_number": "HB2049",
@@ -4342,7 +4342,7 @@
         "occurred_datetime": "2025-03-11T15:01:19",
         "session_date": "2025-03-11",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2049/cr_2025_hb2049_s_1835.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2049/cr_2025_hb2049_s_1835.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -4418,7 +4418,7 @@
         "occurred_datetime": "2025-01-30T14:05:33",
         "session_date": "2025-01-30",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2049/cr_2025_hb2049_h_0911.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2049/cr_2025_hb2049_h_0911.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -4490,15 +4490,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2049/hb2049_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2049_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2049/hb2049_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2049_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2049/hb2049_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2049_00_0000/fisc_note_hb2049_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2049/hb2049_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2049_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2049/hb2049_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2049_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2049/hb2049_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2049_00_0000/fisc_note_hb2049_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:41.075856+00:00"
+    "enriched_at": "2026-12-09T07:52:34.458623+00:00"
   },
   "HB2063": {
     "bill_number": "HB2063",
@@ -4529,7 +4529,7 @@
         "occurred_datetime": "2026-02-06T11:38:42",
         "session_date": "2026-02-06",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2063/cr_2026_hb2063_h_3432.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2063/cr_2026_hb2063_h_3432.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -4577,13 +4577,13 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2063/hb2063_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2063_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2063/hb2063_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2063_00_0000/fisc_note_hb2063_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2063/hb2063_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2063_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2063/hb2063_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2063_00_0000/fisc_note_hb2063_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:42.119478+00:00"
+    "enriched_at": "2026-12-09T07:52:35.589308+00:00"
   },
   "HB2065": {
     "bill_number": "HB2065",
@@ -4657,7 +4657,7 @@
         "occurred_datetime": "2025-02-11T12:29:44",
         "session_date": "2025-02-11",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2065/cr_2025_hb2065_h_1266.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2065/cr_2025_hb2065_h_1266.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -4712,12 +4712,12 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2065/hb2065_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2065_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2065_00_0000/fisc_note_hb2065_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2065/hb2065_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2065_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2065_00_0000/fisc_note_hb2065_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:43.217771+00:00"
+    "enriched_at": "2026-12-09T07:52:36.801236+00:00"
   },
   "HB2068": {
     "bill_number": "HB2068",
@@ -4859,7 +4859,7 @@
         "occurred_datetime": "2025-03-10T14:56:07",
         "session_date": "2025-03-10",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2068_s_4531.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2068_s_4531.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -4927,7 +4927,7 @@
         "occurred_datetime": "2025-02-06T11:32:45",
         "session_date": "2025-02-06",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2068/cr_2025_hb2068_h_1174.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2068/cr_2025_hb2068_h_1174.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -5027,15 +5027,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2068/hb2068_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2068_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2068_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2068/hb2068_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2068_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2068_00_0000/fisc_note_hb2068_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2068/hb2068_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2068_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2068_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2068/hb2068_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2068_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2068_00_0000/fisc_note_hb2068_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:44.327123+00:00"
+    "enriched_at": "2026-12-09T07:52:37.959171+00:00"
   },
   "HB2070": {
     "bill_number": "HB2070",
@@ -5141,7 +5141,7 @@
         "occurred_datetime": "2025-02-07T12:31:18",
         "session_date": "2025-02-07",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2070/cr_2025_hb2070_h_1184.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2070/cr_2025_hb2070_h_1184.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -5199,13 +5199,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2070/hb2070_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2070_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2070/hb2070_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2070_00_0000/fisc_note_hb2070_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2070/hb2070_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2070_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2070/hb2070_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2070_00_0000/fisc_note_hb2070_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:45.399679+00:00"
+    "enriched_at": "2026-12-09T07:52:39.116424+00:00"
   },
   "HB2077": {
     "bill_number": "HB2077",
@@ -5267,11 +5267,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2077/hb2077_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2077_00_0000/fisc_note_hb2077_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2077/hb2077_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2077_00_0000/fisc_note_hb2077_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:46.441875+00:00"
+    "enriched_at": "2026-12-09T07:52:40.247121+00:00"
   },
   "HB2081": {
     "bill_number": "HB2081",
@@ -5302,7 +5302,7 @@
         "occurred_datetime": "2026-02-12T12:36:09",
         "session_date": "2026-02-12",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2081/cr_2026_hb2081_h_3564.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2081/cr_2026_hb2081_h_3564.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -5342,13 +5342,13 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2081/hb2081_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2081_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2081/hb2081_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2081_00_0000/fisc_note_hb2081_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2081/hb2081_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2081_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2081/hb2081_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2081_00_0000/fisc_note_hb2081_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:47.505468+00:00"
+    "enriched_at": "2026-12-09T07:52:41.409870+00:00"
   },
   "HB2083": {
     "bill_number": "HB2083",
@@ -5446,7 +5446,7 @@
         "occurred_datetime": "2025-02-13T12:17:32",
         "session_date": "2025-02-13",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2083/cr_2025_hb2083_h_1294.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2083/cr_2025_hb2083_h_1294.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -5504,13 +5504,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2083/hb2083_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2083_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2083/hb2083_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2083_00_0000/fisc_note_hb2083_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2083/hb2083_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2083_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2083/hb2083_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2083_00_0000/fisc_note_hb2083_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:48.577744+00:00"
+    "enriched_at": "2026-12-09T07:52:42.563906+00:00"
   },
   "HB2086": {
     "bill_number": "HB2086",
@@ -5592,7 +5592,7 @@
         "occurred_datetime": "2025-02-14T12:24:17",
         "session_date": "2025-02-14",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2086/cr_2025_hb2086_h_1379.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2086/cr_2025_hb2086_h_1379.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -5650,12 +5650,12 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2086/hb2086_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2086_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2086_00_0000/fisc_note_hb2086_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2086/hb2086_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2086_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2086_00_0000/fisc_note_hb2086_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:49.670430+00:00"
+    "enriched_at": "2026-12-09T07:52:43.701981+00:00"
   },
   "HB2087": {
     "bill_number": "HB2087",
@@ -5752,7 +5752,7 @@
         "occurred_datetime": "2025-03-12T15:28:22",
         "session_date": "2025-03-12",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2087/cr_2025_hb2087_s_1875.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2087/cr_2025_hb2087_s_1875.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -5820,7 +5820,7 @@
         "occurred_datetime": "2025-02-06T11:33:10",
         "session_date": "2025-02-06",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2087/cr_2025_hb2087_h_1171.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2087/cr_2025_hb2087_h_1171.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -5892,14 +5892,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2087/hb2087_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2087_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2087/hb2087_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2087_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2087_00_0000/fisc_note_hb2087_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2087/hb2087_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2087_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2087/hb2087_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2087_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2087_00_0000/fisc_note_hb2087_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:50.763072+00:00"
+    "enriched_at": "2026-12-09T07:52:44.885106+00:00"
   },
   "HB2096": {
     "bill_number": "HB2096",
@@ -5981,7 +5981,7 @@
         "occurred_datetime": "2025-02-18T12:11:53",
         "session_date": "2025-02-18",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2096/cr_2025_hb2096_h_1469.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2096/cr_2025_hb2096_h_1469.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -6039,12 +6039,12 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2096/hb2096_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2096_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2096_00_0000/fisc_note_hb2096_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2096/hb2096_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2096_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2096_00_0000/fisc_note_hb2096_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:51.818259+00:00"
+    "enriched_at": "2026-12-09T07:52:46.059182+00:00"
   },
   "HB2099": {
     "bill_number": "HB2099",
@@ -6165,7 +6165,7 @@
         "occurred_datetime": "2026-03-12T15:44:45",
         "session_date": "2026-03-12",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2099/cr_2026_hb2099_s_4240.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2099/cr_2026_hb2099_s_4240.pdf"
       },
       {
         "action_code": "cref_cref_316",
@@ -6185,7 +6185,7 @@
         "occurred_datetime": "2025-03-10T14:47:48",
         "session_date": "2025-03-10",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2099/cr_2026_hb2099_s_4240.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2099/cr_2026_hb2099_s_4240.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -6269,7 +6269,7 @@
         "occurred_datetime": "2025-02-17T11:46:42",
         "session_date": "2025-02-17",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2099/cr_2025_hb2099_h_1376.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2099/cr_2025_hb2099_h_1376.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -6355,18 +6355,18 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2099/hb2099_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2099/hb2099_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2099_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2099/hb2099_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2099_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2099/hb2099_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2099_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2099/hb2099_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2099_00_0000/fisc_note_hb2099_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2099/hb2099_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2099/hb2099_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2099_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2099/hb2099_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2099_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2099/hb2099_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2099_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2099/hb2099_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2099_00_0000/fisc_note_hb2099_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:52.928829+00:00"
+    "enriched_at": "2026-12-09T07:52:47.216096+00:00"
   },
   "HB2100": {
     "bill_number": "HB2100",
@@ -6478,11 +6478,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2100/hb2100_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2100_00_0000/fisc_note_hb2100_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2100/hb2100_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2100_00_0000/fisc_note_hb2100_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:54.000719+00:00"
+    "enriched_at": "2026-12-09T07:52:48.353809+00:00"
   },
   "HB2111": {
     "bill_number": "HB2111",
@@ -6761,7 +6761,7 @@
         "occurred_datetime": "2026-03-16T15:01:37",
         "session_date": "2026-03-16",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2111_s_4635.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2111_s_4635.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -6848,7 +6848,7 @@
         "occurred_datetime": "2025-02-18T12:02:49",
         "session_date": "2025-02-18",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2111/cr_2025_hb2111_h_1392.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2111/cr_2025_hb2111_h_1392.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -6962,18 +6962,18 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2111/hb2111_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2111_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2111_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2111/hb2111_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2111_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2111/hb2111_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2111_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2111/hb2111_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2111_00_0000/fisc_note_hb2111_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2111/hb2111_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2111_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2111_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2111/hb2111_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2111_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2111/hb2111_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2111_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2111/hb2111_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2111_00_0000/fisc_note_hb2111_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:55.085233+00:00"
+    "enriched_at": "2026-12-09T07:52:49.535583+00:00"
   },
   "HB2113": {
     "bill_number": "HB2113",
@@ -7082,7 +7082,7 @@
         "occurred_datetime": "2025-02-14T12:26:05",
         "session_date": "2025-02-14",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2113/cr_2025_hb2113_h_1313.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2113/cr_2025_hb2113_h_1313.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -7143,13 +7143,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2113/hb2113_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2113_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2113/hb2113_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2113_00_0000/fisc_note_hb2113_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2113/hb2113_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2113_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2113/hb2113_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2113_00_0000/fisc_note_hb2113_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:56.183781+00:00"
+    "enriched_at": "2026-12-09T07:52:50.686934+00:00"
   },
   "HB2114": {
     "bill_number": "HB2114",
@@ -7314,7 +7314,7 @@
         "occurred_datetime": "2026-03-17T16:55:24",
         "session_date": "2026-03-17",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2114_s_4623.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2114_s_4623.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -7382,7 +7382,7 @@
         "occurred_datetime": "2026-02-16T17:45:00",
         "session_date": "2026-02-16",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2114/cr_2026_hb2114_h_3647.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2114/cr_2026_hb2114_h_3647.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -7501,18 +7501,18 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2114/hb2114_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2114_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2114_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2114/hb2114_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2114_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2114/hb2114_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2114_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2114/hb2114_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2114_00_0000/fisc_note_hb2114_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2114/hb2114_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2114_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2114_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2114/hb2114_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2114_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2114/hb2114_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2114_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2114/hb2114_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2114_00_0000/fisc_note_hb2114_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:57.283199+00:00"
+    "enriched_at": "2026-12-09T07:52:51.862407+00:00"
   },
   "HB2116": {
     "bill_number": "HB2116",
@@ -7665,7 +7665,7 @@
         "occurred_datetime": "2025-03-10T14:47:56",
         "session_date": "2025-03-10",
         "status": "Committee Report recommending bill be passed and placed on Consent Calendar by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2116_s_4594.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2116_s_4594.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -7725,7 +7725,7 @@
         "occurred_datetime": "2025-02-11T12:30:50",
         "session_date": "2025-02-11",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2116/cr_2025_hb2116_h_1231.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2116/cr_2025_hb2116_h_1231.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -7825,15 +7825,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2016/hb2116_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2116_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2116_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2116/hb2116_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2116_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2116_00_0000/fisc_note_hb2116_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2016/hb2116_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2116_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2116_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2116/hb2116_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2116_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2116_00_0000/fisc_note_hb2116_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:58.360232+00:00"
+    "enriched_at": "2026-12-09T07:52:53.012881+00:00"
   },
   "HB2119": {
     "bill_number": "HB2119",
@@ -7894,7 +7894,7 @@
         "occurred_datetime": "2025-03-18T15:34:36",
         "session_date": "2025-03-18",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2119/cr_2025_hb2119_s_1995.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2119/cr_2025_hb2119_s_1995.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -7970,7 +7970,7 @@
         "occurred_datetime": "2025-02-18T12:04:46",
         "session_date": "2025-02-18",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2119/cr_2025_hb2119_h_1454.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2119/cr_2025_hb2119_h_1454.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -8031,15 +8031,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2119/hb2119_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2119_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2119/hb2119_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2119_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2119/hb2119_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2119_00_0000/fisc_note_hb2119_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2119/hb2119_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2119_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2119/hb2119_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2119_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2119/hb2119_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2119_00_0000/fisc_note_hb2119_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:00:59.430521+00:00"
+    "enriched_at": "2026-12-09T07:52:54.156672+00:00"
   },
   "HB2121": {
     "bill_number": "HB2121",
@@ -8081,7 +8081,7 @@
         "occurred_datetime": "2025-03-12T15:29:27",
         "session_date": "2025-03-12",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2121/cr_2025_hb2121_s_1871.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2121/cr_2025_hb2121_s_1871.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -8157,7 +8157,7 @@
         "occurred_datetime": "2025-02-13T12:18:55",
         "session_date": "2025-02-13",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2121/cr_2025_hb2121_h_1292.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2121/cr_2025_hb2121_h_1292.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -8212,15 +8212,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2121/hb2121_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2121_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2121/hb2121_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2121_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2121/hb2121_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2121_00_0000/fisc_note_hb2121_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2121/hb2121_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2121_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2121/hb2121_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2121_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2121/hb2121_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2121_00_0000/fisc_note_hb2121_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:00.508172+00:00"
+    "enriched_at": "2026-12-09T07:52:55.321311+00:00"
   },
   "HB2124": {
     "bill_number": "HB2124",
@@ -8374,7 +8374,7 @@
         "occurred_datetime": "2025-03-05T14:51:07",
         "session_date": "2025-03-05",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2124_s_4537.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2124_s_4537.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -8450,7 +8450,7 @@
         "occurred_datetime": "2025-02-07T12:31:55",
         "session_date": "2025-02-07",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2023_24/year2/ready_for_publication/hb_2124/cr_2023_hb2124_h_1050.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2023_24/year2/ready_for_publication/hb_2124/cr_2023_hb2124_h_1050.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -8547,16 +8547,16 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2124/hb2124_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2124_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2124_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2124/hb2124_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2124_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2124/hb2124_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2124_00_0000/fisc_note_hb2124_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2124/hb2124_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2124_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2124_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2124/hb2124_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2124_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2124/hb2124_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2124_00_0000/fisc_note_hb2124_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:01.591797+00:00"
+    "enriched_at": "2026-12-09T07:52:56.523296+00:00"
   },
   "HB2128": {
     "bill_number": "HB2128",
@@ -8669,7 +8669,7 @@
         "occurred_datetime": "2025-03-18T15:38:23",
         "session_date": "2025-03-18",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2128/cr_2025_hb2128_s_1959.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2128/cr_2025_hb2128_s_1959.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -8745,7 +8745,7 @@
         "occurred_datetime": "2025-02-17T11:45:48",
         "session_date": "2025-02-17",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2128/cr_2025_hb2128_h_1408.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2128/cr_2025_hb2128_h_1408.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -8817,15 +8817,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2128/hb2128_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2128_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2128/hb2128_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2128_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2128/hb2128_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2128_00_0000/fisc_note_hb2128_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2128/hb2128_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2128_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2128/hb2128_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2128_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2128/hb2128_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2128_00_0000/fisc_note_hb2128_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:02.712163+00:00"
+    "enriched_at": "2026-12-09T07:52:57.668915+00:00"
   },
   "HB2131": {
     "bill_number": "HB2131",
@@ -8971,7 +8971,7 @@
         "occurred_datetime": "2025-03-07T13:07:32",
         "session_date": "2025-03-07",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/floor_amendments/2142/fa_2025_hb2131_h_2142.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/2142/fa_2025_hb2131_h_2142.pdf"
       },
       {
         "action_code": "cref_cref_500",
@@ -9051,15 +9051,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2131/hb2131_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2131_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2131/hb2131_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2131_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2131/hb2131_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2131_00_0000/fisc_note_hb2131_00_0000_1st_version.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2131/hb2131_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2131_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2131/hb2131_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2131_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2131/hb2131_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2131_00_0000/fisc_note_hb2131_00_0000_1st_version.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:03.798715+00:00"
+    "enriched_at": "2026-12-09T07:52:58.792470+00:00"
   },
   "HB2132": {
     "bill_number": "HB2132",
@@ -9149,7 +9149,7 @@
         "occurred_datetime": "2026-02-04T11:44:23",
         "session_date": "2026-02-04",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2132/cr_2026_hb2132_h_3374.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2132/cr_2026_hb2132_h_3374.pdf"
       },
       {
         "action_code": "cref_cref_316",
@@ -9169,7 +9169,7 @@
         "occurred_datetime": "2025-03-07T13:03:22",
         "session_date": "2025-03-07",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2132/cr_2026_hb2132_h_3374.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2132/cr_2026_hb2132_h_3374.pdf"
       },
       {
         "action_code": "cref_cref_290",
@@ -9252,15 +9252,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2132/hb2132_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2132_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2132/hb2132_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2132_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2132/hb2132_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2132_00_0000/fisc_note_hb2132_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2132/hb2132_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2132_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2132/hb2132_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2132_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2132/hb2132_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2132_00_0000/fisc_note_hb2132_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:04.875661+00:00"
+    "enriched_at": "2026-12-09T07:52:59.961843+00:00"
   },
   "HB2142": {
     "bill_number": "HB2142",
@@ -9330,11 +9330,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2142/hb2142_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2142_00_0000/fisc_note_hb2142_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2142/hb2142_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2142_00_0000/fisc_note_hb2142_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:05.923644+00:00"
+    "enriched_at": "2026-12-09T07:53:01.108653+00:00"
   },
   "HB2157": {
     "bill_number": "HB2157",
@@ -9454,11 +9454,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2157/hb2157_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2157_00_0000/fisc_note_hb2157_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2157/hb2157_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2157_00_0000/fisc_note_hb2157_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:07.017960+00:00"
+    "enriched_at": "2026-12-09T07:53:02.266742+00:00"
   },
   "HB2158": {
     "bill_number": "HB2158",
@@ -9637,7 +9637,7 @@
         "occurred_datetime": "2025-03-18T18:51:19",
         "session_date": "2025-03-18",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2158_s_4520.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2158_s_4520.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -9745,7 +9745,7 @@
         "occurred_datetime": "2025-02-11T12:29:02",
         "session_date": "2025-02-11",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1490/fa_2025_hb2158_h_1490.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1490/fa_2025_hb2158_h_1490.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -9837,16 +9837,16 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2158/hb2158_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2158_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2158_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2158/hb2158_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2158_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2158/hb2158_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2158_00_0000/fisc_note_hb2158_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2158/hb2158_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2158_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2158_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2158/hb2158_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2158_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2158/hb2158_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2158_00_0000/fisc_note_hb2158_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:08.133800+00:00"
+    "enriched_at": "2026-12-09T07:53:03.469166+00:00"
   },
   "HB2164": {
     "bill_number": "HB2164",
@@ -10057,7 +10057,7 @@
         "occurred_datetime": "2025-03-18T15:39:50",
         "session_date": "2025-03-18",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2164_s_4642.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2164_s_4642.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -10117,7 +10117,7 @@
         "occurred_datetime": "2025-02-17T11:44:50",
         "session_date": "2025-02-17",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2164/cr_2025_hb2164_h_1382.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2164/cr_2025_hb2164_h_1382.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -10239,14 +10239,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2164_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2164_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2164/hb2164_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2164_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2164_00_0000/fisc_note_hb2164_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2164_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2164_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2164/hb2164_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2164_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2164_00_0000/fisc_note_hb2164_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:09.265851+00:00"
+    "enriched_at": "2026-12-09T07:53:04.652771+00:00"
   },
   "HB2170": {
     "bill_number": "HB2170",
@@ -10288,7 +10288,7 @@
         "occurred_datetime": "2025-03-11T15:17:46",
         "session_date": "2025-03-11",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2170/cr_2025_hb2170_s_1842.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2170/cr_2025_hb2170_s_1842.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -10348,7 +10348,7 @@
         "occurred_datetime": "2025-02-13T12:16:59",
         "session_date": "2025-02-13",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2170/cr_2025_hb2170_h_1284.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2170/cr_2025_hb2170_h_1284.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -10406,12 +10406,12 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2170/hb2170_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2170_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2170_00_0000/fisc_note_hb2170_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2170/hb2170_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2170_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2170_00_0000/fisc_note_hb2170_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:10.352655+00:00"
+    "enriched_at": "2026-12-09T07:53:05.808593+00:00"
   },
   "HB2177": {
     "bill_number": "HB2177",
@@ -10493,7 +10493,7 @@
         "occurred_datetime": "2025-02-14T12:20:51",
         "session_date": "2025-02-14",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2177/cr_2025_hb2177_h_1372.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2177/cr_2025_hb2177_h_1372.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -10551,12 +10551,12 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2177/hb2177_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2177_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2177_00_0000/fisc_note_hb2177_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2177/hb2177_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2177_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2177_00_0000/fisc_note_hb2177_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:11.507091+00:00"
+    "enriched_at": "2026-12-09T07:53:06.947512+00:00"
   },
   "HB2180": {
     "bill_number": "HB2180",
@@ -10587,7 +10587,7 @@
         "occurred_datetime": "2026-02-09T12:40:15",
         "session_date": "2026-02-09",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2180/cr_2026_hb2180_h_3453.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2180/cr_2026_hb2180_h_3453.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -10627,13 +10627,13 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2180/hb2180_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2180_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2180/hb2180_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2180_00_0000/fisc_note_hb2180_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2180/hb2180_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2180_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2180/hb2180_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2180_00_0000/fisc_note_hb2180_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:12.592400+00:00"
+    "enriched_at": "2026-12-09T07:53:08.075155+00:00"
   },
   "HB2183": {
     "bill_number": "HB2183",
@@ -10778,7 +10778,7 @@
         "occurred_datetime": "2025-03-07T09:05:36",
         "session_date": "2025-03-07",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2183/cr_2025_hb2183_s_1760.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2183/cr_2025_hb2183_s_1760.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -10870,7 +10870,7 @@
         "occurred_datetime": "2025-02-13T12:17:22",
         "session_date": "2025-02-13",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1578/fa_2025_hb2183_h_1578.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1578/fa_2025_hb2183_h_1578.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -10967,18 +10967,18 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2183/hb2183_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2183/hb2183_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2183_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2183/hb2183_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2183_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2183/hb2183_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2183_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2183/hb2183_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2183_00_0000/fisc_note_hb2183_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2183/hb2183_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2183/hb2183_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2183_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2183/hb2183_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2183_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2183/hb2183_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2183_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2183/hb2183_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2183_00_0000/fisc_note_hb2183_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:13.728745+00:00"
+    "enriched_at": "2026-12-09T07:53:09.236020+00:00"
   },
   "HB2188": {
     "bill_number": "HB2188",
@@ -11066,11 +11066,11 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2188/hb2188_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2188_00_0000/fisc_note_hb2188_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2188/hb2188_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2188_00_0000/fisc_note_hb2188_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:14.819050+00:00"
+    "enriched_at": "2026-12-09T07:53:10.394935+00:00"
   },
   "HB2192": {
     "bill_number": "HB2192",
@@ -11219,7 +11219,7 @@
         "occurred_datetime": "2025-03-18T15:39:35",
         "session_date": "2025-03-18",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2192_s_4578.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2192_s_4578.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -11319,7 +11319,7 @@
         "occurred_datetime": "2025-02-18T12:07:25",
         "session_date": "2025-02-18",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1584/fa_2025_hb2192_h_1584.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1584/fa_2025_hb2192_h_1584.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -11419,18 +11419,18 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2192/hb2192_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2192/hb2192_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2192_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2192/hb2192_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2192_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2192/hb2192_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2192_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2192/hb2192_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2192_00_0000/fisc_note_hb2192_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2192/hb2192_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2192/hb2192_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2192_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2192/hb2192_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2192_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2192/hb2192_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2192_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2192/hb2192_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2192_00_0000/fisc_note_hb2192_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:15.910243+00:00"
+    "enriched_at": "2026-12-09T07:53:11.557537+00:00"
   },
   "HB2203": {
     "bill_number": "HB2203",
@@ -11500,11 +11500,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2203/hb2203_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2203_00_0000/fisc_note_hb2203_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2203/hb2203_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2203_00_0000/fisc_note_hb2203_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:16.963740+00:00"
+    "enriched_at": "2026-12-09T07:53:12.697407+00:00"
   },
   "HB2204": {
     "bill_number": "HB2204",
@@ -11618,7 +11618,7 @@
         "occurred_datetime": "2025-03-18T13:07:15",
         "session_date": "2025-03-18",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2204/fa_2026_hb2204_h_2950.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2204/fa_2026_hb2204_h_2950.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -11673,14 +11673,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2204/hb2204_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2204_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2204/hb2204_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2204_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2204_00_0000/fisc_note_hb2204_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2204/hb2204_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2204_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2204/hb2204_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2204_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2204_00_0000/fisc_note_hb2204_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:18.039429+00:00"
+    "enriched_at": "2026-12-09T07:53:13.853115+00:00"
   },
   "HB2212": {
     "bill_number": "HB2212",
@@ -11767,7 +11767,7 @@
         "occurred_datetime": "2026-03-09T15:26:50",
         "session_date": "2026-03-09",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2212/cr_2026_hb2212_s_4123.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2212/cr_2026_hb2212_s_4123.pdf"
       },
       {
         "action_code": "cref_cref_316",
@@ -11787,7 +11787,7 @@
         "occurred_datetime": "2025-03-07T09:05:48",
         "session_date": "2025-03-07",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2212/cr_2026_hb2212_s_4123.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2212/cr_2026_hb2212_s_4123.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -11847,7 +11847,7 @@
         "occurred_datetime": "2025-02-13T12:17:10",
         "session_date": "2025-02-13",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2212/cr_2025_hb2212_h_1314.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2212/cr_2025_hb2212_h_1314.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -11930,17 +11930,17 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2212/hb2212_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2212/hb2212_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2212_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2212/hb2212_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2212_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2212/hb2212_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2212_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2212_00_0000/fisc_note_hb2212_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2212/hb2212_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2212/hb2212_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2212_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2212/hb2212_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2212_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2212/hb2212_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2212_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2212_00_0000/fisc_note_hb2212_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:19.118101+00:00"
+    "enriched_at": "2026-12-09T07:53:15.007990+00:00"
   },
   "HB2214": {
     "bill_number": "HB2214",
@@ -11971,7 +11971,7 @@
         "occurred_datetime": "2026-03-16T15:35:42",
         "session_date": "2026-03-16",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2214/cr_2026_hb2214_s_4298.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2214/cr_2026_hb2214_s_4298.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -12127,7 +12127,7 @@
         "occurred_datetime": "2026-02-16T13:07:22",
         "session_date": "2026-02-16",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2214/cr_2026_hb2214_h_3703.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2214/cr_2026_hb2214_h_3703.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -12207,13 +12207,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2214/hb2214_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2214_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2214/hb2214_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2214_00_0000/fisc_note_hb2214_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2214/hb2214_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2214_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2214/hb2214_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2214_00_0000/fisc_note_hb2214_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:20.273984+00:00"
+    "enriched_at": "2026-12-09T07:53:16.174764+00:00"
   },
   "HB2219": {
     "bill_number": "HB2219",
@@ -12311,7 +12311,7 @@
         "occurred_datetime": "2025-02-14T12:24:44",
         "session_date": "2025-02-14",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2023_24/year2/ready_for_publication/hb_2219/cr_2024_hb2219_h_3767.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2023_24/year2/ready_for_publication/hb_2219/cr_2024_hb2219_h_3767.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -12369,13 +12369,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2219/hb2219_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2219_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2219/hb2219_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2219_00_0000/fisc_note_hb2219_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2219/hb2219_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2219_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2219/hb2219_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2219_00_0000/fisc_note_hb2219_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:21.354623+00:00"
+    "enriched_at": "2026-12-09T07:53:17.347746+00:00"
   },
   "HB2220": {
     "bill_number": "HB2220",
@@ -12465,7 +12465,7 @@
         "occurred_datetime": "2026-02-10T11:59:13",
         "session_date": "2026-02-10",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2220/cr_2026_hb2220_h_3519.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2220/cr_2026_hb2220_h_3519.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -12528,13 +12528,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2220/hb2220_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2220_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2220/hb2220_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2220_00_0000/fisc_note_hb2220_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2220/hb2220_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2220_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2220/hb2220_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2220_00_0000/fisc_note_hb2220_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:22.430837+00:00"
+    "enriched_at": "2026-12-09T07:53:18.499686+00:00"
   },
   "HB2223": {
     "bill_number": "HB2223",
@@ -12653,7 +12653,7 @@
         "occurred_datetime": "2026-02-10T15:18:48",
         "session_date": "2026-02-10",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2223/fa_2026_hb2223_s_3809.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2223/fa_2026_hb2223_s_3809.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -12721,7 +12721,7 @@
         "occurred_datetime": "2025-03-14T12:03:25",
         "session_date": "2025-03-14",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2223/cr_2025_hb2223_h_1942.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2223/cr_2025_hb2223_h_1942.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -12840,17 +12840,17 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2223/hb2223_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2223/hb2223_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2223_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2223/hb2223_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2223_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2223/hb2223_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2223_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2223_00_0000/fisc_note_hb2223_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2223/hb2223_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2223/hb2223_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2223_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2223/hb2223_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2223_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2223/hb2223_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2223_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2223_00_0000/fisc_note_hb2223_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:23.525706+00:00"
+    "enriched_at": "2026-12-09T07:53:19.665672+00:00"
   },
   "HB2234": {
     "bill_number": "HB2234",
@@ -12881,7 +12881,7 @@
         "occurred_datetime": "2026-02-25T19:00:42",
         "session_date": "2026-02-25",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2234/cr_2026_hb2234_h_3903.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2234/cr_2026_hb2234_h_3903.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -12921,13 +12921,13 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2234/hb2234_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2234_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2234/hb2234_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2234_00_0000/fisc_note_hb2234_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2234/hb2234_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2234_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2234/hb2234_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2234_00_0000/fisc_note_hb2234_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:24.721694+00:00"
+    "enriched_at": "2026-12-09T07:53:20.776656+00:00"
   },
   "HB2237": {
     "bill_number": "HB2237",
@@ -12998,7 +12998,7 @@
         "occurred_datetime": "2026-03-10T16:18:02",
         "session_date": "2026-03-10",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2237/cr_2026_hb2237_s_4178.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2237/cr_2026_hb2237_s_4178.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -13066,7 +13066,7 @@
         "occurred_datetime": "2025-03-13T12:49:56",
         "session_date": "2025-03-13",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2237/cr_2025_hb2237_h_1910.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2237/cr_2025_hb2237_h_1910.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -13138,13 +13138,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2237/hb2237_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2237/hb2237_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2237_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2237_00_0000/fisc_note_hb2237_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2237/hb2237_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2237/hb2237_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2237_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2237_00_0000/fisc_note_hb2237_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:25.826937+00:00"
+    "enriched_at": "2026-12-09T07:53:21.935391+00:00"
   },
   "HB2243": {
     "bill_number": "HB2243",
@@ -13234,7 +13234,7 @@
         "occurred_datetime": "2026-02-04T11:46:15",
         "session_date": "2026-02-04",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2243/cr_2026_hb2243_h_3398.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2243/cr_2026_hb2243_h_3398.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -13289,13 +13289,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2243/hb2243_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2243_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2243/hb2243_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2243_00_0000/fisc_note_hb2243_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2243/hb2243_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2243_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2243/hb2243_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2243_00_0000/fisc_note_hb2243_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:26.883260+00:00"
+    "enriched_at": "2026-12-09T07:53:23.107221+00:00"
   },
   "HB2244": {
     "bill_number": "HB2244",
@@ -13415,11 +13415,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2244/hb2244_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2244_00_0000/fisc_note_hb2244_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2244/hb2244_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2244_00_0000/fisc_note_hb2244_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:27.932757+00:00"
+    "enriched_at": "2026-12-09T07:53:24.243815+00:00"
   },
   "HB2245": {
     "bill_number": "HB2245",
@@ -13517,7 +13517,7 @@
         "occurred_datetime": "2025-02-18T17:44:48",
         "session_date": "2025-02-18",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2245/cr_2025_hb2245_h_1453.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2245/cr_2025_hb2245_h_1453.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -13575,13 +13575,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2245/hb2245_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2245_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2245/hb2245_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2245_00_0000/fisc_note_hb2245_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2245/hb2245_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2245_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2245/hb2245_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2245_00_0000/fisc_note_hb2245_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:28.992261+00:00"
+    "enriched_at": "2026-12-09T07:53:25.390570+00:00"
   },
   "HB2246": {
     "bill_number": "HB2246",
@@ -13671,7 +13671,7 @@
         "occurred_datetime": "2025-02-18T12:09:13",
         "session_date": "2025-02-18",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2246/cr_2025_hb2246_h_1407.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2246/cr_2025_hb2246_h_1407.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -13729,13 +13729,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2246/hb2246_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2246_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2246/hb2246_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2246_00_0000/fisc_note_hb2246_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2246/hb2246_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2246_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2246/hb2246_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2246_00_0000/fisc_note_hb2246_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:30.051625+00:00"
+    "enriched_at": "2026-12-09T07:53:26.544755+00:00"
   },
   "HB2247": {
     "bill_number": "HB2247",
@@ -13797,11 +13797,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2247/hb2247_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2247_00_0000/fisc_note_hb2247_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2247/hb2247_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2247_00_0000/fisc_note_hb2247_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:31.096992+00:00"
+    "enriched_at": "2026-12-09T07:53:27.774892+00:00"
   },
   "HB2250": {
     "bill_number": "HB2250",
@@ -13930,7 +13930,7 @@
         "occurred_datetime": "2026-03-05T15:14:43",
         "session_date": "2026-03-05",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2250_s_4533.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2250_s_4533.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -13998,7 +13998,7 @@
         "occurred_datetime": "2026-02-17T18:21:33",
         "session_date": "2026-02-17",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2250/cr_2026_hb2250_h_3763.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2250/cr_2026_hb2250_h_3763.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -14123,16 +14123,16 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2250/hb2250_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2250/hb2250_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2250_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2250/hb2250_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2250_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2250/hb2250_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2250_00_0000/fisc_note_hb2250_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2250/hb2250_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2250/hb2250_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2250_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2250/hb2250_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2250_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2250/hb2250_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2250_00_0000/fisc_note_hb2250_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:32.168515+00:00"
+    "enriched_at": "2026-12-09T07:53:28.940783+00:00"
   },
   "HB2270": {
     "bill_number": "HB2270",
@@ -14163,7 +14163,7 @@
         "occurred_datetime": "2026-02-17T12:41:32",
         "session_date": "2026-02-17",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2270/cr_2026_hb2270_h_3725.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2270/cr_2026_hb2270_h_3725.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -14191,7 +14191,7 @@
         "occurred_datetime": "2025-02-18T17:45:04",
         "session_date": "2025-02-18",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2270/cr_2026_hb2270_h_3725.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2270/cr_2026_hb2270_h_3725.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -14239,14 +14239,14 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2270/hb2270_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2270_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2270/hb2270_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2270_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2270_00_0000/fisc_note_hb2270_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2270/hb2270_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2270_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2270/hb2270_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2270_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2270_00_0000/fisc_note_hb2270_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:33.232759+00:00"
+    "enriched_at": "2026-12-09T07:53:30.038083+00:00"
   },
   "HB2271": {
     "bill_number": "HB2271",
@@ -14328,7 +14328,7 @@
         "occurred_datetime": "2025-02-18T17:45:15",
         "session_date": "2025-02-18",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2271/cr_2025_hb2271_h_1430.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2271/cr_2025_hb2271_h_1430.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -14394,12 +14394,12 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2271/hb2271_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2271_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2271_00_0000/fisc_note_hb2271_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2271/hb2271_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2271_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2271_00_0000/fisc_note_hb2271_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:34.328848+00:00"
+    "enriched_at": "2026-12-09T07:53:31.212407+00:00"
   },
   "HB2273": {
     "bill_number": "HB2273",
@@ -14489,7 +14489,7 @@
         "occurred_datetime": "2025-02-14T12:25:43",
         "session_date": "2025-02-14",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2023_24/year2/ready_for_publication/floor_amendments/3627/fa_2024_hb2273_h_3627.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2023_24/year2/ready_for_publication/floor_amendments/3627/fa_2024_hb2273_h_3627.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -14555,13 +14555,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2273/hb2273_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2273_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2273/hb2273_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2273_00_0000/fisc_note_hb2273_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2273/hb2273_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2273_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2273/hb2273_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2273_00_0000/fisc_note_hb2273_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:35.381433+00:00"
+    "enriched_at": "2026-12-09T07:53:32.345719+00:00"
   },
   "HB2274": {
     "bill_number": "HB2274",
@@ -14648,7 +14648,7 @@
         "occurred_datetime": "2026-02-10T15:19:12",
         "session_date": "2026-02-10",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2274/cr_2026_hb2274_s_3487.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2274/cr_2026_hb2274_s_3487.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -14676,7 +14676,7 @@
         "occurred_datetime": "2025-03-26T17:23:28",
         "session_date": "2025-03-26",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2274/cr_2026_hb2274_s_3487.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2274/cr_2026_hb2274_s_3487.pdf"
       },
       {
         "action_code": "cref_cref_500",
@@ -14758,7 +14758,7 @@
         "occurred_datetime": "2025-02-13T12:19:26",
         "session_date": "2025-02-13",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2274/cr_2025_hb2274_h_1325.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2274/cr_2025_hb2274_h_1325.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -14855,17 +14855,17 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2274/hb2274_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2274/hb2274_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2274_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2274/hb2274_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2274_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2274/hb2274_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2274_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2274_00_0000/fisc_note_hb2274_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2274/hb2274_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2274/hb2274_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2274_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2274/hb2274_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2274_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2274/hb2274_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2274_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2274_00_0000/fisc_note_hb2274_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:36.475633+00:00"
+    "enriched_at": "2026-12-09T07:53:33.508337+00:00"
   },
   "HB2294": {
     "bill_number": "HB2294",
@@ -14955,7 +14955,7 @@
         "occurred_datetime": "2025-03-19T16:04:54",
         "session_date": "2025-03-19",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2294/cr_2025_hb2294_h_1964.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2294/cr_2025_hb2294_h_1964.pdf"
       },
       {
         "action_code": "cref_cref_500",
@@ -15013,7 +15013,7 @@
         "occurred_datetime": "2025-03-05T11:53:47",
         "session_date": "2025-03-05",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2294/cr_2025_hb2294_h_1964.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2294/cr_2025_hb2294_h_1964.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -15088,15 +15088,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2294/hb2294_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2294_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2294/hb2294_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2294_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2294/hb2294_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2294_00_0000/fisc_note_hb2294_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2294/hb2294_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2294_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2294/hb2294_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2294_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2294/hb2294_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2294_00_0000/fisc_note_hb2294_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:37.566954+00:00"
+    "enriched_at": "2026-12-09T07:53:34.765302+00:00"
   },
   "HB2299": {
     "bill_number": "HB2299",
@@ -15223,7 +15223,7 @@
         "occurred_datetime": "2026-03-04T16:07:16",
         "session_date": "2026-03-04",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/floor_amendments/4101/fa_2026_hb2299_s_4101.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/4101/fa_2026_hb2299_s_4101.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -15315,7 +15315,7 @@
         "occurred_datetime": "2025-03-18T13:06:52",
         "session_date": "2025-03-18",
         "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/floor_amendments/2095/fa_2025_hb2299_h_2095.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/2095/fa_2025_hb2299_h_2095.pdf"
       },
       {
         "action_code": "cref_cref_500",
@@ -15373,7 +15373,7 @@
         "occurred_datetime": "2025-02-18T12:07:51",
         "session_date": "2025-02-18",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/floor_amendments/2095/fa_2025_hb2299_h_2095.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/2095/fa_2025_hb2299_h_2095.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -15473,21 +15473,21 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_04_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2299_04_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2299_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2299_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2299_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2299_01_0000/fisc_note_hb2299_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2299_01_0000/fisc_note_hb2299_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_04_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2299_04_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2299_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2299_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2299_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2299_01_0000/fisc_note_hb2299_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2299/hb2299_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2299_01_0000/fisc_note_hb2299_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:38.672891+00:00"
+    "enriched_at": "2026-12-09T07:53:35.917317+00:00"
   },
   "HB2312": {
     "bill_number": "HB2312",
@@ -15588,7 +15588,7 @@
         "occurred_datetime": "2025-03-12T15:29:14",
         "session_date": "2025-03-12",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2312/cr_2025_hb2312_s_1880.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2312/cr_2025_hb2312_s_1880.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -15648,7 +15648,7 @@
         "occurred_datetime": "2025-02-14T12:21:40",
         "session_date": "2025-02-14",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2312/cr_2025_hb2312_h_1367.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2312/cr_2025_hb2312_h_1367.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -15720,14 +15720,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2312/hb2312_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2312_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2312/hb2312_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2312_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2312_00_0000/fisc_note_hb2312_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2312/hb2312_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2312_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2312/hb2312_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2312_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2312_00_0000/fisc_note_hb2312_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:39.781223+00:00"
+    "enriched_at": "2026-12-09T07:53:37.078349+00:00"
   },
   "HB2318": {
     "bill_number": "HB2318",
@@ -15865,7 +15865,7 @@
         "occurred_datetime": "2025-03-17T12:26:59",
         "session_date": "2025-03-17",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/floor_amendments/2144/fa_2025_hb2318_h_2144.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/2144/fa_2025_hb2318_h_2144.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -15923,15 +15923,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2318/hb2318_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2318_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2318/hb2318_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2318_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2318/hb2318_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2318_00_0000/fisc_note_hb2318_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2318/hb2318_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2318_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2318/hb2318_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2318_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2318/hb2318_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2318_00_0000/fisc_note_hb2318_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:40.889740+00:00"
+    "enriched_at": "2026-12-09T07:53:38.250255+00:00"
   },
   "HB2320": {
     "bill_number": "HB2320",
@@ -15994,7 +15994,7 @@
         "occurred_datetime": "2026-03-12T15:43:29",
         "session_date": "2026-03-12",
         "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2320/cr_2026_hb2320_s_4275.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2320/cr_2026_hb2320_s_4275.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -16070,7 +16070,7 @@
         "occurred_datetime": "2026-02-17T18:24:27",
         "session_date": "2026-02-17",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2320/cr_2026_hb2320_h_3766.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2320/cr_2026_hb2320_h_3766.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -16150,14 +16150,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2320/hb2320_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2320/hb2320_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2320_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2320/hb2320_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2320_00_0000/fisc_note_hb2320_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2320/hb2320_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2320/hb2320_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2320_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2320/hb2320_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2320_00_0000/fisc_note_hb2320_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:41.981235+00:00"
+    "enriched_at": "2026-12-09T07:53:39.429768+00:00"
   },
   "HB2323": {
     "bill_number": "HB2323",
@@ -16244,7 +16244,7 @@
         "occurred_datetime": "2026-03-13T08:27:18",
         "session_date": "2026-03-13",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2323/cr_2026_hb2323_s_4271.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2323/cr_2026_hb2323_s_4271.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -16320,7 +16320,7 @@
         "occurred_datetime": "2025-02-17T11:46:11",
         "session_date": "2025-02-17",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2323/cr_2025_hb2323_h_1410.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2323/cr_2025_hb2323_h_1410.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -16411,16 +16411,16 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2323/hb2323_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2323/hb2323_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2323_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2323/hb2323_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2323_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2323/hb2323_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2323_00_0000/fisc_note_hb2323_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2323/hb2323_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2323/hb2323_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2323_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2323/hb2323_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2323_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2323/hb2323_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2323_00_0000/fisc_note_hb2323_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:43.065257+00:00"
+    "enriched_at": "2026-12-09T07:53:40.595492+00:00"
   },
   "HB2327": {
     "bill_number": "HB2327",
@@ -16510,7 +16510,7 @@
         "occurred_datetime": "2025-02-17T11:42:12",
         "session_date": "2025-02-17",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2327/cr_2025_hb2327_h_1386.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2327/cr_2025_hb2327_h_1386.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -16568,14 +16568,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2327/hb2327_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2327_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2327_01_0000/fisc_note_hb2327_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2327/hb2327_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2327_01_0000/fisc_note_hb2327_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2327/hb2327_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2327_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2327_01_0000/fisc_note_hb2327_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2327/hb2327_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2327_01_0000/fisc_note_hb2327_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:44.149821+00:00"
+    "enriched_at": "2026-12-09T07:53:41.733725+00:00"
   },
   "HB2328": {
     "bill_number": "HB2328",
@@ -16704,11 +16704,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2328/hb2328_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2328_00_0000/fisc_note_hb2328_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2328/hb2328_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2328_00_0000/fisc_note_hb2328_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:45.205387+00:00"
+    "enriched_at": "2026-12-09T07:53:42.857191+00:00"
   },
   "HB2329": {
     "bill_number": "HB2329",
@@ -16919,7 +16919,7 @@
         "occurred_datetime": "2026-02-09T14:50:44",
         "session_date": "2026-02-09",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2329_s_4586.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2329_s_4586.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -17019,7 +17019,7 @@
         "occurred_datetime": "2025-03-05T11:51:05",
         "session_date": "2025-03-05",
         "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1865/fa_2025_hb2329_h_1865.pdf"
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1865/fa_2025_hb2329_h_1865.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -17196,23 +17196,23 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2329_04_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2329_04_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2329_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2329_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2329_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2329_00_0000/fisc_note_hb2329_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2329_04_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2329_04_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2329_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2329_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2329_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2329/hb2329_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2329_00_0000/fisc_note_hb2329_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-08T00:01:46.335428+00:00"
+    "enriched_at": "2026-12-09T07:53:44.056842+00:00"
   },
   "_meta": {
-    "updated_at": "2026-12-08T22:37:10.585372+00:00",
+    "updated_at": "2026-12-09T07:53:44.056879+00:00",
     "total_bills": 899,
     "enriched_this_run": 75,
     "errors": 0

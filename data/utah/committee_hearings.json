@@ -1,5 +1,5 @@
 {
-  "last_fetched": "2026-12-08T22:35:59.645586+00:00",
+  "last_fetched": "2026-12-09T07:52:16.516001+00:00",
   "feed_url": "https://le.utah.gov/asp/billtrack/comrssfeed.asp?com=INTBUS|SPECWL|APPCRI|APPECD|INTEDW|INTEDU|SPEEJC|APPEXE|SPEFFO|SPEFED|APPGEN|SPEADM|INTGOC|INTHHS|APPHED|HSTBUS|HSTEDW|HSTEDU|HSTETH|HSTGOC|HSTHHS|HSTJUD|HSTLAW|SPEHEO|HSTNAE|HSTPOL|HSTPUT|HSTREV|HSTRUL|HSTTRA|INTJUD|INTLAW|SPEAUD|SPEMAN|SPELPC|SPELRD|SPESWD|SPEMCG|SPENAL|INTNAE|APPNAE|SPEOLY|INTPOL|APPPED|INTPUT|INTRIE|INTREV|SPERZC|SSTBUS|SPEBUS|SSTEDW|SPEEDW|SSTEDU|SPEEDU|SSTETH|SSTGOP|SPEGOV|SSTHHS|SPEHHS|SPESJC|SPEJUD|SSTJLC|SPELEC|SPESEO|SSTNAE|SPENAT|SPEPOL|SPERET|SSTREV|SPEREV|SSTRUL|SSTTPT|SPETRA|APPSOC|SUBOVE|APPTIF|INTTRA|TSKBHL|SPEUSL|SPEVMA",
   "entry_count": 73,
   "hearing_count": 557,
@@ -1394,20 +1394,25 @@
       "committee": "Elected Officials and Judicial Compensation Commission",
       "committee_code": "SPEEJC",
       "committee_link": "http://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJC",
-      "link": "http://le.utah.gov/Interim/2026/html/00004243.htm",
-      "url": "http://le.utah.gov/Interim/2026/html/00004243.htm",
-      "stream_url": "https://le.utah.gov/committee/committee.jsp?year=2026&amp;com=speejc</span",
+      "link": "http://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJC",
+      "url": "http://le.utah.gov/committee/committee.jsp?year=2026&com=SPEEJC",
+      "stream_url": "",
       "source": "State (Utah)",
       "state": "UT",
       "level": "state",
-      "description": "Committee meeting scheduled",
-      "agenda_items": [],
+      "description": "1. Welcome/Call to Order; 2. Review of August 2026 Meeting Minutes; 3. Review of November 202 Meeting Minutes",
+      "agenda_items": [
+        "1. Welcome/Call to Order",
+        "2. Review of August 2026 Meeting Minutes",
+        "3. Review of November 202 Meeting Minutes",
+        "4. Final Recommendations Discussion",
+        "5. Other Business/Adjourn"
+      ],
       "feed": "utah_committee_rss",
-      "notice_date": "Wednesday, December 9th",
+      "notice_date": "",
       "notice_time": "",
       "notice_place": "",
-      "livestream_url": "https://le.utah.gov/committee/committee.jsp?year=2026&amp;com=speejc</span",
-      "notice_enriched_at": "2026-11-24T02:31:21.794017+00:00"
+      "livestream_url": ""
     },
     {
       "title": "Elected Officials and Judicial Compensation Commission — 11/5/2026",
