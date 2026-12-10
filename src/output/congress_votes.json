@@ -1,5 +1,35 @@
 [
   {
+    "bill_type": "HR",
+    "bill_number": "11236",
+    "congress": 119,
+    "date": "2026-12-09",
+    "chamber": "House",
+    "result": "Failed",
+    "yeas": 242,
+    "nays": 177,
+    "tally_text": "Failed 242\u2013177",
+    "motion": "On Motion to Suspend the Rules and Pass",
+    "url": "https://www.congress.gov/votes/house/119-2/345",
+    "roll_number": 345,
+    "session": 2
+  },
+  {
+    "bill_type": "HR",
+    "bill_number": "11235",
+    "congress": 119,
+    "date": "2026-12-09",
+    "chamber": "House",
+    "result": "Passed",
+    "yeas": 296,
+    "nays": 126,
+    "tally_text": "Passed 296\u2013126",
+    "motion": "On Motion to Suspend the Rules and Pass",
+    "url": "https://www.congress.gov/votes/house/119-2/346",
+    "roll_number": 346,
+    "session": 2
+  },
+  {
     "bill_type": "SRES",
     "bill_number": "979",
     "congress": 119,
