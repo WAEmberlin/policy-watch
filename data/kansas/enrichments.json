@@ -17871,7 +17871,7 @@
     "enriched_at": "2026-12-10T14:48:50.194395+00:00"
   },
   "_meta": {
-    "updated_at": "2026-12-10T14:48:50.194423+00:00",
+    "updated_at": "2026-12-11T07:48:39.895180+00:00",
     "total_bills": 899,
     "enriched_this_run": 75,
     "errors": 0
@@ -17920,7 +17920,7 @@
         "journal_page_number": "2252",
         "occurred_datetime": "2026-03-24T11:15:18",
         "session_date": "2026-03-24",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 122, Nay 0, Absent 3"
       },
       {
         "action_code": "ccac_om_832",
@@ -17928,7 +17928,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-23T16:27:45",
         "session_date": "2026-03-23",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 38, Nay 0, Absent 2"
       },
       {
         "action_code": "ccr_rel_100",
@@ -17936,7 +17936,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-23T13:38:29",
         "session_date": "2026-03-23",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2331_s_4013.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2331_01_030326.pdf"
       },
       {
         "action_code": "ccac_om_370",
@@ -17970,7 +17972,7 @@
         "journal_page_number": "1410",
         "occurred_datetime": "2026-02-05T15:11:56",
         "session_date": "2026-02-05",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 38, Nay 0, Absent 2"
       },
       {
         "action_code": "cow_jcow_708",
@@ -17986,7 +17988,7 @@
         "journal_page_number": "1402",
         "occurred_datetime": "2026-02-04T16:35:54",
         "session_date": "2026-02-04",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Senator Faust Goudeau was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -17994,7 +17996,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-02-04T16:35:11",
         "session_date": "2026-02-04",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Faust Goudeau"
       },
       {
         "action_code": "cow_jcow_695",
@@ -18010,7 +18012,7 @@
         "journal_page_number": "1402",
         "occurred_datetime": "2026-02-04T15:11:26",
         "session_date": "2026-02-04",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Senator Clifford was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -18018,7 +18020,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-02-04T15:10:23",
         "session_date": "2026-02-04",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Clifford"
       },
       {
         "action_code": "cow_jcow_728",
@@ -18026,7 +18028,7 @@
         "journal_page_number": "1402",
         "occurred_datetime": "2026-02-04T15:08:54",
         "session_date": "2026-02-04",
-        "status": "Committee of the Whole - Amendment by was withdrawn"
+        "status": "Committee of the Whole - Amendment by Senator Faust Goudeau was withdrawn"
       },
       {
         "action_code": "cow_jcow_707",
@@ -18034,7 +18036,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-02-04T15:05:45",
         "session_date": "2026-02-04",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Faust Goudeau"
       },
       {
         "action_code": "cow_jcow_726",
@@ -18042,7 +18044,7 @@
         "journal_page_number": "1401",
         "occurred_datetime": "2026-02-04T15:04:05",
         "session_date": "2026-02-04",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Senator Tyson was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -18050,7 +18052,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-02-04T14:59:47",
         "session_date": "2026-02-04",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Tyson"
       },
       {
         "action_code": "cow_jcow_195",
@@ -18074,8 +18076,11 @@
         "journal_page_number": "1391",
         "occurred_datetime": "2026-02-02T15:02:50",
         "session_date": "2026-02-02",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2331_s_4013.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Federal and State Affairs",
+        "committee_names": [
+          "Senate Committee on Federal and State Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2331/cr_2026_hb2331_s_3285.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -18110,7 +18115,7 @@
         "journal_page_number": "382",
         "occurred_datetime": "2025-03-05T11:19:02",
         "session_date": "2025-03-05",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 118, Nay 0, Absent 7"
       },
       {
         "action_code": "cow_jcow_180",
@@ -18134,8 +18139,11 @@
         "journal_page_number": "354",
         "occurred_datetime": "2025-02-26T12:18:33",
         "session_date": "2025-02-26",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2331/cr_2025_hb2331_h_1631.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Federal and State Affairs",
+        "committee_names": [
+          "House Committee on Federal and State Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2331/cr_2025_hb2331_h_1631.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -18169,7 +18177,13 @@
     "latest_action_date": "2026-04-06T16:48:55",
     "committees": [
       {
+        "name": "Senate Committee on Federal and State Affairs"
+      },
+      {
         "name": "Committee on Federal and State Affairs"
+      },
+      {
+        "name": "House Committee on Federal and State Affairs"
       }
     ],
     "votes": [
@@ -18242,7 +18256,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2331_00_0000/fisc_note_hb2331_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:42.733765+00:00"
+    "enriched_at": "2026-12-11T07:47:08.712607+00:00"
   },
   "HB2332": {
     "bill_number": "HB2332",
@@ -18288,7 +18302,7 @@
         "journal_page_number": "2092",
         "occurred_datetime": "2026-03-10T11:37:43",
         "session_date": "2026-03-10",
-        "status": "Concurred with amendments"
+        "status": "Concurred with amendments; Yea 113, Nay 10, Absent 1"
       },
       {
         "action_code": "efa_fabc_343",
@@ -18296,7 +18310,7 @@
         "journal_page_number": "1605",
         "occurred_datetime": "2026-03-05T18:31:51",
         "session_date": "2026-03-05",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 36, Nay 2, Absent 2"
       },
       {
         "action_code": "fa_fabc_912",
@@ -18336,7 +18350,10 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-02T14:45:28",
         "session_date": "2026-03-02",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Federal and State Affairs",
+        "committee_names": [
+          "Senate Committee on Federal and State Affairs"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2332/cr_2026_hb2332_s_3934.pdf"
       },
       {
@@ -18372,7 +18389,7 @@
         "journal_page_number": "1612",
         "occurred_datetime": "2026-01-15T11:15:57",
         "session_date": "2026-01-15",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 120, Nay 0, Absent 5"
       },
       {
         "action_code": "ee_eng_225",
@@ -18396,7 +18413,7 @@
         "journal_page_number": "1606",
         "occurred_datetime": "2026-01-14T12:27:39",
         "session_date": "2026-01-14",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Estes was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -18404,7 +18421,7 @@
         "journal_page_number": "1606",
         "occurred_datetime": "2026-01-14T12:25:31",
         "session_date": "2026-01-14",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Estes"
       },
       {
         "action_code": "cow_jcow_195",
@@ -18444,8 +18461,11 @@
         "journal_page_number": "543",
         "occurred_datetime": "2025-03-19T12:22:04",
         "session_date": "2025-03-19",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2332/fa_2026_hb2332_h_2949.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Federal and State Affairs",
+        "committee_names": [
+          "House Committee on Federal and State Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2332/cr_2025_hb2332_h_2037.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -18479,7 +18499,13 @@
     "latest_action_date": "2026-03-20T17:01:12",
     "committees": [
       {
+        "name": "Senate Committee on Federal and State Affairs"
+      },
+      {
         "name": "Committee on Federal and State Affairs"
+      },
+      {
+        "name": "House Committee on Federal and State Affairs"
       }
     ],
     "votes": [
@@ -18539,7 +18565,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2332_00_0000/fisc_note_hb2332_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:43.798667+00:00"
+    "enriched_at": "2026-12-11T07:47:09.934217+00:00"
   },
   "HB2333": {
     "bill_number": "HB2333",
@@ -18561,7 +18587,7 @@
         "journal_page_number": "2592",
         "occurred_datetime": "2026-04-09T17:38:28",
         "session_date": "2026-04-09",
-        "status": "Motion to override veto prevailed"
+        "status": "Motion to override veto prevailed; Yea 29, Nay 11"
       },
       {
         "action_code": "gov_avm_885",
@@ -18569,7 +18595,7 @@
         "journal_page_number": "3195",
         "occurred_datetime": "2026-04-09T14:50:50",
         "session_date": "2026-04-09",
-        "status": "Motion to override veto prevailed"
+        "status": "Motion to override veto prevailed; Yea 85, Nay 38, Absent 2"
       },
       {
         "action_code": "gov_mg_154",
@@ -18601,7 +18627,7 @@
         "journal_page_number": "3074",
         "occurred_datetime": "2026-03-27T20:44:46",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 85, Nay 39, Absent 1"
       },
       {
         "action_code": "ccr_rel_100",
@@ -18609,7 +18635,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T17:53:27",
         "session_date": "2026-03-27",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2333_s_4605.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2333_02_032526am.pdf"
       },
       {
         "action_code": "ccac_om_832",
@@ -18617,7 +18645,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T17:16:29",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 28, Nay 12"
       },
       {
         "action_code": "ccac_ccr_375",
@@ -18651,7 +18679,8 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-26T08:55:45",
         "session_date": "2026-03-26",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2333_s_4588.pdf"
       },
       {
         "action_code": "ccac_cc_378",
@@ -18717,7 +18746,7 @@
         "journal_page_number": "328",
         "occurred_datetime": "2025-03-18T15:55:25",
         "session_date": "2025-03-18",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_191",
@@ -18749,8 +18778,11 @@
         "journal_page_number": "285",
         "occurred_datetime": "2025-03-11T15:02:11",
         "session_date": "2025-03-11",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2333_s_4605.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Financial Institutions and Insurance",
+        "committee_names": [
+          "Senate Committee on Financial Institutions and Insurance"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2333/cr_2025_hb2333_s_1829.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -18785,7 +18817,7 @@
         "journal_page_number": "320",
         "occurred_datetime": "2025-02-20T10:29:58",
         "session_date": "2025-02-20",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 117, Nay 6, Absent 2"
       },
       {
         "action_code": "cow_jcow_180",
@@ -18809,8 +18841,11 @@
         "journal_page_number": "270",
         "occurred_datetime": "2025-02-18T12:08:43",
         "session_date": "2025-02-18",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2333/cr_2025_hb2333_h_1488.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Insurance",
+        "committee_names": [
+          "House Committee on Insurance"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2333/cr_2025_hb2333_h_1488.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -18848,11 +18883,17 @@
         "status": "Introduced"
       }
     ],
-    "latest_action": "Motion to override veto prevailed",
+    "latest_action": "Motion to override veto prevailed; Yea 29, Nay 11",
     "latest_action_date": "2026-04-09T17:38:28",
     "committees": [
       {
+        "name": "Senate Committee on Financial Institutions and Insurance"
+      },
+      {
         "name": "Committee on Financial Institutions and Insurance"
+      },
+      {
+        "name": "House Committee on Insurance"
       },
       {
         "name": "Committee on Insurance"
@@ -18954,7 +18995,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2333_00_0000/fisc_note_hb2333_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:44.869995+00:00"
+    "enriched_at": "2026-12-11T07:47:11.156040+00:00"
   },
   "HB2336": {
     "bill_number": "HB2336",
@@ -19019,7 +19060,7 @@
         "journal_page_number": "598",
         "occurred_datetime": "2025-03-20T17:26:47",
         "session_date": "2025-03-20",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 109, Nay 9, Absent 7"
       },
       {
         "action_code": "fa_om_912",
@@ -19043,7 +19084,7 @@
         "journal_page_number": "566",
         "occurred_datetime": "2025-03-20T11:50:55",
         "session_date": "2025-03-20",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Smith was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -19051,7 +19092,7 @@
         "journal_page_number": "566",
         "occurred_datetime": "2025-03-20T11:46:18",
         "session_date": "2025-03-20",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Smith"
       },
       {
         "action_code": "cow_jcow_195",
@@ -19091,8 +19132,11 @@
         "journal_page_number": "500",
         "occurred_datetime": "2025-03-14T12:04:05",
         "session_date": "2025-03-14",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/2078/fa_2025_hb2336_h_2078.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Taxation",
+        "committee_names": [
+          "House Committee on Taxation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2336/cr_2025_hb2336_h_1905.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -19129,6 +19173,9 @@
         "name": "Committee on Assessment and Taxation"
       },
       {
+        "name": "House Committee on Taxation"
+      },
+      {
         "name": "Committee on Taxation"
       }
     ],
@@ -19158,7 +19205,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2336_00_0000/fisc_note_hb2336_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:46.057716+00:00"
+    "enriched_at": "2026-12-11T07:47:12.394680+00:00"
   },
   "HB2340": {
     "bill_number": "HB2340",
@@ -19199,8 +19246,11 @@
         "journal_page_number": "1071",
         "occurred_datetime": "2025-03-27T09:14:35",
         "session_date": "2025-03-27",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2340/cr_2025_hb2340_s_2237.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Commerce",
+        "committee_names": [
+          "Senate Committee on Commerce"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2340/cr_2025_hb2340_s_2237.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -19243,7 +19293,7 @@
         "journal_page_number": "322",
         "occurred_datetime": "2025-02-20T10:33:14",
         "session_date": "2025-02-20",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 94, Nay 29, Absent 2"
       },
       {
         "action_code": "cow_jcow_191",
@@ -19259,7 +19309,7 @@
         "journal_page_number": "298",
         "occurred_datetime": "2025-02-19T18:56:41",
         "session_date": "2025-02-19",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Xu was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -19267,7 +19317,7 @@
         "journal_page_number": "298",
         "occurred_datetime": "2025-02-19T18:54:27",
         "session_date": "2025-02-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Xu"
       },
       {
         "action_code": "cow_jcow_695",
@@ -19283,8 +19333,11 @@
         "journal_page_number": "267",
         "occurred_datetime": "2025-02-18T12:04:06",
         "session_date": "2025-02-18",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2340/fa_2025_hb2340_h_1541.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Commerce, Labor and Economic Development",
+        "committee_names": [
+          "House Committee on Commerce, Labor and Economic Development"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2340/cr_2025_hb2340_h_1406.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -19329,6 +19382,12 @@
         "name": "Committee on Commerce"
       },
       {
+        "name": "Senate Committee on Commerce"
+      },
+      {
+        "name": "House Committee on Commerce, Labor and Economic Development"
+      },
+      {
         "name": "Committee on Commerce, Labor and Economic Development"
       }
     ],
@@ -19359,7 +19418,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2340_00_0000/fisc_note_hb2340_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:47.206401+00:00"
+    "enriched_at": "2026-12-11T07:47:13.629636+00:00"
   },
   "HB2346": {
     "bill_number": "HB2346",
@@ -19413,7 +19472,7 @@
         "journal_page_number": "2504",
         "occurred_datetime": "2026-03-26T21:31:29",
         "session_date": "2026-03-26",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 105, Nay 16, Absent 4"
       },
       {
         "action_code": "ccac_om_832",
@@ -19421,7 +19480,7 @@
         "journal_page_number": "1935",
         "occurred_datetime": "2026-03-26T15:31:01",
         "session_date": "2026-03-26",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 26, Nay 13, Absent 1"
       },
       {
         "action_code": "ccr_rel_100",
@@ -19429,7 +19488,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-26T13:45:34",
         "session_date": "2026-03-26",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2346_s_4589.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2346_01_032511am.pdf"
       },
       {
         "action_code": "ccac_cc_378",
@@ -19475,7 +19536,7 @@
         "journal_page_number": "1732",
         "occurred_datetime": "2026-03-19T12:51:16",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 28, Nay 12"
       },
       {
         "action_code": "cow_jcow_191",
@@ -19491,7 +19552,7 @@
         "journal_page_number": "1708",
         "occurred_datetime": "2026-03-18T17:03:58",
         "session_date": "2026-03-18",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Senator Peck was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -19499,7 +19560,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-18T17:01:50",
         "session_date": "2026-03-18",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Peck"
       },
       {
         "action_code": "cow_jcow_726",
@@ -19507,7 +19568,7 @@
         "journal_page_number": "1708",
         "occurred_datetime": "2026-03-18T17:01:01",
         "session_date": "2026-03-18",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Senator Dietrich was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -19515,7 +19576,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-18T16:58:48",
         "session_date": "2026-03-18",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Dietrich"
       },
       {
         "action_code": "cow_jcow_695",
@@ -19531,8 +19592,11 @@
         "journal_page_number": "1687",
         "occurred_datetime": "2026-03-17T15:15:01",
         "session_date": "2026-03-17",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2346_s_4589.pdf"
+        "status": "Committee Report recommending bill be passed by Senate Committee on Commerce",
+        "committee_names": [
+          "Senate Committee on Commerce"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2346/cr_2026_hb2346_s_4335.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -19567,7 +19631,7 @@
         "journal_page_number": "2005",
         "occurred_datetime": "2026-02-19T16:18:16",
         "session_date": "2026-02-19",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 95, Nay 21, Absent 9"
       },
       {
         "action_code": "fa_om_912",
@@ -19591,7 +19655,7 @@
         "journal_page_number": "2002",
         "occurred_datetime": "2026-02-19T11:49:18",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Tarwater was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -19599,7 +19663,7 @@
         "journal_page_number": "2002",
         "occurred_datetime": "2026-02-19T11:48:02",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Tarwater"
       },
       {
         "action_code": "cow_jcow_195",
@@ -19623,8 +19687,11 @@
         "journal_page_number": "1811",
         "occurred_datetime": "2026-02-13T11:07:31",
         "session_date": "2026-02-13",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2346/fa_2026_hb2346_h_3862.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Commerce, Labor and Economic Development",
+        "committee_names": [
+          "House Committee on Commerce, Labor and Economic Development"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2346/cr_2026_hb2346_h_3618.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -19651,8 +19718,11 @@
         "journal_page_number": "555",
         "occurred_datetime": "2025-03-19T16:05:12",
         "session_date": "2025-03-19",
-        "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2346/fa_2026_hb2346_h_3862.pdf"
+        "status": "Committee Report recommending substitute bill be passed by House Committee on Commerce, Labor and Economic Development",
+        "committee_names": [
+          "House Committee on Commerce, Labor and Economic Development"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2346/cr_2025_hb2346_h_2055.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -19708,7 +19778,13 @@
     "latest_action_date": "2026-04-13T15:13:35",
     "committees": [
       {
+        "name": "Senate Committee on Commerce"
+      },
+      {
         "name": "Committee on Commerce"
+      },
+      {
+        "name": "House Committee on Commerce, Labor and Economic Development"
       },
       {
         "name": "Committee on Commerce, Labor and Economic Development"
@@ -19790,7 +19866,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2346_00_0000/fisc_note_hb2346_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:48.624627+00:00"
+    "enriched_at": "2026-12-11T07:47:14.880072+00:00"
   },
   "HB2347": {
     "bill_number": "HB2347",
@@ -19844,7 +19920,7 @@
         "journal_page_number": "1657",
         "occurred_datetime": "2026-01-28T11:26:22",
         "session_date": "2026-01-28",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 119, Nay 4, Absent 2"
       },
       {
         "action_code": "ccac_om_832",
@@ -19852,7 +19928,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-01-27T15:05:05",
         "session_date": "2026-01-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 39, Nay 0, Absent 1"
       },
       {
         "action_code": "ccr_rel_100",
@@ -19860,7 +19936,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-01-26T12:25:41",
         "session_date": "2026-01-26",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2347_s_2924.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2347_02_0000.pdf"
       },
       {
         "action_code": "ccac_om_370",
@@ -19894,7 +19972,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2025-03-27T16:09:43",
         "session_date": "2025-03-27",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/ccr_2025_hb2347_s_2214.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2347_01_0325.pdf"
       },
       {
         "action_code": "ccac_om_832",
@@ -19902,7 +19982,7 @@
         "journal_page_number": "1069",
         "occurred_datetime": "2025-03-27T16:09:32",
         "session_date": "2025-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 40, Nay 0"
       },
       {
         "action_code": "ccac_om_370",
@@ -19936,7 +20016,7 @@
         "journal_page_number": "292",
         "occurred_datetime": "2025-03-12T15:34:03",
         "session_date": "2025-03-12",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 39, Nay 0, Absent 1"
       },
       {
         "action_code": "cow_jcow_191",
@@ -19968,8 +20048,11 @@
         "journal_page_number": "231",
         "occurred_datetime": "2025-03-05T15:22:35",
         "session_date": "2025-03-05",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2347_s_2924.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Judiciary",
+        "committee_names": [
+          "Senate Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2347/cr_2025_hb2347_s_1724.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -20012,7 +20095,7 @@
         "journal_page_number": "332",
         "occurred_datetime": "2025-02-20T17:11:58",
         "session_date": "2025-02-20",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 122, Nay 1, Absent 2"
       },
       {
         "action_code": "fa_om_912",
@@ -20052,8 +20135,11 @@
         "journal_page_number": "271",
         "occurred_datetime": "2025-02-18T12:10:08",
         "session_date": "2025-02-18",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2347/cr_2025_hb2347_h_1479.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2347/cr_2025_hb2347_h_1479.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -20087,7 +20173,13 @@
     "latest_action_date": "2026-02-06T13:04:22",
     "committees": [
       {
+        "name": "Senate Committee on Judiciary"
+      },
+      {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -20173,7 +20265,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2347_00_0000/fisc_note_hb2347_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:49.863802+00:00"
+    "enriched_at": "2026-12-11T07:47:16.130769+00:00"
   },
   "HB2349": {
     "bill_number": "HB2349",
@@ -20230,7 +20322,7 @@
         "journal_page_number": "454",
         "occurred_datetime": "2025-03-13T12:42:34",
         "session_date": "2025-03-13",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 120, Nay 3, Absent 2"
       },
       {
         "action_code": "fa_om_912",
@@ -20270,8 +20362,11 @@
         "journal_page_number": "412",
         "occurred_datetime": "2025-03-07T13:07:46",
         "session_date": "2025-03-07",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2349/cr_2025_hb2349_h_1777.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2349/cr_2025_hb2349_h_1777.pdf"
       },
       {
         "action_code": "cref_cref_500",
@@ -20330,6 +20425,9 @@
         "name": "Committee on Judiciary"
       },
       {
+        "name": "House Committee on Judiciary"
+      },
+      {
         "name": "Committee on Federal and State Affairs"
       }
     ],
@@ -20357,7 +20455,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2349_00_0000/fisc_note_hb2349_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:50.899855+00:00"
+    "enriched_at": "2026-12-11T07:47:17.327189+00:00"
   },
   "HB2352": {
     "bill_number": "HB2352",
@@ -20414,7 +20512,7 @@
         "journal_page_number": "2013",
         "occurred_datetime": "2026-02-19T16:36:06",
         "session_date": "2026-02-19",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 111, Nay 5, Absent 9"
       },
       {
         "action_code": "fa_om_912",
@@ -20438,7 +20536,7 @@
         "journal_page_number": "2004",
         "occurred_datetime": "2026-02-19T16:10:31",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Lewis was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -20446,7 +20544,7 @@
         "journal_page_number": "2004",
         "occurred_datetime": "2026-02-19T16:10:06",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Lewis"
       },
       {
         "action_code": "cow_jcow_695",
@@ -20462,8 +20560,11 @@
         "journal_page_number": "1755",
         "occurred_datetime": "2026-02-06T11:42:52",
         "session_date": "2026-02-06",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2352/fa_2026_hb2352_h_3509.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2352/cr_2026_hb2352_h_3459.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -20506,6 +20607,9 @@
     "committees": [
       {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -20533,7 +20637,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2352_00_0000/fisc_note_hb2352_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:51.950492+00:00"
+    "enriched_at": "2026-12-11T07:47:18.554921+00:00"
   },
   "HB2357": {
     "bill_number": "HB2357",
@@ -20579,7 +20683,7 @@
         "journal_page_number": "3110",
         "occurred_datetime": "2026-03-27T23:56:08",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 118, Nay 3, Absent 4"
       },
       {
         "action_code": "ccac_om_832",
@@ -20587,7 +20691,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T19:33:31",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 36, Nay 4"
       },
       {
         "action_code": "ccr_rel_100",
@@ -20595,7 +20699,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T17:34:37",
         "session_date": "2026-03-27",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2357_s_4636.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2357_01_0327am.pdf"
       },
       {
         "action_code": "ccac_om_370",
@@ -20629,7 +20735,7 @@
         "journal_page_number": "1754",
         "occurred_datetime": "2026-03-19T19:47:46",
         "session_date": "2026-03-19",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 33, Nay 7"
       },
       {
         "action_code": "fa_fabc_912",
@@ -20653,7 +20759,7 @@
         "journal_page_number": "1721",
         "occurred_datetime": "2026-03-19T17:18:59",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Senator Holscher was rejected"
       },
       {
         "action_code": "cow_jcow_707",
@@ -20661,7 +20767,7 @@
         "journal_page_number": "1720",
         "occurred_datetime": "2026-03-19T17:08:25",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Holscher"
       },
       {
         "action_code": "cow_jcow_726",
@@ -20669,7 +20775,7 @@
         "journal_page_number": "1721",
         "occurred_datetime": "2026-03-19T17:07:40",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Senator Claeys was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -20677,7 +20783,7 @@
         "journal_page_number": "1720",
         "occurred_datetime": "2026-03-19T17:00:49",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Claeys"
       },
       {
         "action_code": "cow_jcow_727",
@@ -20685,7 +20791,7 @@
         "journal_page_number": "1721",
         "occurred_datetime": "2026-03-19T16:57:38",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Senator Faust Goudeau was rejected"
       },
       {
         "action_code": "cow_jcow_707",
@@ -20693,7 +20799,7 @@
         "journal_page_number": "1720",
         "occurred_datetime": "2026-03-19T16:54:27",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Faust Goudeau"
       },
       {
         "action_code": "cow_jcow_727",
@@ -20701,7 +20807,7 @@
         "journal_page_number": "1721",
         "occurred_datetime": "2026-03-19T16:48:38",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Senator Rose was rejected"
       },
       {
         "action_code": "cow_jcow_707",
@@ -20709,7 +20815,7 @@
         "journal_page_number": "1720",
         "occurred_datetime": "2026-03-19T16:41:45",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Rose"
       },
       {
         "action_code": "cow_jcow_726",
@@ -20717,7 +20823,7 @@
         "journal_page_number": "1720",
         "occurred_datetime": "2026-03-19T16:41:05",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Senator Owens was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -20725,7 +20831,7 @@
         "journal_page_number": "1719",
         "occurred_datetime": "2026-03-19T16:39:57",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Owens"
       },
       {
         "action_code": "cow_jcow_195",
@@ -20749,8 +20855,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-18T13:12:53",
         "session_date": "2026-03-18",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2357_s_4636.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Commerce",
+        "committee_names": [
+          "Senate Committee on Commerce"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2357/cr_2026_hb2357_s_4392.pdf"
       },
       {
         "action_code": "cref_cref_290",
@@ -20796,7 +20905,7 @@
         "journal_page_number": "2010",
         "occurred_datetime": "2026-02-19T16:27:12",
         "session_date": "2026-02-19",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 107, Nay 9, Absent 9"
       },
       {
         "action_code": "fa_om_912",
@@ -20820,7 +20929,7 @@
         "journal_page_number": "2003",
         "occurred_datetime": "2026-02-19T14:10:49",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Howerton was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -20828,7 +20937,7 @@
         "journal_page_number": "2003",
         "occurred_datetime": "2026-02-19T13:54:39",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Howerton"
       },
       {
         "action_code": "cow_jcow_195",
@@ -20852,8 +20961,11 @@
         "journal_page_number": "1913",
         "occurred_datetime": "2026-02-17T18:23:20",
         "session_date": "2026-02-17",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2357/fa_2026_hb2357_h_3858.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2357/cr_2026_hb2357_h_3819.pdf"
       },
       {
         "action_code": "cref_cref_316",
@@ -20872,8 +20984,11 @@
         "journal_page_number": "1788",
         "occurred_datetime": "2026-02-11T13:10:21",
         "session_date": "2026-02-11",
-        "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2357/fa_2026_hb2357_h_3858.pdf"
+        "status": "Committee Report recommending substitute bill be passed by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2357/cr_2026_hb2357_h_3533.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -20907,10 +21022,16 @@
     "latest_action_date": "2026-04-09T17:53:52",
     "committees": [
       {
+        "name": "Senate Committee on Commerce"
+      },
+      {
         "name": "Committee on Commerce"
       },
       {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -20988,7 +21109,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2357_00_0000/fisc_note_hb2357_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:53.002851+00:00"
+    "enriched_at": "2026-12-11T07:47:19.787370+00:00"
   },
   "HB2363": {
     "bill_number": "HB2363",
@@ -21054,7 +21175,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2363_00_0000/fisc_note_hb2363_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:54.034313+00:00"
+    "enriched_at": "2026-12-11T07:47:20.966974+00:00"
   },
   "HB2364": {
     "bill_number": "HB2364",
@@ -21103,7 +21224,7 @@
         "journal_page_number": "1932",
         "occurred_datetime": "2026-02-18T09:54:08",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 123, Nay 1, Absent 1"
       },
       {
         "action_code": "cow_jcow_180",
@@ -21127,7 +21248,10 @@
         "journal_page_number": "1775",
         "occurred_datetime": "2026-02-10T11:57:19",
         "session_date": "2026-02-10",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by House Committee on Health and Human Services",
+        "committee_names": [
+          "House Committee on Health and Human Services"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2364/cr_2026_hb2364_h_3516.pdf"
       },
       {
@@ -21165,6 +21289,9 @@
         "name": "Committee on Public Health and Welfare"
       },
       {
+        "name": "House Committee on Health and Human Services"
+      },
+      {
         "name": "Committee on Health and Human Services"
       }
     ],
@@ -21191,7 +21318,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2364_00_0000/fisc_note_hb2364_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:55.072188+00:00"
+    "enriched_at": "2026-12-11T07:47:22.162865+00:00"
   },
   "HB2365": {
     "bill_number": "HB2365",
@@ -21237,7 +21364,7 @@
         "journal_page_number": "2887",
         "occurred_datetime": "2026-03-27T12:15:54",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 76, Nay 49"
       },
       {
         "action_code": "ccr_rel_100",
@@ -21245,7 +21372,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-26T21:38:52",
         "session_date": "2026-03-26",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2365_s_4587.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2365_02_0324pm.pdf"
       },
       {
         "action_code": "ccr_rel_100",
@@ -21253,7 +21382,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-26T21:20:26",
         "session_date": "2026-03-26",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2365_s_4587.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2365_02_0324pm.pdf"
       },
       {
         "action_code": "ccac_om_832",
@@ -21261,7 +21392,7 @@
         "journal_page_number": "1959",
         "occurred_datetime": "2026-03-26T20:28:51",
         "session_date": "2026-03-26",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 34, Nay 5, Absent 1"
       },
       {
         "action_code": "ccr_rel_100",
@@ -21269,7 +21400,8 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-26T20:02:32",
         "session_date": "2026-03-26",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2365_s_4587.pdf"
       },
       {
         "action_code": "ccac_ccr_375",
@@ -21303,7 +21435,8 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-25T08:28:43",
         "session_date": "2026-03-25",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2365_s_4554.pdf"
       },
       {
         "action_code": "ccac_om_370",
@@ -21337,7 +21470,7 @@
         "journal_page_number": "357",
         "occurred_datetime": "2025-03-19T17:56:51",
         "session_date": "2025-03-19",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "fa_fabc_912",
@@ -21377,8 +21510,11 @@
         "journal_page_number": "314",
         "occurred_datetime": "2025-03-17T16:03:53",
         "session_date": "2025-03-17",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2365_s_4587.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Public Health and Welfare",
+        "committee_names": [
+          "Senate Committee on Public Health and Welfare"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2365/cr_2025_hb2365_s_1918.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -21421,7 +21557,7 @@
         "journal_page_number": "323",
         "occurred_datetime": "2025-02-20T10:37:17",
         "session_date": "2025-02-20",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 121, Nay 2, Absent 2"
       },
       {
         "action_code": "cow_jcow_191",
@@ -21437,7 +21573,7 @@
         "journal_page_number": "298",
         "occurred_datetime": "2025-02-19T19:35:34",
         "session_date": "2025-02-19",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Representative Sutton was rejected"
       },
       {
         "action_code": "cow_jcow_707",
@@ -21445,7 +21581,7 @@
         "journal_page_number": "298",
         "occurred_datetime": "2025-02-19T19:30:21",
         "session_date": "2025-02-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Sutton"
       },
       {
         "action_code": "cow_jcow_195",
@@ -21469,8 +21605,11 @@
         "journal_page_number": "270",
         "occurred_datetime": "2025-02-18T12:08:32",
         "session_date": "2025-02-18",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1585/fa_2025_hb2365_h_1585.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Health and Human Services",
+        "committee_names": [
+          "House Committee on Health and Human Services"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2365/cr_2025_hb2365_h_1456.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -21504,7 +21643,13 @@
     "latest_action_date": "2026-04-10T17:51:32",
     "committees": [
       {
+        "name": "Senate Committee on Public Health and Welfare"
+      },
+      {
         "name": "Committee on Public Health and Welfare"
+      },
+      {
+        "name": "House Committee on Health and Human Services"
       },
       {
         "name": "Committee on Health and Human Services"
@@ -21579,7 +21724,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2365_00_0000/fisc_note_hb2365_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:56.311625+00:00"
+    "enriched_at": "2026-12-11T07:47:23.387674+00:00"
   },
   "HB2366": {
     "bill_number": "HB2366",
@@ -21601,7 +21746,7 @@
         "journal_page_number": "2011",
         "occurred_datetime": "2026-02-19T16:30:28",
         "session_date": "2026-02-19",
-        "status": "Emergency Final Action - Not passed"
+        "status": "Emergency Final Action - Not passed; Yea 58, Nay 58, Absent 9"
       },
       {
         "action_code": "fa_om_912",
@@ -21625,7 +21770,7 @@
         "journal_page_number": "2003",
         "occurred_datetime": "2026-02-19T14:45:04",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Carpenter was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -21633,7 +21778,7 @@
         "journal_page_number": "2003",
         "occurred_datetime": "2026-02-19T14:43:05",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Carpenter"
       },
       {
         "action_code": "cow_jcow_195",
@@ -21657,8 +21802,11 @@
         "journal_page_number": "1898",
         "occurred_datetime": "2026-02-17T18:26:36",
         "session_date": "2026-02-17",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2366/fa_2026_hb2366_h_3859.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Health and Human Services",
+        "committee_names": [
+          "House Committee on Health and Human Services"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2366/cr_2026_hb2366_h_3707.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -21704,9 +21852,12 @@
         "status": "Introduced"
       }
     ],
-    "latest_action": "Emergency Final Action - Not passed",
+    "latest_action": "Emergency Final Action - Not passed; Yea 58, Nay 58, Absent 9",
     "latest_action_date": "2026-02-19T16:30:28",
     "committees": [
+      {
+        "name": "House Committee on Health and Human Services"
+      },
       {
         "name": "Committee on Health and Human Services"
       }
@@ -21737,7 +21888,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2366_00_0000/fisc_note_hb2366_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:57.530678+00:00"
+    "enriched_at": "2026-12-11T07:47:24.639542+00:00"
   },
   "HB2368": {
     "bill_number": "HB2368",
@@ -21767,7 +21918,7 @@
         "journal_page_number": "2352",
         "occurred_datetime": "2026-03-17T13:02:27",
         "session_date": "2026-03-17",
-        "status": "Committee of the Whole - Motion by to rerefer to House Committee on Health and Human Services",
+        "status": "Committee of the Whole - Motion by Representative Wasinger to rerefer to House Committee on Health and Human Services",
         "committee_names": [
           "Committee on Health and Human Services"
         ]
@@ -21778,7 +21929,7 @@
         "journal_page_number": "2151",
         "occurred_datetime": "2026-03-17T12:51:53",
         "session_date": "2026-03-17",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Carpenter"
       },
       {
         "action_code": "cow_jcow_695",
@@ -21818,8 +21969,11 @@
         "journal_page_number": "1824",
         "occurred_datetime": "2026-02-16T13:03:23",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/4198/fa_2026_hb2368_h_4198.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Health and Human Services",
+        "committee_names": [
+          "House Committee on Health and Human Services"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2368/cr_2026_hb2368_h_3633.pdf"
       },
       {
         "action_code": "cref_cref_290",
@@ -21878,6 +22032,9 @@
         "name": "Committee on Health and Human Services"
       },
       {
+        "name": "House Committee on Health and Human Services"
+      },
+      {
         "name": "Committee on Federal and State Affairs"
       }
     ],
@@ -21890,7 +22047,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2368_00_0000/fisc_note_hb2368_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:58.553935+00:00"
+    "enriched_at": "2026-12-11T07:47:25.838434+00:00"
   },
   "HB2369": {
     "bill_number": "HB2369",
@@ -22006,7 +22163,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2369_00_0000/fisc_note_hb2369_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:39:59.563290+00:00"
+    "enriched_at": "2026-12-11T07:47:27.015365+00:00"
   },
   "HB2372": {
     "bill_number": "HB2372",
@@ -22028,7 +22185,7 @@
         "journal_page_number": "2592",
         "occurred_datetime": "2026-04-09T17:38:56",
         "session_date": "2026-04-09",
-        "status": "Motion to override veto prevailed"
+        "status": "Motion to override veto prevailed; Yea 31, Nay 9"
       },
       {
         "action_code": "gov_avm_885",
@@ -22036,7 +22193,7 @@
         "journal_page_number": "3196",
         "occurred_datetime": "2026-04-09T15:08:50",
         "session_date": "2026-04-09",
-        "status": "Motion to override veto prevailed"
+        "status": "Motion to override veto prevailed; Yea 85, Nay 38, Absent 2"
       },
       {
         "action_code": "gov_mg_154",
@@ -22060,7 +22217,7 @@
         "journal_page_number": "2930",
         "occurred_datetime": "2026-03-27T14:36:19",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 85, Nay 39, Absent 1"
       },
       {
         "action_code": "ccac_om_832",
@@ -22068,7 +22225,7 @@
         "journal_page_number": "1968",
         "occurred_datetime": "2026-03-26T22:12:44",
         "session_date": "2026-03-26",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 30, Nay 9, Absent 1"
       },
       {
         "action_code": "ccr_rel_100",
@@ -22076,7 +22233,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-26T20:38:08",
         "session_date": "2026-03-26",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2372_s_4610.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2372_02_0325am.pdf"
       },
       {
         "action_code": "ccac_ccr_375",
@@ -22110,7 +22269,8 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-26T08:07:18",
         "session_date": "2026-03-26",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2372_s_4585.pdf"
       },
       {
         "action_code": "ccac_om_370",
@@ -22144,7 +22304,7 @@
         "journal_page_number": "1733",
         "occurred_datetime": "2026-03-19T12:52:33",
         "session_date": "2026-03-19",
-        "status": "Final Action - Substitute passed"
+        "status": "Final Action - Substitute passed; Yea 31, Nay 9"
       },
       {
         "action_code": "cow_jcow_196",
@@ -22176,8 +22336,11 @@
         "journal_page_number": "1635",
         "occurred_datetime": "2026-03-10T16:16:44",
         "session_date": "2026-03-10",
-        "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2372_s_4610.pdf"
+        "status": "Committee Report recommending substitute bill be passed by Senate Committee on Federal and State Affairs",
+        "committee_names": [
+          "Senate Committee on Federal and State Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2372/cr_2026_hb2372_s_4142.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -22204,7 +22367,7 @@
         "journal_page_number": "383",
         "occurred_datetime": "2025-03-05T11:20:38",
         "session_date": "2025-03-05",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 118, Nay 0, Absent 7"
       },
       {
         "action_code": "ee_eng_225",
@@ -22244,8 +22407,11 @@
         "journal_page_number": "363",
         "occurred_datetime": "2025-02-27T12:52:53",
         "session_date": "2025-02-27",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2372/cr_2025_hb2372_h_1632.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Federal and State Affairs",
+        "committee_names": [
+          "House Committee on Federal and State Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2372/cr_2025_hb2372_h_1632.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -22275,11 +22441,17 @@
         "status": "Introduced"
       }
     ],
-    "latest_action": "Motion to override veto prevailed",
+    "latest_action": "Motion to override veto prevailed; Yea 31, Nay 9",
     "latest_action_date": "2026-04-09T17:38:56",
     "committees": [
       {
+        "name": "Senate Committee on Federal and State Affairs"
+      },
+      {
         "name": "Committee on Federal and State Affairs"
+      },
+      {
+        "name": "House Committee on Federal and State Affairs"
       }
     ],
     "votes": [
@@ -22379,7 +22551,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2372_00_0000/fisc_note_hb2372_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:00.625681+00:00"
+    "enriched_at": "2026-12-11T07:47:28.235763+00:00"
   },
   "HB2374": {
     "bill_number": "HB2374",
@@ -22417,7 +22589,7 @@
         "journal_page_number": "1733",
         "occurred_datetime": "2026-03-19T12:52:54",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_180",
@@ -22441,7 +22613,10 @@
         "journal_page_number": "1663",
         "occurred_datetime": "2026-03-16T16:05:43",
         "session_date": "2026-03-16",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by Senate Committee on Education",
+        "committee_names": [
+          "Senate Committee on Education"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2374/cr_2026_hb2374_s_4331.pdf"
       },
       {
@@ -22485,7 +22660,7 @@
         "journal_page_number": "1932",
         "occurred_datetime": "2026-02-18T09:55:09",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 119, Nay 5, Absent 1"
       },
       {
         "action_code": "cow_jcow_191",
@@ -22517,7 +22692,10 @@
         "journal_page_number": "1812",
         "occurred_datetime": "2026-02-13T11:22:52",
         "session_date": "2026-02-13",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Higher Education Budget",
+        "committee_names": [
+          "House Committee on Higher Education Budget"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2374/cr_2026_hb2374_h_3622.pdf"
       },
       {
@@ -22563,7 +22741,13 @@
     "latest_action_date": "2026-04-06T16:48:59",
     "committees": [
       {
+        "name": "Senate Committee on Education"
+      },
+      {
         "name": "Committee on Education"
+      },
+      {
+        "name": "House Committee on Higher Education Budget"
       },
       {
         "name": "Committee on Higher Education Budget"
@@ -22611,7 +22795,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2374_00_0000/fisc_note_hb2374_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:01.683699+00:00"
+    "enriched_at": "2026-12-11T07:47:29.456274+00:00"
   },
   "HB2375": {
     "bill_number": "HB2375",
@@ -22782,7 +22966,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2375_00_0000/fisc_note_hb2375_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:02.744727+00:00"
+    "enriched_at": "2026-12-11T07:47:30.672749+00:00"
   },
   "HB2377": {
     "bill_number": "HB2377",
@@ -22847,7 +23031,7 @@
         "journal_page_number": "598",
         "occurred_datetime": "2025-03-20T17:27:33",
         "session_date": "2025-03-20",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 118, Nay 0, Absent 7"
       },
       {
         "action_code": "fa_om_912",
@@ -22887,8 +23071,11 @@
         "journal_page_number": "545",
         "occurred_datetime": "2025-03-19T12:23:19",
         "session_date": "2025-03-19",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2377/cr_2025_hb2377_h_2072.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Taxation",
+        "committee_names": [
+          "House Committee on Taxation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2377/cr_2025_hb2377_h_2072.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -22925,6 +23112,9 @@
         "name": "Committee on Assessment and Taxation"
       },
       {
+        "name": "House Committee on Taxation"
+      },
+      {
         "name": "Committee on Taxation"
       }
     ],
@@ -22952,7 +23142,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2377_00_0000/fisc_note_hb2377_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:03.801974+00:00"
+    "enriched_at": "2026-12-11T07:47:31.878248+00:00"
   },
   "HB2378": {
     "bill_number": "HB2378",
@@ -22990,7 +23180,7 @@
         "journal_page_number": "1734",
         "occurred_datetime": "2026-03-19T12:53:15",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 39, Nay 1"
       },
       {
         "action_code": "cow_jcow_180",
@@ -23014,7 +23204,10 @@
         "journal_page_number": "1605",
         "occurred_datetime": "2026-03-05T18:19:04",
         "session_date": "2026-03-05",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by Senate Committee on Judiciary",
+        "committee_names": [
+          "Senate Committee on Judiciary"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2378/cr_2026_hb2378_s_4099.pdf"
       },
       {
@@ -23050,7 +23243,7 @@
         "journal_page_number": "398",
         "occurred_datetime": "2025-03-06T11:09:54",
         "session_date": "2025-03-06",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 114, Nay 8, Absent 3"
       },
       {
         "action_code": "ee_eng_225",
@@ -23074,7 +23267,7 @@
         "journal_page_number": "384",
         "occurred_datetime": "2025-03-05T11:40:39",
         "session_date": "2025-03-05",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Carpenter was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -23082,7 +23275,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2025-03-05T11:39:26",
         "session_date": "2025-03-05",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Carpenter"
       },
       {
         "action_code": "cow_jcow_195",
@@ -23106,8 +23299,11 @@
         "journal_page_number": "363",
         "occurred_datetime": "2025-02-27T12:51:58",
         "session_date": "2025-02-27",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2378/fa_2025_hb2378_h_1705.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Federal and State Affairs",
+        "committee_names": [
+          "House Committee on Federal and State Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2378/cr_2025_hb2378_h_1629.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -23141,7 +23337,13 @@
     "latest_action_date": "2026-04-06T16:49:03",
     "committees": [
       {
+        "name": "Senate Committee on Judiciary"
+      },
+      {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Federal and State Affairs"
       },
       {
         "name": "Committee on Federal and State Affairs"
@@ -23188,7 +23390,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2378_00_0000/fisc_note_hb2378_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:04.881455+00:00"
+    "enriched_at": "2026-12-11T07:47:33.122839+00:00"
   },
   "HB2385": {
     "bill_number": "HB2385",
@@ -23262,7 +23464,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2385_00_0000/fisc_note_hb2385_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:05.899462+00:00"
+    "enriched_at": "2026-12-11T07:47:34.320814+00:00"
   },
   "HB2388": {
     "bill_number": "HB2388",
@@ -23328,7 +23530,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2388_00_0000/fisc_note_hb2388_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:06.918264+00:00"
+    "enriched_at": "2026-12-11T07:47:35.536083+00:00"
   },
   "HB2390": {
     "bill_number": "HB2390",
@@ -23385,7 +23587,7 @@
         "journal_page_number": "486",
         "occurred_datetime": "2025-03-14T11:11:36",
         "session_date": "2025-03-14",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 105, Nay 11, Absent 9"
       },
       {
         "action_code": "ccal_rcc_850",
@@ -23417,8 +23619,10 @@
         "journal_page_number": "431",
         "occurred_datetime": "2025-03-11T12:45:40",
         "session_date": "2025-03-11",
-        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by",
-        "amendment_report": "/api/v1/files/?apn=b2023_24/year2/ready_for_publication/floor_amendments/1425/fa_2023_hb2390_h_1425.pdf"
+        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by House Committee on Taxation",
+        "committee_names": [
+          "House Committee on Taxation"
+        ]
       },
       {
         "action_code": "misc_he_200",
@@ -23455,6 +23659,9 @@
         "name": "Committee on Assessment and Taxation"
       },
       {
+        "name": "House Committee on Taxation"
+      },
+      {
         "name": "Committee on Taxation"
       }
     ],
@@ -23481,7 +23688,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2390_00_0000/fisc_note_hb2390_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:07.949797+00:00"
+    "enriched_at": "2026-12-11T07:47:36.747775+00:00"
   },
   "HB2393": {
     "bill_number": "HB2393",
@@ -23519,7 +23726,7 @@
         "journal_page_number": "1713",
         "occurred_datetime": "2026-03-18T10:24:19",
         "session_date": "2026-03-18",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 25, Nay 15"
       },
       {
         "action_code": "cow_jcow_180",
@@ -23543,7 +23750,10 @@
         "journal_page_number": "1635",
         "occurred_datetime": "2026-03-10T16:18:23",
         "session_date": "2026-03-10",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by Senate Committee on Ways and Means",
+        "committee_names": [
+          "Senate Committee on Ways and Means"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2393/cr_2026_hb2393_s_4179.pdf"
       },
       {
@@ -23587,7 +23797,7 @@
         "journal_page_number": "1933",
         "occurred_datetime": "2026-02-18T09:55:53",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 117, Nay 7, Absent 1"
       },
       {
         "action_code": "cow_jcow_191",
@@ -23603,7 +23813,7 @@
         "journal_page_number": "1887",
         "occurred_datetime": "2026-02-17T15:09:48",
         "session_date": "2026-02-17",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative VanHouden was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -23611,7 +23821,7 @@
         "journal_page_number": "1887",
         "occurred_datetime": "2026-02-17T15:08:58",
         "session_date": "2026-02-17",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative VanHouden"
       },
       {
         "action_code": "cr_rsc_281",
@@ -23619,8 +23829,11 @@
         "journal_page_number": "376",
         "occurred_datetime": "2025-03-04T11:22:41",
         "session_date": "2025-03-04",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2393/fa_2026_hb2393_h_3815.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on General Government Budget",
+        "committee_names": [
+          "House Committee on General Government Budget"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2393/cr_2025_hb2393_h_1681.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -23654,7 +23867,13 @@
     "latest_action_date": "2026-04-03T16:21:33",
     "committees": [
       {
+        "name": "Senate Committee on Ways and Means"
+      },
+      {
         "name": "Committee on Ways and Means"
+      },
+      {
+        "name": "House Committee on General Government Budget"
       },
       {
         "name": "Committee on General Government Budget"
@@ -23700,7 +23919,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2393_00_0000/fisc_note_hb2393_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:09.026839+00:00"
+    "enriched_at": "2026-12-11T07:47:37.969145+00:00"
   },
   "HB2396": {
     "bill_number": "HB2396",
@@ -23730,7 +23949,10 @@
         "journal_page_number": "2578",
         "occurred_datetime": "2026-03-27T15:56:18",
         "session_date": "2026-03-27",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Assessment and Taxation",
+        "committee_names": [
+          "Senate Committee on Assessment and Taxation"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2396/cr_2026_hb2396_s_4639.pdf"
       },
       {
@@ -23750,8 +23972,11 @@
         "journal_page_number": "358",
         "occurred_datetime": "2025-03-19T15:12:05",
         "session_date": "2025-03-19",
-        "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2396/cr_2026_hb2396_s_4639.pdf"
+        "status": "Committee Report recommending substitute bill be passed by Senate Committee on Assessment and Taxation",
+        "committee_names": [
+          "Senate Committee on Assessment and Taxation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2396/cr_2025_hb2396_s_2088.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -23794,7 +24019,7 @@
         "journal_page_number": "407",
         "occurred_datetime": "2025-03-07T12:57:34",
         "session_date": "2025-03-07",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 115, Nay 6, Absent 4"
       },
       {
         "action_code": "fa_om_912",
@@ -23818,7 +24043,7 @@
         "journal_page_number": "406",
         "occurred_datetime": "2025-03-07T12:05:13",
         "session_date": "2025-03-07",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Representative Helgerson was rejected"
       },
       {
         "action_code": "cow_jcow_707",
@@ -23826,7 +24051,7 @@
         "journal_page_number": "406",
         "occurred_datetime": "2025-03-07T11:56:01",
         "session_date": "2025-03-07",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Helgerson"
       },
       {
         "action_code": "cow_jcow_195",
@@ -23850,8 +24075,11 @@
         "journal_page_number": "400",
         "occurred_datetime": "2025-03-06T12:24:43",
         "session_date": "2025-03-06",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/1794/fa_2025_hb2396_h_1794.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Taxation",
+        "committee_names": [
+          "House Committee on Taxation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2396/cr_2025_hb2396_h_1741.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -23885,7 +24113,13 @@
     "latest_action_date": "2026-04-27T09:14:42",
     "committees": [
       {
+        "name": "Senate Committee on Assessment and Taxation"
+      },
+      {
         "name": "Committee on Assessment and Taxation"
+      },
+      {
+        "name": "House Committee on Taxation"
       },
       {
         "name": "Committee on Taxation"
@@ -23919,7 +24153,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2396_00_0000/fisc_note_hb2396_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:10.695142+00:00"
+    "enriched_at": "2026-12-11T07:47:39.339779+00:00"
   },
   "HB2402": {
     "bill_number": "HB2402",
@@ -23957,7 +24191,7 @@
         "journal_page_number": "3080",
         "occurred_datetime": "2026-03-27T21:05:22",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 91, Nay 33, Absent 1"
       },
       {
         "action_code": "ccac_om_832",
@@ -23965,7 +24199,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T17:17:10",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 31, Nay 9"
       },
       {
         "action_code": "ccr_rel_100",
@@ -23973,7 +24207,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T13:35:03",
         "session_date": "2026-03-27",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2402_s_4607.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2402_01_0000.pdf"
       },
       {
         "action_code": "ccac_om_370",
@@ -24007,7 +24243,7 @@
         "journal_page_number": "1754",
         "occurred_datetime": "2026-03-19T19:51:13",
         "session_date": "2026-03-19",
-        "status": "Emergency Final Action - Substitute passed"
+        "status": "Emergency Final Action - Substitute passed; Yea 38, Nay 2"
       },
       {
         "action_code": "fa_fabc_912",
@@ -24031,7 +24267,7 @@
         "journal_page_number": "1721",
         "occurred_datetime": "2026-03-19T17:25:04",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Senator Holscher was rejected"
       },
       {
         "action_code": "cow_jcow_707",
@@ -24039,7 +24275,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-19T17:24:46",
         "session_date": "2026-03-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Holscher"
       },
       {
         "action_code": "cow_jcow_704",
@@ -24063,8 +24299,11 @@
         "journal_page_number": "1691",
         "occurred_datetime": "2026-03-17T15:22:52",
         "session_date": "2026-03-17",
-        "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2402_s_4607.pdf"
+        "status": "Committee Report recommending substitute bill be passed by Senate Committee on Education",
+        "committee_names": [
+          "Senate Committee on Education"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2402/cr_2026_hb2402_s_4338.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -24091,7 +24330,7 @@
         "journal_page_number": "526",
         "occurred_datetime": "2025-03-18T11:36:35",
         "session_date": "2025-03-17",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 98, Nay 24, Absent 3"
       },
       {
         "action_code": "cow_jcow_180",
@@ -24115,8 +24354,11 @@
         "journal_page_number": "458",
         "occurred_datetime": "2025-03-13T12:50:15",
         "session_date": "2025-03-13",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2402/cr_2025_hb2402_h_1912.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Appropriations",
+        "committee_names": [
+          "House Committee on Appropriations"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year1/ready_for_publication/hb_2402/cr_2025_hb2402_h_1912.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -24150,7 +24392,13 @@
     "latest_action_date": "2026-04-08T08:07:39",
     "committees": [
       {
+        "name": "Senate Committee on Education"
+      },
+      {
         "name": "Committee on Education"
+      },
+      {
+        "name": "House Committee on Appropriations"
       },
       {
         "name": "Committee on Appropriations"
@@ -24224,7 +24472,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2402_00_0000/fisc_note_hb2402_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:11.752430+00:00"
+    "enriched_at": "2026-12-11T07:47:40.566629+00:00"
   },
   "HB2406": {
     "bill_number": "HB2406",
@@ -24254,7 +24502,10 @@
         "journal_page_number": "1763",
         "occurred_datetime": "2026-02-09T12:42:00",
         "session_date": "2026-02-09",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Taxation",
+        "committee_names": [
+          "House Committee on Taxation"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2406/cr_2026_hb2406_h_3475.pdf"
       },
       {
@@ -24289,6 +24540,9 @@
     "latest_action_date": "2026-05-05T10:55:02",
     "committees": [
       {
+        "name": "House Committee on Taxation"
+      },
+      {
         "name": "Committee on Taxation"
       }
     ],
@@ -24301,7 +24555,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2406_00_0000/fisc_note_hb2406_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:12.771740+00:00"
+    "enriched_at": "2026-12-11T07:47:41.737340+00:00"
   },
   "HB2408": {
     "bill_number": "HB2408",
@@ -24366,7 +24620,7 @@
         "journal_page_number": "1933",
         "occurred_datetime": "2026-02-18T09:56:35",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 124, Nay 0, Absent 1"
       },
       {
         "action_code": "cow_jcow_191",
@@ -24398,7 +24652,10 @@
         "journal_page_number": "1789",
         "occurred_datetime": "2026-02-11T18:20:12",
         "session_date": "2026-02-11",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Taxation",
+        "committee_names": [
+          "House Committee on Taxation"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2408/cr_2026_hb2408_h_3560.pdf"
       },
       {
@@ -24436,6 +24693,9 @@
         "name": "Committee on Assessment and Taxation"
       },
       {
+        "name": "House Committee on Taxation"
+      },
+      {
         "name": "Committee on Taxation"
       }
     ],
@@ -24463,7 +24723,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2408_00_0000/fisc_note_hb2408_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:13.805454+00:00"
+    "enriched_at": "2026-12-11T07:47:42.969155+00:00"
   },
   "HB2409": {
     "bill_number": "HB2409",
@@ -24529,7 +24789,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2409_00_0000/fisc_note_hb2409_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:14.826063+00:00"
+    "enriched_at": "2026-12-11T07:47:44.173820+00:00"
   },
   "HB2410": {
     "bill_number": "HB2410",
@@ -24603,7 +24863,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2410_00_0000/fisc_note_hb2410_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:15.840512+00:00"
+    "enriched_at": "2026-12-11T07:47:45.827035+00:00"
   },
   "HB2411": {
     "bill_number": "HB2411",
@@ -24677,7 +24937,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2411_00_0000/fisc_note_hb2411_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:17.270736+00:00"
+    "enriched_at": "2026-12-11T07:47:47.023909+00:00"
   },
   "HB2412": {
     "bill_number": "HB2412",
@@ -24731,7 +24991,7 @@
         "journal_page_number": "3188",
         "occurred_datetime": "2026-04-09T11:55:16",
         "session_date": "2026-04-09",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 80, Nay 43, Absent 2"
       },
       {
         "action_code": "mot_susp_202",
@@ -24747,7 +25007,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T22:52:41",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 23, Nay 14, Absent 3"
       },
       {
         "action_code": "ccr_rel_100",
@@ -24755,7 +25015,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T22:14:45",
         "session_date": "2026-03-27",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2412_s_4644.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2412_01_032726.pdf"
       },
       {
         "action_code": "ccac_ccr_375",
@@ -24776,7 +25038,8 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T20:08:50",
         "session_date": "2026-03-27",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2412_s_4646.pdf"
       },
       {
         "action_code": "ccac_cc_378",
@@ -24842,7 +25105,7 @@
         "journal_page_number": "1713",
         "occurred_datetime": "2026-03-18T10:24:41",
         "session_date": "2026-03-18",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_191",
@@ -24874,8 +25137,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-05T18:19:17",
         "session_date": "2026-03-05",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2412_s_4644.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Judiciary",
+        "committee_names": [
+          "Senate Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2412/cr_2026_hb2412_s_4102.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -24910,7 +25176,7 @@
         "journal_page_number": "1934",
         "occurred_datetime": "2026-02-18T09:57:20",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 124, Nay 0, Absent 1"
       },
       {
         "action_code": "cow_jcow_180",
@@ -24934,7 +25200,10 @@
         "journal_page_number": "1693",
         "occurred_datetime": "2026-02-02T11:12:40",
         "session_date": "2026-02-02",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2412/cr_2026_hb2412_h_3300.pdf"
       },
       {
@@ -24977,7 +25246,13 @@
     "latest_action_date": "2026-04-23T15:05:02",
     "committees": [
       {
+        "name": "Senate Committee on Judiciary"
+      },
+      {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -25048,7 +25323,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2412_00_0000/fisc_note_hb2412_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:18.323352+00:00"
+    "enriched_at": "2026-12-11T07:47:48.254267+00:00"
   },
   "HB2413": {
     "bill_number": "HB2413",
@@ -25098,7 +25373,7 @@
         "journal_page_number": "3084",
         "occurred_datetime": "2026-03-27T21:17:39",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 124, Nay 0, Absent 1"
       },
       {
         "action_code": "ccac_om_832",
@@ -25106,7 +25381,7 @@
         "journal_page_number": "2465",
         "occurred_datetime": "2026-03-27T17:17:52",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 40, Nay 0"
       },
       {
         "action_code": "ccr_rel_100",
@@ -25114,7 +25389,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T13:26:33",
         "session_date": "2026-03-27",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2413_s_4614.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2413_01_3262026pm.pdf"
       },
       {
         "action_code": "ccac_om_370",
@@ -25148,7 +25425,7 @@
         "journal_page_number": "1653",
         "occurred_datetime": "2026-03-13T08:30:02",
         "session_date": "2026-03-13",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 39, Nay 0, Absent 1"
       },
       {
         "action_code": "cow_jcow_191",
@@ -25180,8 +25457,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-03T15:17:57",
         "session_date": "2026-03-03",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2413_s_4614.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Judiciary",
+        "committee_names": [
+          "Senate Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2413/cr_2026_hb2413_s_3964.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -25216,7 +25496,7 @@
         "journal_page_number": "1656",
         "occurred_datetime": "2026-01-28T11:21:19",
         "session_date": "2026-01-28",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 120, Nay 3, Absent 2"
       },
       {
         "action_code": "cow_jcow_180",
@@ -25240,7 +25520,10 @@
         "journal_page_number": "1641",
         "occurred_datetime": "2026-01-23T11:13:11",
         "session_date": "2026-01-23",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2413/cr_2026_hb2413_h_3091.pdf"
       },
       {
@@ -25283,7 +25566,13 @@
     "latest_action_date": "2026-04-09T17:53:58",
     "committees": [
       {
+        "name": "Senate Committee on Judiciary"
+      },
+      {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -25354,7 +25643,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2413_00_0000/fisc_note_hb2413_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:19.368131+00:00"
+    "enriched_at": "2026-12-11T07:47:49.483980+00:00"
   },
   "HB2414": {
     "bill_number": "HB2414",
@@ -25420,7 +25709,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2414_00_0000/fisc_note_hb2414_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:20.385005+00:00"
+    "enriched_at": "2026-12-11T07:47:50.652970+00:00"
   },
   "HB2415": {
     "bill_number": "HB2415",
@@ -25486,7 +25775,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2415_00_0000/fisc_note_hb2415_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:21.395920+00:00"
+    "enriched_at": "2026-12-11T07:47:51.830855+00:00"
   },
   "HB2416": {
     "bill_number": "HB2416",
@@ -25532,7 +25821,7 @@
         "journal_page_number": "2222",
         "occurred_datetime": "2026-03-23T17:23:12",
         "session_date": "2026-03-23",
-        "status": "Concurred with amendments"
+        "status": "Concurred with amendments; Yea 122, Nay 0, Absent 3"
       },
       {
         "action_code": "fa_fabc_341",
@@ -25540,7 +25829,7 @@
         "journal_page_number": "1734",
         "occurred_datetime": "2026-03-19T12:53:40",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 38, Nay 2"
       },
       {
         "action_code": "cow_jcow_708",
@@ -25556,7 +25845,7 @@
         "journal_page_number": "1708",
         "occurred_datetime": "2026-03-18T14:00:27",
         "session_date": "2026-03-18",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Senator Bowers was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -25564,7 +25853,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-18T13:59:29",
         "session_date": "2026-03-18",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Bowers"
       },
       {
         "action_code": "cow_jcow_195",
@@ -25588,8 +25877,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-04T16:02:08",
         "session_date": "2026-03-04",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2416/fa_2026_hb2416_s_4417.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Transportation",
+        "committee_names": [
+          "Senate Committee on Transportation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2416/cr_2026_hb2416_s_4040.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -25632,7 +25924,7 @@
         "journal_page_number": "1806",
         "occurred_datetime": "2026-02-12T12:38:16",
         "session_date": "2026-02-12",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 118, Nay 0, Absent 7"
       },
       {
         "action_code": "fa_om_912",
@@ -25672,7 +25964,10 @@
         "journal_page_number": "1693",
         "occurred_datetime": "2026-02-02T11:34:09",
         "session_date": "2026-02-02",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Transportation",
+        "committee_names": [
+          "House Committee on Transportation"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2416/cr_2026_hb2416_h_3295.pdf"
       },
       {
@@ -25715,7 +26010,13 @@
     "latest_action_date": "2026-04-06T16:49:07",
     "committees": [
       {
+        "name": "Senate Committee on Transportation"
+      },
+      {
         "name": "Committee on Transportation"
+      },
+      {
+        "name": "House Committee on Transportation"
       }
     ],
     "votes": [
@@ -25775,7 +26076,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2416_00_0000/fisc_note_hb2416_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:22.455511+00:00"
+    "enriched_at": "2026-12-11T07:47:53.130291+00:00"
   },
   "HB2417": {
     "bill_number": "HB2417",
@@ -25841,7 +26142,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2417_00_0000/fisc_note_hb2417_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:23.475697+00:00"
+    "enriched_at": "2026-12-11T07:47:54.314713+00:00"
   },
   "HB2418": {
     "bill_number": "HB2418",
@@ -25907,7 +26208,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2418_00_0000/fisc_note_hb2418_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:24.520449+00:00"
+    "enriched_at": "2026-12-11T07:47:55.497478+00:00"
   },
   "HB2419": {
     "bill_number": "HB2419",
@@ -25981,7 +26282,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2419_00_0000/fisc_note_hb2419_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:25.541871+00:00"
+    "enriched_at": "2026-12-11T07:47:56.685247+00:00"
   },
   "HB2420": {
     "bill_number": "HB2420",
@@ -26011,7 +26312,10 @@
         "journal_page_number": "1823",
         "occurred_datetime": "2026-02-16T12:56:16",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Education",
+        "committee_names": [
+          "House Committee on Education"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2420/cr_2026_hb2420_h_3665.pdf"
       },
       {
@@ -26031,8 +26335,11 @@
         "journal_page_number": "1711",
         "occurred_datetime": "2026-02-03T11:30:42",
         "session_date": "2026-02-03",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2420/cr_2026_hb2420_h_3665.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Education",
+        "committee_names": [
+          "House Committee on Education"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2420/cr_2026_hb2420_h_3380.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -26074,6 +26381,9 @@
     "latest_action_date": "2026-02-19T14:06:42",
     "committees": [
       {
+        "name": "House Committee on Education"
+      },
+      {
         "name": "Committee on Education"
       }
     ],
@@ -26088,7 +26398,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2420_00_0000/fisc_note_hb2420_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:26.564271+00:00"
+    "enriched_at": "2026-12-11T07:47:57.877075+00:00"
   },
   "HB2421": {
     "bill_number": "HB2421",
@@ -26202,7 +26512,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2421_00_0000/fisc_note_hb2421_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:27.574224+00:00"
+    "enriched_at": "2026-12-11T07:47:59.075605+00:00"
   },
   "HB2422": {
     "bill_number": "HB2422",
@@ -26245,7 +26555,7 @@
         "journal_page_number": "2337",
         "occurred_datetime": "2026-03-25T17:22:30",
         "session_date": "2026-03-25",
-        "status": "Conference Committee Report not adopted; Representative Humphries, Representative Williams, Representative Osman, , appointed as second conferees",
+        "status": "Conference Committee Report not adopted; Representative Humphries, Representative Williams, Representative Osman, , appointed as second conferees Yea 69, Nay 55, Absent 1",
         "conferee_names": [
           "Representative Humphries",
           "Representative Williams",
@@ -26258,7 +26568,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-25T11:21:05",
         "session_date": "2026-03-25",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 34, Nay 6"
       },
       {
         "action_code": "ccr_rel_100",
@@ -26266,7 +26576,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-25T09:04:24",
         "session_date": "2026-03-25",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2422_s_4564.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2422_01_0000.pdf"
       },
       {
         "action_code": "ccac_om_370",
@@ -26300,7 +26612,7 @@
         "journal_page_number": "1630",
         "occurred_datetime": "2026-03-10T15:56:31",
         "session_date": "2026-03-10",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_191",
@@ -26332,8 +26644,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-03T15:17:05",
         "session_date": "2026-03-03",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2422_s_4564.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Judiciary",
+        "committee_names": [
+          "Senate Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2422/cr_2026_hb2422_s_3965.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -26368,7 +26683,7 @@
         "journal_page_number": "1657",
         "occurred_datetime": "2026-01-28T11:22:53",
         "session_date": "2026-01-28",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 123, Nay 0, Absent 2"
       },
       {
         "action_code": "cow_jcow_180",
@@ -26392,8 +26707,11 @@
         "journal_page_number": "1641",
         "occurred_datetime": "2026-01-23T11:13:28",
         "session_date": "2026-01-23",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2023_24/year2/ready_for_publication/hb_2422/cr_2023_hb2422_h_1527.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2422/cr_2026_hb2422_h_3092.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -26435,7 +26753,13 @@
     "latest_action_date": "2026-05-05T10:57:16",
     "committees": [
       {
+        "name": "Senate Committee on Judiciary"
+      },
+      {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -26505,7 +26829,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2422_00_0000/fisc_note_hb2422_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:28.640762+00:00"
+    "enriched_at": "2026-12-11T07:48:00.297179+00:00"
   },
   "HB2423": {
     "bill_number": "HB2423",
@@ -26579,7 +26903,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2423_00_0000/fisc_note_hb2423_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:29.638508+00:00"
+    "enriched_at": "2026-12-11T07:48:01.497438+00:00"
   },
   "HB2424": {
     "bill_number": "HB2424",
@@ -26609,7 +26933,10 @@
         "journal_page_number": "1687",
         "occurred_datetime": "2026-01-29T12:18:40",
         "session_date": "2026-01-29",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Water",
+        "committee_names": [
+          "House Committee on Water"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2424/cr_2026_hb2424_h_3262.pdf"
       },
       {
@@ -26652,6 +26979,9 @@
     "latest_action_date": "2026-02-19T14:06:57",
     "committees": [
       {
+        "name": "House Committee on Water"
+      },
+      {
         "name": "Committee on Water"
       }
     ],
@@ -26664,7 +26994,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2424_00_0000/fisc_note_hb2424_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:30.659406+00:00"
+    "enriched_at": "2026-12-11T07:48:02.661307+00:00"
   },
   "HB2425": {
     "bill_number": "HB2425",
@@ -26730,7 +27060,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2425_00_0000/fisc_note_hb2425_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:31.660450+00:00"
+    "enriched_at": "2026-12-11T07:48:03.921304+00:00"
   },
   "HB2426": {
     "bill_number": "HB2426",
@@ -26804,7 +27134,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2426_00_0000/fisc_note_hb2426_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:32.669236+00:00"
+    "enriched_at": "2026-12-11T07:48:05.125177+00:00"
   },
   "HB2427": {
     "bill_number": "HB2427",
@@ -26853,7 +27183,7 @@
         "journal_page_number": "2062",
         "occurred_datetime": "2026-03-04T11:23:15",
         "session_date": "2026-03-04",
-        "status": "Final Action - Substitute passed as amended"
+        "status": "Final Action - Substitute passed as amended; Yea 85, Nay 34, Absent 5"
       },
       {
         "action_code": "ee_eng_225",
@@ -26877,7 +27207,7 @@
         "journal_page_number": "2049",
         "occurred_datetime": "2026-03-03T11:49:18",
         "session_date": "2026-03-03",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Ballard was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -26885,7 +27215,7 @@
         "journal_page_number": "2049",
         "occurred_datetime": "2026-03-03T11:48:41",
         "session_date": "2026-03-03",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Ballard"
       },
       {
         "action_code": "cow_jcow_726",
@@ -26893,7 +27223,7 @@
         "journal_page_number": "2049",
         "occurred_datetime": "2026-03-03T11:34:33",
         "session_date": "2026-03-03",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Waymaster was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -26901,7 +27231,7 @@
         "journal_page_number": "2049",
         "occurred_datetime": "2026-03-03T11:32:16",
         "session_date": "2026-03-03",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Waymaster"
       },
       {
         "action_code": "cow_jcow_704",
@@ -26925,8 +27255,11 @@
         "journal_page_number": "2036",
         "occurred_datetime": "2026-02-26T12:37:30",
         "session_date": "2026-02-26",
-        "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2427/fa_2026_hb2427_h_3970.pdf"
+        "status": "Committee Report recommending substitute bill be passed by House Committee on Appropriations",
+        "committee_names": [
+          "House Committee on Appropriations"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2427/cr_2026_hb2427_h_3910.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -26971,6 +27304,9 @@
         "name": "Committee on Ways and Means"
       },
       {
+        "name": "House Committee on Appropriations"
+      },
+      {
         "name": "Committee on Appropriations"
       }
     ],
@@ -27000,7 +27336,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2427_00_0000/fisc_note_hb2427_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:33.705118+00:00"
+    "enriched_at": "2026-12-11T07:48:06.328157+00:00"
   },
   "HB2428": {
     "bill_number": "HB2428",
@@ -27082,7 +27418,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2428_00_0000/fisc_note_hb2428_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:34.716224+00:00"
+    "enriched_at": "2026-12-11T07:48:07.541862+00:00"
   },
   "HB2429": {
     "bill_number": "HB2429",
@@ -27148,7 +27484,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2429_00_0000/fisc_note_hb2429_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:35.744098+00:00"
+    "enriched_at": "2026-12-11T07:48:08.743175+00:00"
   },
   "HB2430": {
     "bill_number": "HB2430",
@@ -27222,7 +27558,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2430_00_0000/fisc_note_hb2430_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:36.751013+00:00"
+    "enriched_at": "2026-12-11T07:48:09.950230+00:00"
   },
   "HB2431": {
     "bill_number": "HB2431",
@@ -27296,7 +27632,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2431_00_0000/fisc_note_hb2431_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:38.077318+00:00"
+    "enriched_at": "2026-12-11T07:48:11.416332+00:00"
   },
   "HB2432": {
     "bill_number": "HB2432",
@@ -27370,7 +27706,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2432_00_0000/fisc_note_hb2432_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:39.098910+00:00"
+    "enriched_at": "2026-12-11T07:48:12.632828+00:00"
   },
   "HB2433": {
     "bill_number": "HB2433",
@@ -27408,7 +27744,7 @@
         "journal_page_number": "1654",
         "occurred_datetime": "2026-03-13T08:30:36",
         "session_date": "2026-03-13",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 36, Nay 3, Absent 1"
       },
       {
         "action_code": "cow_jcow_180",
@@ -27424,7 +27760,7 @@
         "journal_page_number": "1647",
         "occurred_datetime": "2026-03-12T15:36:54",
         "session_date": "2026-03-12",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Senator Murphy was rejected"
       },
       {
         "action_code": "cow_jcow_901",
@@ -27440,7 +27776,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-12T15:12:28",
         "session_date": "2026-03-12",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Murphy"
       },
       {
         "action_code": "cow_jcow_695",
@@ -27456,8 +27792,11 @@
         "journal_page_number": "1562",
         "occurred_datetime": "2026-03-03T15:16:28",
         "session_date": "2026-03-03",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/4258/fa_2026_hb2433_s_4258.pdf"
+        "status": "Committee Report recommending bill be passed by Senate Committee on Local Government, Transparency and Ethics",
+        "committee_names": [
+          "Senate Committee on Local Government, Transparency and Ethics"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2433/cr_2026_hb2433_s_4002.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -27492,7 +27831,7 @@
         "journal_page_number": "1769",
         "occurred_datetime": "2026-02-10T11:14:05",
         "session_date": "2026-02-10",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 116, Nay 6, Absent 3"
       },
       {
         "action_code": "cow_jcow_180",
@@ -27516,7 +27855,10 @@
         "journal_page_number": "1712",
         "occurred_datetime": "2026-02-03T11:33:30",
         "session_date": "2026-02-03",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by House Committee on Local Government",
+        "committee_names": [
+          "House Committee on Local Government"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2433/cr_2026_hb2433_h_3365.pdf"
       },
       {
@@ -27570,7 +27912,13 @@
     "latest_action_date": "2026-03-20T17:01:16",
     "committees": [
       {
+        "name": "Senate Committee on Local Government, Transparency and Ethics"
+      },
+      {
         "name": "Committee on Local Government, Transparency and Ethics"
+      },
+      {
+        "name": "House Committee on Local Government"
       },
       {
         "name": "Committee on Local Government"
@@ -27617,7 +27965,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2433_00_0000/fisc_note_hb2433_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:40.136626+00:00"
+    "enriched_at": "2026-12-11T07:48:13.839964+00:00"
   },
   "HB2434": {
     "bill_number": "HB2434",
@@ -27666,7 +28014,7 @@
         "journal_page_number": "2030",
         "occurred_datetime": "2026-02-26T11:12:03",
         "session_date": "2026-02-26",
-        "status": "Final Action - Substitute passed"
+        "status": "Final Action - Substitute passed; Yea 68, Nay 53, Absent 4"
       },
       {
         "action_code": "cow_jcow_196",
@@ -27682,7 +28030,7 @@
         "journal_page_number": "2027",
         "occurred_datetime": "2026-02-25T18:51:13",
         "session_date": "2026-02-25",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Representative Howe was rejected"
       },
       {
         "action_code": "cow_jcow_707",
@@ -27690,7 +28038,7 @@
         "journal_page_number": "2027",
         "occurred_datetime": "2026-02-25T18:41:20",
         "session_date": "2026-02-25",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Howe"
       },
       {
         "action_code": "cow_jcow_727",
@@ -27698,7 +28046,7 @@
         "journal_page_number": "2026",
         "occurred_datetime": "2026-02-25T18:39:48",
         "session_date": "2026-02-25",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Representative Ousley was rejected; Yea 52, Nay 64, Absent 9"
       },
       {
         "action_code": "cow_jcow_707",
@@ -27706,7 +28054,7 @@
         "journal_page_number": "2026",
         "occurred_datetime": "2026-02-25T18:34:40",
         "session_date": "2026-02-25",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Ousley"
       },
       {
         "action_code": "cow_jcow_727",
@@ -27714,7 +28062,7 @@
         "journal_page_number": "2025",
         "occurred_datetime": "2026-02-25T18:29:26",
         "session_date": "2026-02-25",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Representative Ousley was rejected; Yea 48, Nay 69, Absent 8"
       },
       {
         "action_code": "cow_jcow_707",
@@ -27722,7 +28070,7 @@
         "journal_page_number": "2025",
         "occurred_datetime": "2026-02-25T18:17:07",
         "session_date": "2026-02-25",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Ousley"
       },
       {
         "action_code": "cow_jcow_727",
@@ -27730,7 +28078,7 @@
         "journal_page_number": "2024",
         "occurred_datetime": "2026-02-25T18:12:21",
         "session_date": "2026-02-25",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Representative Hoye was rejected; Yea 44, Nay 71, Absent 10"
       },
       {
         "action_code": "cow_jcow_707",
@@ -27738,7 +28086,7 @@
         "journal_page_number": "2024",
         "occurred_datetime": "2026-02-25T17:55:42",
         "session_date": "2026-02-25",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Hoye"
       },
       {
         "action_code": "cow_jcow_704",
@@ -27762,8 +28110,11 @@
         "journal_page_number": "1840",
         "occurred_datetime": "2026-02-16T17:34:00",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending substitute bill be passed by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/3918/fa_2026_hb2434_h_3918.pdf"
+        "status": "Committee Report recommending substitute bill be passed by House Committee on Appropriations",
+        "committee_names": [
+          "House Committee on Appropriations"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2434/cr_2026_hb2434_h_3482.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -27798,6 +28149,9 @@
     "committees": [
       {
         "name": "Committee on Ways and Means"
+      },
+      {
+        "name": "House Committee on Appropriations"
       },
       {
         "name": "Committee on Appropriations"
@@ -27867,7 +28221,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2434/hb2434_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:41.198290+00:00"
+    "enriched_at": "2026-12-11T07:48:15.074659+00:00"
   },
   "HB2435": {
     "bill_number": "HB2435",
@@ -27905,7 +28259,7 @@
         "journal_page_number": "1735",
         "occurred_datetime": "2026-03-19T12:54:00",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 28, Nay 12"
       },
       {
         "action_code": "cow_jcow_180",
@@ -27929,7 +28283,10 @@
         "journal_page_number": "1635",
         "occurred_datetime": "2026-03-10T16:17:44",
         "session_date": "2026-03-10",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by Senate Committee on Utilities",
+        "committee_names": [
+          "Senate Committee on Utilities"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2435/cr_2026_hb2435_s_4191.pdf"
       },
       {
@@ -27965,7 +28322,7 @@
         "journal_page_number": "1975",
         "occurred_datetime": "2026-02-19T08:14:47",
         "session_date": "2026-02-19",
-        "status": "Final Action - Substitute passed"
+        "status": "Final Action - Substitute passed; Yea 115, Nay 7, Absent 3"
       },
       {
         "action_code": "cow_jcow_196",
@@ -27997,7 +28354,10 @@
         "journal_page_number": "1824",
         "occurred_datetime": "2026-02-16T12:59:31",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending substitute bill be passed by",
+        "status": "Committee Report recommending substitute bill be passed by House Committee on Energy, Utilities and Telecommunications",
+        "committee_names": [
+          "House Committee on Energy, Utilities and Telecommunications"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2435/cr_2026_hb2435_h_3626.pdf"
       },
       {
@@ -28048,7 +28408,13 @@
     "latest_action_date": "2026-04-06T16:49:11",
     "committees": [
       {
+        "name": "Senate Committee on Utilities"
+      },
+      {
         "name": "Committee on Utilities"
+      },
+      {
+        "name": "House Committee on Energy, Utilities and Telecommunications"
       },
       {
         "name": "Committee on Energy, Utilities and Telecommunications"
@@ -28093,7 +28459,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2435_00_0000/fisc_note_hb2435_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:42.249730+00:00"
+    "enriched_at": "2026-12-11T07:48:16.309509+00:00"
   },
   "HB2436": {
     "bill_number": "HB2436",
@@ -28246,7 +28612,10 @@
         "journal_page_number": "1678",
         "occurred_datetime": "2026-01-28T17:25:42",
         "session_date": "2026-01-28",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by House Committee on Health and Human Services",
+        "committee_names": [
+          "House Committee on Health and Human Services"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2436/cr_2026_hb2436_h_3206.pdf"
       },
       {
@@ -28282,6 +28651,9 @@
     "committees": [
       {
         "name": "Committee on Health and Human Services"
+      },
+      {
+        "name": "House Committee on Health and Human Services"
       }
     ],
     "votes": [],
@@ -28292,7 +28664,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2436_00_0000/fisc_note_hb2436_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:43.254329+00:00"
+    "enriched_at": "2026-12-11T07:48:18.023795+00:00"
   },
   "HB2437": {
     "bill_number": "HB2437",
@@ -28314,7 +28686,7 @@
         "journal_page_number": "2593",
         "occurred_datetime": "2026-04-09T18:51:58",
         "session_date": "2026-04-09",
-        "status": "Motion to override veto prevailed"
+        "status": "Motion to override veto prevailed; Yea 28, Nay 11, Absent 1"
       },
       {
         "action_code": "gov_avm_885",
@@ -28322,7 +28694,7 @@
         "journal_page_number": "3198",
         "occurred_datetime": "2026-04-09T16:08:49",
         "session_date": "2026-04-09",
-        "status": "Motion to override veto prevailed"
+        "status": "Motion to override veto prevailed; Yea 84, Nay 39, Absent 2"
       },
       {
         "action_code": "gov_mg_154",
@@ -28354,7 +28726,7 @@
         "journal_page_number": "2470",
         "occurred_datetime": "2026-03-26T16:44:11",
         "session_date": "2026-03-26",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 80, Nay 43, Absent 2"
       },
       {
         "action_code": "ccac_om_832",
@@ -28362,7 +28734,7 @@
         "journal_page_number": "1970",
         "occurred_datetime": "2026-03-26T11:58:38",
         "session_date": "2026-03-26",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 28, Nay 12"
       },
       {
         "action_code": "ccr_rel_100",
@@ -28370,7 +28742,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-26T09:16:14",
         "session_date": "2026-03-26",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2437_s_4538.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2437_02_03240800.pdf"
       },
       {
         "action_code": "ccac_ccr_375",
@@ -28391,7 +28765,8 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-25T10:34:31",
         "session_date": "2026-03-25",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2437_s_4556.pdf"
       },
       {
         "action_code": "ccac_ccr_375",
@@ -28438,7 +28813,7 @@
         "journal_page_number": "1735",
         "occurred_datetime": "2026-03-19T12:54:47",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 32, Nay 8"
       },
       {
         "action_code": "cow_jcow_191",
@@ -28470,8 +28845,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-13T08:19:22",
         "session_date": "2026-03-13",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2437_s_4538.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Federal and State Affairs",
+        "committee_names": [
+          "Senate Committee on Federal and State Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2437/cr_2026_hb2437_s_4278.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -28514,7 +28892,7 @@
         "journal_page_number": "1935",
         "occurred_datetime": "2026-02-18T09:59:01",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 85, Nay 39, Absent 1"
       },
       {
         "action_code": "cow_jcow_191",
@@ -28546,7 +28924,10 @@
         "journal_page_number": "1800",
         "occurred_datetime": "2026-02-12T12:32:25",
         "session_date": "2026-02-12",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Elections",
+        "committee_names": [
+          "House Committee on Elections"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2437/cr_2026_hb2437_h_3586.pdf"
       },
       {
@@ -28577,11 +28958,17 @@
         "status": "Introduced"
       }
     ],
-    "latest_action": "Motion to override veto prevailed",
+    "latest_action": "Motion to override veto prevailed; Yea 28, Nay 11, Absent 1",
     "latest_action_date": "2026-04-09T18:51:58",
     "committees": [
       {
+        "name": "Senate Committee on Federal and State Affairs"
+      },
+      {
         "name": "Committee on Federal and State Affairs"
+      },
+      {
+        "name": "House Committee on Elections"
       },
       {
         "name": "Committee on Elections"
@@ -28684,7 +29071,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2437_00_0000/fisc_note_hb2437_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:44.297873+00:00"
+    "enriched_at": "2026-12-11T07:48:19.267015+00:00"
   },
   "HB2438": {
     "bill_number": "HB2438",
@@ -28741,7 +29128,7 @@
         "journal_page_number": "1770",
         "occurred_datetime": "2026-02-10T11:15:11",
         "session_date": "2026-02-10",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 86, Nay 36, Absent 3"
       },
       {
         "action_code": "cow_jcow_191",
@@ -28757,7 +29144,7 @@
         "journal_page_number": "1758",
         "occurred_datetime": "2026-02-09T11:36:01",
         "session_date": "2026-02-09",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Haskins was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -28765,7 +29152,7 @@
         "journal_page_number": "1758",
         "occurred_datetime": "2026-02-09T11:33:02",
         "session_date": "2026-02-09",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Haskins"
       },
       {
         "action_code": "cow_jcow_195",
@@ -28789,8 +29176,11 @@
         "journal_page_number": "1687",
         "occurred_datetime": "2026-01-29T12:17:44",
         "session_date": "2026-01-29",
-        "status": "Committee Report recommending bill be further amended and be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2438/fa_2026_hb2438_h_3409.pdf"
+        "status": "Committee Report recommending bill be further amended and be passed as amended by House Committee on Elections",
+        "committee_names": [
+          "House Committee on Elections"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2438/cr_2026_hb2438_h_3228.pdf"
       },
       {
         "action_code": "cref_cref_316",
@@ -28809,8 +29199,11 @@
         "journal_page_number": "1640",
         "occurred_datetime": "2026-01-23T11:12:49",
         "session_date": "2026-01-23",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2438/fa_2026_hb2438_h_3409.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Elections",
+        "committee_names": [
+          "House Committee on Elections"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2438/cr_2026_hb2438_h_3054.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -28847,6 +29240,9 @@
         "name": "Committee on Federal and State Affairs"
       },
       {
+        "name": "House Committee on Elections"
+      },
+      {
         "name": "Committee on Elections"
       }
     ],
@@ -28878,7 +29274,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2438_00_0000/fisc_note_hb2438_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:45.339966+00:00"
+    "enriched_at": "2026-12-11T07:48:20.476918+00:00"
   },
   "HB2439": {
     "bill_number": "HB2439",
@@ -28936,7 +29332,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2439_00_0000/fisc_note_hb2439_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:46.368845+00:00"
+    "enriched_at": "2026-12-11T07:48:21.665054+00:00"
   },
   "HB2440": {
     "bill_number": "HB2440",
@@ -28974,7 +29370,7 @@
         "journal_page_number": "1735",
         "occurred_datetime": "2026-03-19T12:55:05",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_180",
@@ -28998,7 +29394,10 @@
         "journal_page_number": "1687",
         "occurred_datetime": "2026-03-17T15:11:34",
         "session_date": "2026-03-17",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by Senate Committee on Assessment and Taxation",
+        "committee_names": [
+          "Senate Committee on Assessment and Taxation"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2440/cr_2026_hb2440_s_4376.pdf"
       },
       {
@@ -29034,7 +29433,7 @@
         "journal_page_number": "1794",
         "occurred_datetime": "2026-02-12T11:13:00",
         "session_date": "2026-02-12",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 119, Nay 0, Absent 6"
       },
       {
         "action_code": "cow_jcow_180",
@@ -29058,7 +29457,10 @@
         "journal_page_number": "1763",
         "occurred_datetime": "2026-02-09T12:41:21",
         "session_date": "2026-02-09",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by House Committee on Taxation",
+        "committee_names": [
+          "House Committee on Taxation"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2440/cr_2026_hb2440_h_3472.pdf"
       },
       {
@@ -29093,7 +29495,13 @@
     "latest_action_date": "2026-04-06T16:49:15",
     "committees": [
       {
+        "name": "Senate Committee on Assessment and Taxation"
+      },
+      {
         "name": "Committee on Assessment and Taxation"
+      },
+      {
+        "name": "House Committee on Taxation"
       },
       {
         "name": "Committee on Taxation"
@@ -29137,7 +29545,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2440_00_0000/fisc_note_hb2440_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:47.404700+00:00"
+    "enriched_at": "2026-12-11T07:48:22.881645+00:00"
   },
   "HB2441": {
     "bill_number": "HB2441",
@@ -29203,7 +29611,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2441_00_0000/fisc_note_hb2441_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:48.444102+00:00"
+    "enriched_at": "2026-12-11T07:48:24.056060+00:00"
   },
   "HB2442": {
     "bill_number": "HB2442",
@@ -29275,7 +29683,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2442_00_0000/fisc_note_hb2442_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:49.460127+00:00"
+    "enriched_at": "2026-12-11T07:48:25.280874+00:00"
   },
   "HB2443": {
     "bill_number": "HB2443",
@@ -29341,7 +29749,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2443_00_0000/fisc_note_hb2443_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:50.484766+00:00"
+    "enriched_at": "2026-12-11T07:48:26.480181+00:00"
   },
   "HB2444": {
     "bill_number": "HB2444",
@@ -29539,7 +29947,7 @@
         "journal_page_number": "2223",
         "occurred_datetime": "2026-03-23T17:31:17",
         "session_date": "2026-03-23",
-        "status": "Concurred with amendments"
+        "status": "Concurred with amendments; Yea 85, Nay 37, Absent 3"
       },
       {
         "action_code": "fa_fabc_341",
@@ -29547,7 +29955,7 @@
         "journal_page_number": "1736",
         "occurred_datetime": "2026-03-19T12:55:26",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 34, Nay 6"
       },
       {
         "action_code": "cow_jcow_708",
@@ -29563,7 +29971,7 @@
         "journal_page_number": "1709",
         "occurred_datetime": "2026-03-18T15:25:27",
         "session_date": "2026-03-18",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Senator Shane was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -29571,7 +29979,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-18T15:25:12",
         "session_date": "2026-03-18",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Shane"
       },
       {
         "action_code": "cow_jcow_695",
@@ -29603,8 +30011,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-16T15:18:03",
         "session_date": "2026-03-16",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2444/fa_2026_hb2444_s_4438.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Judiciary",
+        "committee_names": [
+          "Senate Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2444/cr_2026_hb2444_s_4284.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -29647,7 +30058,7 @@
         "journal_page_number": "1935",
         "occurred_datetime": "2026-02-18T10:02:21",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 88, Nay 36, Absent 1"
       },
       {
         "action_code": "cow_jcow_191",
@@ -29679,7 +30090,10 @@
         "journal_page_number": "1787",
         "occurred_datetime": "2026-02-11T13:09:58",
         "session_date": "2026-02-11",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2444/cr_2026_hb2444_h_3521.pdf"
       },
       {
@@ -29714,7 +30128,13 @@
     "latest_action_date": "2026-04-06T16:49:24",
     "committees": [
       {
+        "name": "Senate Committee on Judiciary"
+      },
+      {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -29774,7 +30194,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2444_00_0000/fisc_note_hb2444_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:51.627379+00:00"
+    "enriched_at": "2026-12-11T07:48:27.722778+00:00"
   },
   "HB2445": {
     "bill_number": "HB2445",
@@ -29840,7 +30260,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2445_00_0000/fisc_note_hb2445_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:52.659877+00:00"
+    "enriched_at": "2026-12-11T07:48:28.903899+00:00"
   },
   "HB2446": {
     "bill_number": "HB2446",
@@ -29889,7 +30309,7 @@
         "journal_page_number": "1686",
         "occurred_datetime": "2026-01-29T12:14:46",
         "session_date": "2026-01-29",
-        "status": "Emergency Final Action - Passed"
+        "status": "Emergency Final Action - Passed; Yea 115, Nay 2, Absent 8"
       },
       {
         "action_code": "fa_om_912",
@@ -29921,7 +30341,10 @@
         "journal_page_number": "1640",
         "occurred_datetime": "2026-01-23T11:12:32",
         "session_date": "2026-01-23",
-        "status": "Committee Report recommending bill be passed by",
+        "status": "Committee Report recommending bill be passed by House Committee on Elections",
+        "committee_names": [
+          "House Committee on Elections"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2446/cr_2026_hb2446_h_3053.pdf"
       },
       {
@@ -29959,6 +30382,9 @@
         "name": "Committee on Federal and State Affairs"
       },
       {
+        "name": "House Committee on Elections"
+      },
+      {
         "name": "Committee on Elections"
       }
     ],
@@ -29985,7 +30411,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2446_00_0000/fisc_note_hb2446_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:53.670062+00:00"
+    "enriched_at": "2026-12-11T07:48:30.116481+00:00"
   },
   "HB2447": {
     "bill_number": "HB2447",
@@ -30015,7 +30441,10 @@
         "journal_page_number": "1760",
         "occurred_datetime": "2026-02-09T12:39:17",
         "session_date": "2026-02-09",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Elections",
+        "committee_names": [
+          "House Committee on Elections"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2447/cr_2026_hb2447_h_3469.pdf"
       },
       {
@@ -30050,6 +30479,9 @@
     "latest_action_date": "2026-02-19T14:07:15",
     "committees": [
       {
+        "name": "House Committee on Elections"
+      },
+      {
         "name": "Committee on Elections"
       }
     ],
@@ -30062,7 +30494,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2447_00_0000/fisc_note_hb2447_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:54.693481+00:00"
+    "enriched_at": "2026-12-11T07:48:31.318786+00:00"
   },
   "HB2448": {
     "bill_number": "HB2448",
@@ -30119,7 +30551,7 @@
         "journal_page_number": "1807",
         "occurred_datetime": "2026-02-12T12:41:18",
         "session_date": "2026-02-12",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 77, Nay 41, Absent 7"
       },
       {
         "action_code": "fa_om_912",
@@ -30159,7 +30591,10 @@
         "journal_page_number": "1760",
         "occurred_datetime": "2026-02-09T12:39:35",
         "session_date": "2026-02-09",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Elections",
+        "committee_names": [
+          "House Committee on Elections"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2448/cr_2026_hb2448_h_3414.pdf"
       },
       {
@@ -30197,6 +30632,9 @@
         "name": "Committee on Federal and State Affairs"
       },
       {
+        "name": "House Committee on Elections"
+      },
+      {
         "name": "Committee on Elections"
       }
     ],
@@ -30224,7 +30662,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2448_00_0000/fisc_note_hb2448_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:55.713665+00:00"
+    "enriched_at": "2026-12-11T07:48:32.557625+00:00"
   },
   "HB2449": {
     "bill_number": "HB2449",
@@ -30282,7 +30720,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2449_00_0000/fisc_note_hb2449_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:56.775264+00:00"
+    "enriched_at": "2026-12-11T07:48:33.745160+00:00"
   },
   "HB2450": {
     "bill_number": "HB2450",
@@ -30312,7 +30750,10 @@
         "journal_page_number": "1802",
         "occurred_datetime": "2026-02-12T12:32:41",
         "session_date": "2026-02-12",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Elections",
+        "committee_names": [
+          "House Committee on Elections"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2450/cr_2026_hb2450_h_3587.pdf"
       },
       {
@@ -30347,6 +30788,9 @@
     "latest_action_date": "2026-02-19T14:07:32",
     "committees": [
       {
+        "name": "House Committee on Elections"
+      },
+      {
         "name": "Committee on Elections"
       }
     ],
@@ -30359,7 +30803,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2450_00_0000/fisc_note_hb2450_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:57.820345+00:00"
+    "enriched_at": "2026-12-11T07:48:34.944882+00:00"
   },
   "HB2451": {
     "bill_number": "HB2451",
@@ -30408,7 +30852,7 @@
         "journal_page_number": "1936",
         "occurred_datetime": "2026-02-18T10:04:19",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 88, Nay 36, Absent 1"
       },
       {
         "action_code": "ee_eng_225",
@@ -30432,7 +30876,7 @@
         "journal_page_number": "1880",
         "occurred_datetime": "2026-02-17T10:41:54",
         "session_date": "2026-02-17",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Representative Haskins was rejected; Yea 38, Nay 82, Absent 5"
       },
       {
         "action_code": "cow_jcow_707",
@@ -30440,7 +30884,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-02-17T10:35:19",
         "session_date": "2026-02-17",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Haskins"
       },
       {
         "action_code": "cow_jcow_195",
@@ -30464,8 +30908,11 @@
         "journal_page_number": "1761",
         "occurred_datetime": "2026-02-09T12:39:54",
         "session_date": "2026-02-09",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/3614/fa_2026_hb2451_h_3614.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Elections",
+        "committee_names": [
+          "House Committee on Elections"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2451/cr_2026_hb2451_h_3476.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -30500,6 +30947,9 @@
     "committees": [
       {
         "name": "Committee on Federal and State Affairs"
+      },
+      {
+        "name": "House Committee on Elections"
       },
       {
         "name": "Committee on Elections"
@@ -30543,7 +30993,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2451_00_0000/fisc_note_hb2451_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:40:58.874017+00:00"
+    "enriched_at": "2026-12-11T07:48:36.236438+00:00"
   },
   "HB2452": {
     "bill_number": "HB2452",
@@ -30573,7 +31023,10 @@
         "journal_page_number": "1645",
         "occurred_datetime": "2026-01-26T11:13:11",
         "session_date": "2026-01-26",
-        "status": "Committee Report recommending bill be passed as amended by",
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Elections",
+        "committee_names": [
+          "House Committee on Elections"
+        ],
         "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2452/cr_2026_hb2452_h_3095.pdf"
       },
       {
@@ -30608,6 +31061,9 @@
     "latest_action_date": "2026-02-19T14:07:49",
     "committees": [
       {
+        "name": "House Committee on Elections"
+      },
+      {
         "name": "Committee on Elections"
       }
     ],
@@ -30620,7 +31076,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2452_00_0000/fisc_note_hb2452_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:41:00.185687+00:00"
+    "enriched_at": "2026-12-11T07:48:37.472684+00:00"
   },
   "HB2453": {
     "bill_number": "HB2453",
@@ -30677,7 +31133,7 @@
         "journal_page_number": "1937",
         "occurred_datetime": "2026-02-18T10:07:39",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 86, Nay 38, Absent 1"
       },
       {
         "action_code": "ee_eng_225",
@@ -30717,7 +31173,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-02-17T10:51:45",
         "session_date": "2026-02-17",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Haskins"
       },
       {
         "action_code": "cow_jcow_195",
@@ -30741,8 +31197,11 @@
         "journal_page_number": "1823",
         "occurred_datetime": "2026-02-16T12:58:02",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/floor_amendments/3795/fa_2026_hb2453_h_3795.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Elections",
+        "committee_names": [
+          "House Committee on Elections"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2453/cr_2026_hb2453_h_3711.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -30779,6 +31238,9 @@
         "name": "Committee on Federal and State Affairs"
       },
       {
+        "name": "House Committee on Elections"
+      },
+      {
         "name": "Committee on Elections"
       }
     ],
@@ -30806,7 +31268,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2453_00_0000/fisc_note_hb2453_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:41:01.233183+00:00"
+    "enriched_at": "2026-12-11T07:48:38.710543+00:00"
   },
   "HB2454": {
     "bill_number": "HB2454",
@@ -30872,7 +31334,7 @@
       "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2454_00_0000/fisc_note_hb2454_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-12-09T23:41:02.247255+00:00"
+    "enriched_at": "2026-12-11T07:48:39.895153+00:00"
   },
   "HB2455": {
     "bill_number": "HB2455",
