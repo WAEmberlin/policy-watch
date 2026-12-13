@@ -1282,6 +1282,109 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-11",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
+        "actionDate": "2026-12-11",
+        "type": "ResolvingDifferences",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-12T02:16:32Z",
+            "rollNumber": 305,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.xml"
+          }
+        ]
+      },
+      {
+        "text": "Resolving differences -- Senate actions: Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
+        "actionDate": "2026-12-11",
+        "type": "NotUsed",
+        "actionCode": "20500",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-12T02:16:32Z",
+            "rollNumber": 305,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.xml"
+          }
+        ]
+      },
+      {
+        "text": "Motion to table the motion to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) agreed to in Senate by Voice Vote.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-12T01:43:10Z",
+            "rollNumber": 304,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00304.xml"
+          }
+        ]
+      },
+      {
+        "text": "Motion to waive all applicable budgetary discipline with respect to the measure made in Senate.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Point of order that Division I, section 101, of the measure, violates section 306 of the Congressional Budget Act raised in Senate.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations with instructions to report back forthwith with the following amendment (SA 7053) fell when cloture was invoked on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 in Senate.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Considered by Senate.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-11T17:34:54Z",
+            "rollNumber": 303,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.xml"
+          }
+        ]
+      },
+      {
         "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate. (CR S6092)",
         "actionDate": "2026-12-09",
         "type": "Floor"
@@ -1455,7 +1558,38 @@
     "committees": [],
     "policy_areas": [],
     "status": "Presented to President.",
-    "votes": [],
+    "votes": [
+      {
+        "rollNumber": 305,
+        "chamber": "Senate",
+        "date": "2026-12-12",
+        "result": "Passed",
+        "yeas": 82,
+        "nays": 14,
+        "motion": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
+        "tally_text": "Passed 82\u201314"
+      },
+      {
+        "rollNumber": 304,
+        "chamber": "Senate",
+        "date": "2026-12-12",
+        "result": "Passed",
+        "yeas": 70,
+        "nays": 25,
+        "motion": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304.",
+        "tally_text": "Passed 70\u201325"
+      },
+      {
+        "rollNumber": 303,
+        "chamber": "Senate",
+        "date": "2026-12-11",
+        "result": "",
+        "yeas": 85,
+        "nays": 14,
+        "motion": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303.",
+        "tally_text": " 85\u201314"
+      }
+    ],
     "introduced_date": "2025-02-24T00:00:00",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
     "published": "2025-02-24T00:00:00",
@@ -1485,7 +1619,18 @@
     "cosponsors": [],
     "actions": [
       {
-        "text": "Received in the Senate.",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
         "actionDate": "2026-12-09",
         "type": "IntroReferral"
       },
@@ -1617,7 +1762,84 @@
     "cosponsors": [],
     "latest_action": "Passed Senate without amendment by Unanimous Consent.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
+        "actionDate": "2026-12-09",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "17:58:16",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6591-6592)",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "17:58:12",
+        "actionCode": "H37300"
+      },
+      {
+        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6591-6592)",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "17:58:12",
+        "actionCode": "8000"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 9489.",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "17:47:40",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H6591-6593)",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "17:47:38",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.",
+        "actionDate": "2026-12-08",
+        "type": "Floor",
+        "actionTime": "17:47:23",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Referred to the House Committee on Ways and Means.",
+        "actionDate": "2026-06-25",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-06-25",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-06-25",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Passed Senate without amendment by Unanimous Consent.",
@@ -1644,6 +1866,17 @@
     "latest_action": "Senate agreed to the House amendment to S. 921 by Unanimous Consent.",
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
+      {
+        "text": "Senate agreed to the House amendment to S. 921 by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "ResolvingDifferences"
+      },
+      {
+        "text": "Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 921 by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "NotUsed",
+        "actionCode": "20500"
+      },
       {
         "text": "Message on House action received in Senate and at desk: House amendment to Senate bill.",
         "actionDate": "2026-12-07",
@@ -1781,6 +2014,17 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
         "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 747.",
         "actionDate": "2026-12-02",
         "type": "Calendars"
@@ -1904,6 +2148,17 @@
     "sponsor_district": "",
     "cosponsors": [],
     "actions": [
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
       {
         "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 749.",
         "actionDate": "2026-12-02",
@@ -2066,6 +2321,17 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
         "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 742.",
         "actionDate": "2026-12-01",
         "type": "Calendars"
@@ -2119,7 +2385,18 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Received in the Senate.",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
         "actionDate": "2026-11-18",
         "type": "IntroReferral"
       },
@@ -2259,7 +2536,23 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Received in the Senate.",
+        "text": "Passed Senate with an amendment by Voice Vote.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Measure laid before Senate by unanimous consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
         "actionDate": "2026-11-18",
         "type": "IntroReferral"
       },
@@ -2454,6 +2747,17 @@
     "latest_action": "Passed Senate without amendment by Unanimous Consent.",
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
       {
         "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 715.",
         "actionDate": "2026-11-12",
@@ -2666,6 +2970,33 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
+        "text": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Measure laid before Senate by unanimous consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
         "text": "Referred to the Committee on Veterans' Affairs. (text: CR S5416)",
         "actionDate": "2026-11-10",
         "type": "IntroReferral"
@@ -2702,7 +3033,51 @@
     "cosponsors": [],
     "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 563.",
+        "actionDate": "2026-09-14",
+        "type": "Calendars"
+      },
+      {
+        "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-144.",
+        "actionDate": "2026-09-14",
+        "type": "Committee"
+      },
+      {
+        "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-144.",
+        "actionDate": "2026-09-14",
+        "type": "Committee",
+        "actionCode": "14000"
+      },
+      {
+        "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+        "actionDate": "2026-04-14",
+        "type": "Committee"
+      },
+      {
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "actionDate": "2026-02-05",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-02-05",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Passed Senate with an amendment by Unanimous Consent.",
@@ -2728,7 +3103,66 @@
     "cosponsors": [],
     "latest_action": "Message on Senate action sent to the House.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "The committee substitute withdrawn by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Measure laid before Senate by unanimous consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 549.",
+        "actionDate": "2026-08-06",
+        "type": "Calendars"
+      },
+      {
+        "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
+        "actionDate": "2026-08-06",
+        "type": "Committee"
+      },
+      {
+        "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
+        "actionDate": "2026-08-06",
+        "type": "Committee",
+        "actionCode": "14000"
+      },
+      {
+        "text": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+        "actionDate": "2026-07-30",
+        "type": "Committee"
+      },
+      {
+        "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+        "actionDate": "2026-06-04",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-06-04",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Message on Senate action sent to the House.",
@@ -2755,6 +3189,22 @@
     "latest_action": "Message on Senate action sent to the House.",
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
       {
         "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 521.",
         "actionDate": "2026-07-27",
@@ -2813,7 +3263,66 @@
     "cosponsors": [],
     "latest_action": "Message on Senate action sent to the House.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "The committee substitute withdrawn by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Measure laid before Senate by unanimous consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 443.",
+        "actionDate": "2026-06-22",
+        "type": "Calendars"
+      },
+      {
+        "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
+        "actionDate": "2026-06-22",
+        "type": "Committee"
+      },
+      {
+        "text": "Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy with an amendment in the nature of a substitute. Without written report.",
+        "actionDate": "2026-06-22",
+        "type": "Committee",
+        "actionCode": "14000"
+      },
+      {
+        "text": "Committee on Health, Education, Labor, and Pensions. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+        "actionDate": "2026-06-17",
+        "type": "Committee"
+      },
+      {
+        "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (Sponsor introductory remarks on measure: CR S1093)",
+        "actionDate": "2026-03-17",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-03-17",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Message on Senate action sent to the House.",
@@ -2845,7 +3354,161 @@
     "sponsor_state": "",
     "sponsor_district": "",
     "cosponsors": [],
-    "actions": [],
+    "actions": [
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Received in the Senate and Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+        "actionDate": "2026-03-17",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "16:26:22",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2510)",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "16:26:21",
+        "actionCode": "H37300"
+      },
+      {
+        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2510)",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "16:26:21",
+        "actionCode": "8000"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 4284.",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "16:21:10",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H2510-2511)",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "16:21:08",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "16:21:05",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Placed on the Union Calendar, Calendar No. 389.",
+        "actionDate": "2026-01-14",
+        "type": "Calendars",
+        "actionCode": "H12410"
+      },
+      {
+        "text": "Committee on Agriculture discharged.",
+        "actionDate": "2026-01-14",
+        "type": "Discharge",
+        "actionCode": "H12300"
+      },
+      {
+        "text": "Committee on Agriculture discharged.",
+        "actionDate": "2026-01-14",
+        "type": "Committee",
+        "actionCode": "5500"
+      },
+      {
+        "text": "Reported by the Committee on Natural Resources. H. Rept. 119-454, Part I.",
+        "actionDate": "2026-01-14",
+        "type": "Committee",
+        "actionCode": "H12200"
+      },
+      {
+        "text": "Reported by the Committee on Natural Resources. H. Rept. 119-454, Part I.",
+        "actionDate": "2026-01-14",
+        "type": "Committee",
+        "actionCode": "5000"
+      },
+      {
+        "text": "Ordered to be Reported by Unanimous Consent.",
+        "actionDate": "2025-12-17",
+        "type": "Committee",
+        "actionCode": "H19000"
+      },
+      {
+        "text": "Committee Consideration and Mark-up Session Held",
+        "actionDate": "2025-12-17",
+        "type": "Committee",
+        "actionCode": "H15001"
+      },
+      {
+        "text": "Subcommittee on Federal Lands Discharged",
+        "actionDate": "2025-12-17",
+        "type": "Committee",
+        "actionCode": "H25000"
+      },
+      {
+        "text": "Subcommittee Hearings Held",
+        "actionDate": "2025-09-18",
+        "type": "Committee",
+        "actionCode": "H21000"
+      },
+      {
+        "text": "Referred to the Subcommittee on Federal Lands.",
+        "actionDate": "2025-09-11",
+        "type": "Committee",
+        "actionCode": "H11000"
+      },
+      {
+        "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2025-07-02",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2025-07-02",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-07-02",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-07-02",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Passed Senate without amendment by Unanimous Consent.",
@@ -2871,11 +3534,179 @@
     "sponsor_state": "",
     "sponsor_district": "",
     "cosponsors": [],
-    "actions": [],
+    "actions": [
+      {
+        "text": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Measure laid before Senate by unanimous consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Senate Committee on Finance discharged by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Finance discharged by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+        "actionDate": "2026-01-13",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2026-01-12",
+        "type": "Floor",
+        "actionTime": "19:12:17",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 345 - 45 (Roll no. 15). (text: CR H642)",
+        "actionDate": "2026-01-12",
+        "type": "Floor",
+        "actionTime": "19:12:16",
+        "actionCode": "H37300",
+        "recordedVotes": [
+          {
+            "chamber": "House",
+            "congress": 119,
+            "date": "2026-01-13T00:12:16Z",
+            "rollNumber": 15,
+            "sessionNumber": 2,
+            "url": "https://clerk.house.gov/evs/2026/roll015.xml"
+          }
+        ]
+      },
+      {
+        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 345 - 45 (Roll no. 15). (text: CR H642)",
+        "actionDate": "2026-01-12",
+        "type": "Floor",
+        "actionTime": "19:12:16",
+        "actionCode": "8000",
+        "recordedVotes": [
+          {
+            "chamber": "House",
+            "congress": 119,
+            "date": "2026-01-13T00:12:16Z",
+            "rollNumber": 15,
+            "sessionNumber": 2,
+            "url": "https://clerk.house.gov/evs/2026/roll015.xml"
+          }
+        ]
+      },
+      {
+        "text": "Considered as unfinished business. (consideration: CR H647)",
+        "actionDate": "2026-01-12",
+        "type": "Floor",
+        "actionTime": "19:05:53",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+        "actionDate": "2026-01-12",
+        "type": "Floor",
+        "actionTime": "18:06:03",
+        "actionCode": "H37220"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 6504.",
+        "actionDate": "2026-01-12",
+        "type": "Floor",
+        "actionTime": "17:37:16",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H642-645)",
+        "actionDate": "2026-01-12",
+        "type": "Floor",
+        "actionTime": "17:37:14",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.",
+        "actionDate": "2026-01-12",
+        "type": "Floor",
+        "actionTime": "17:37:12",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Placed on the Union Calendar, Calendar No. 364.",
+        "actionDate": "2025-12-30",
+        "type": "Calendars",
+        "actionCode": "H12410"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-418.",
+        "actionDate": "2025-12-30",
+        "type": "Committee",
+        "actionCode": "H12200"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-418.",
+        "actionDate": "2025-12-30",
+        "type": "Committee",
+        "actionCode": "5000"
+      },
+      {
+        "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 41 - 0.",
+        "actionDate": "2025-12-10",
+        "type": "Committee",
+        "actionCode": "H19000"
+      },
+      {
+        "text": "Committee Consideration and Mark-up Session Held",
+        "actionDate": "2025-12-10",
+        "type": "Committee",
+        "actionCode": "H15001"
+      },
+      {
+        "text": "Referred to the House Committee on Ways and Means.",
+        "actionDate": "2025-12-09",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-12-09",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-12-09",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
-    "votes": [],
+    "votes": [
+      {
+        "rollNumber": 15,
+        "chamber": "House",
+        "date": "2026-01-13",
+        "result": "Passed",
+        "yeas": 345,
+        "nays": 45,
+        "motion": "On Motion to Suspend the Rules and Pass, as Amended",
+        "tally_text": "Passed 345\u201345"
+      }
+    ],
     "introduced_date": "2025-12-09T00:00:00",
     "last_synced_at": "2026-12-12T17:21:43.982498+00:00"
   },
@@ -2897,7 +3728,105 @@
     "sponsor_state": "",
     "sponsor_district": "",
     "cosponsors": [],
-    "actions": [],
+    "actions": [
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 219.",
+        "actionDate": "2025-10-27",
+        "type": "Calendars"
+      },
+      {
+        "text": "Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.",
+        "actionDate": "2025-10-27",
+        "type": "Committee"
+      },
+      {
+        "text": "Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.",
+        "actionDate": "2025-10-27",
+        "type": "Committee",
+        "actionCode": "14000"
+      },
+      {
+        "text": "Committee on Agriculture, Nutrition, and Forestry. Ordered to be reported without amendment favorably.",
+        "actionDate": "2025-10-21",
+        "type": "Committee"
+      },
+      {
+        "text": "Received in the Senate and Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+        "actionDate": "2025-05-14",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2025-05-13",
+        "type": "Floor",
+        "actionTime": "16:18:44",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1967)",
+        "actionDate": "2025-05-13",
+        "type": "Floor",
+        "actionTime": "16:18:41",
+        "actionCode": "H37300"
+      },
+      {
+        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H1967)",
+        "actionDate": "2025-05-13",
+        "type": "Floor",
+        "actionTime": "16:18:41",
+        "actionCode": "8000"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 1612.",
+        "actionDate": "2025-05-13",
+        "type": "Floor",
+        "actionTime": "16:08:52",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H1966-1969)",
+        "actionDate": "2025-05-13",
+        "type": "Floor",
+        "actionTime": "16:08:50",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Westerman moved to suspend the rules and pass the bill.",
+        "actionDate": "2025-05-13",
+        "type": "Floor",
+        "actionTime": "16:08:42",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Referred to the House Committee on Natural Resources.",
+        "actionDate": "2025-02-26",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-02-26",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-02-26",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Passed Senate without amendment by Unanimous Consent.",
@@ -2923,7 +3852,51 @@
     "sponsor_state": "",
     "sponsor_district": "",
     "cosponsors": [],
-    "actions": [],
+    "actions": [
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 209.",
+        "actionDate": "2025-10-27",
+        "type": "Calendars"
+      },
+      {
+        "text": "Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.",
+        "actionDate": "2025-10-27",
+        "type": "Committee"
+      },
+      {
+        "text": "Committee on Agriculture, Nutrition, and Forestry. Reported by Senator Boozman without amendment. Without written report.",
+        "actionDate": "2025-10-27",
+        "type": "Committee",
+        "actionCode": "14000"
+      },
+      {
+        "text": "Committee on Agriculture, Nutrition, and Forestry. Ordered to be reported without amendment favorably.",
+        "actionDate": "2025-10-21",
+        "type": "Committee"
+      },
+      {
+        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+        "actionDate": "2025-04-02",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2025-04-02",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Passed Senate without amendment by Unanimous Consent.",
@@ -2943,11 +3916,150 @@
     "cosponsors": [],
     "latest_action": "Passed Senate without amendment by Unanimous Consent.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "actionDate": "2025-01-14",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2025-01-13",
+        "type": "Floor",
+        "actionTime": "19:03:58",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 405 - 5 (Roll no. 9). (text: CR H100-101)",
+        "actionDate": "2025-01-13",
+        "type": "Floor",
+        "actionTime": "19:03:56",
+        "actionCode": "H37300",
+        "recordedVotes": [
+          {
+            "chamber": "House",
+            "congress": 119,
+            "date": "2025-01-14T00:03:56Z",
+            "rollNumber": 9,
+            "sessionNumber": 1,
+            "url": "https://clerk.house.gov/evs/2025/roll009.xml"
+          }
+        ]
+      },
+      {
+        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 405 - 5 (Roll no. 9). (text: CR H100-101)",
+        "actionDate": "2025-01-13",
+        "type": "Floor",
+        "actionTime": "19:03:56",
+        "actionCode": "8000",
+        "recordedVotes": [
+          {
+            "chamber": "House",
+            "congress": 119,
+            "date": "2025-01-14T00:03:56Z",
+            "rollNumber": 9,
+            "sessionNumber": 1,
+            "url": "https://clerk.house.gov/evs/2025/roll009.xml"
+          }
+        ]
+      },
+      {
+        "text": "Considered as unfinished business. (consideration: CR H107-108)",
+        "actionDate": "2025-01-13",
+        "type": "Floor",
+        "actionTime": "18:56:38",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+        "actionDate": "2025-01-13",
+        "type": "Floor",
+        "actionTime": "16:44:16",
+        "actionCode": "H37220"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 152.",
+        "actionDate": "2025-01-13",
+        "type": "Floor",
+        "actionTime": "16:38:16",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H100-101)",
+        "actionDate": "2025-01-13",
+        "type": "Floor",
+        "actionTime": "16:38:15",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Graves moved to suspend the rules and pass the bill.",
+        "actionDate": "2025-01-13",
+        "type": "Floor",
+        "actionTime": "16:38:07",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
+        "actionDate": "2025-01-04",
+        "type": "Committee",
+        "actionCode": "H11000"
+      },
+      {
+        "text": "Referred to the House Committee on Transportation and Infrastructure.",
+        "actionDate": "2025-01-03",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-01-03",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-01-03",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Passed Senate without amendment by Unanimous Consent.",
-    "votes": [],
+    "votes": [
+      {
+        "rollNumber": 9,
+        "chamber": "House",
+        "date": "2025-01-14",
+        "result": "Passed",
+        "yeas": 405,
+        "nays": 5,
+        "motion": "On Motion to Suspend the Rules and Pass",
+        "tally_text": "Passed 405\u20135"
+      }
+    ],
     "introduced_date": "2025-01-03T00:00:00",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/152",
     "published": "2025-01-03T00:00:00",
@@ -2969,7 +4081,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on House Administration.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on House Administration.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Submitted in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1025"
+      },
+      {
+        "text": "Submitted in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1025"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on House Administration.",
@@ -2995,7 +4126,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on the Judiciary.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on the Judiciary.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on the Judiciary.",
@@ -3021,7 +4171,32 @@
     "cosponsors": [],
     "latest_action": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
@@ -3073,7 +4248,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Transportation and Infrastructure.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Transportation and Infrastructure.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Transportation and Infrastructure.",
@@ -3099,7 +4293,32 @@
     "cosponsors": [],
     "latest_action": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
@@ -3125,7 +4344,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Education and Workforce.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Education and Workforce.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Education and Workforce.",
@@ -3151,7 +4389,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Financial Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Financial Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Financial Services.",
@@ -3177,7 +4434,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Agriculture.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Agriculture.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Agriculture.",
@@ -3203,7 +4479,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Oversight and Government Reform.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Oversight and Government Reform.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Oversight and Government Reform.",
@@ -3229,7 +4524,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Foreign Affairs.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Foreign Affairs.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Foreign Affairs.",
@@ -3255,7 +4569,32 @@
     "cosponsors": [],
     "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
@@ -3281,7 +4620,32 @@
     "cosponsors": [],
     "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
@@ -3307,7 +4671,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Rules.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Rules.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Submitted in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1025"
+      },
+      {
+        "text": "Submitted in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1025"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Rules.",
@@ -3333,7 +4716,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Natural Resources.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Natural Resources.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Natural Resources.",
@@ -3359,7 +4761,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Financial Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Financial Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Financial Services.",
@@ -3385,7 +4806,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Energy and Commerce.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Energy and Commerce.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Energy and Commerce.",
@@ -3411,7 +4851,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Financial Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Financial Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Financial Services.",
@@ -3437,7 +4896,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on the Judiciary.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on the Judiciary.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on the Judiciary.",
@@ -3489,7 +4967,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Energy and Natural Resources.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Energy and Natural Resources.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Energy and Natural Resources.",
@@ -3515,7 +5005,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on the Judiciary.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on the Judiciary.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on the Judiciary.",
@@ -3541,7 +5043,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Armed Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Armed Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Armed Services.",
@@ -3567,7 +5081,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Finance.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Finance.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Finance.",
@@ -3593,7 +5119,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Armed Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Armed Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Armed Services.",
@@ -3619,7 +5157,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Armed Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Armed Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Armed Services.",
@@ -3645,7 +5195,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on the Judiciary.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on the Judiciary.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on the Judiciary.",
@@ -3671,7 +5233,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Armed Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Armed Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Armed Services.",
@@ -3697,7 +5271,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Armed Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Armed Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Armed Services.",
@@ -3723,7 +5309,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
@@ -3749,7 +5347,19 @@
     "cosponsors": [],
     "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
@@ -3775,7 +5385,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
@@ -3801,7 +5423,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
@@ -3827,7 +5461,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Armed Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Armed Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Armed Services.",
@@ -3853,7 +5499,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Armed Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Armed Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Armed Services.",
@@ -3879,7 +5537,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
@@ -3905,7 +5575,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Armed Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Armed Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Armed Services.",
@@ -3931,7 +5613,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
@@ -3957,7 +5651,25 @@
     "cosponsors": [],
     "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
@@ -3983,7 +5695,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Foreign Relations.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Foreign Relations.",
@@ -4009,7 +5733,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Finance.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Finance.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Finance.",
@@ -4035,7 +5771,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Foreign Relations.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Foreign Relations.",
@@ -4061,7 +5809,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Energy and Commerce.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Energy and Commerce.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Energy and Commerce.",
@@ -4087,7 +5854,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Armed Services.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Armed Services.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Armed Services.",
@@ -4139,7 +5925,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on the Judiciary.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on the Judiciary.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on the Judiciary.",
@@ -4217,7 +6022,26 @@
     "cosponsors": [],
     "latest_action": "Referred to the House Committee on Agriculture.",
     "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the House Committee on Agriculture.",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2026-12-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the House Committee on Agriculture.",
