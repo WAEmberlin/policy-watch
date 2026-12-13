@@ -1,25 +1,25 @@
 {
-  "week_start": "2026-12-01T16:56:34.458303-06:00",
-  "week_end": "2026-12-08T16:56:34.458303-06:00",
+  "week_start": "2026-12-06T17:17:20.236174-06:00",
+  "week_end": "2026-12-13T17:17:20.236174-06:00",
   "item_counts": {
-    "federal": 217,
+    "federal": 516,
     "ks": 0,
     "co": 1,
     "az": 0,
-    "ut": 1,
+    "ut": 2,
     "me": 0,
     "ne": 0,
     "md": 0,
     "pa": 0,
     "ma": 0,
     "wv": 0,
-    "tn": 1,
+    "tn": 0,
     "nc": 0,
-    "mo": 9,
-    "ia": 8,
+    "mo": 0,
+    "ia": 0,
     "ga": 0,
     "ky": 0,
-    "tx": 15,
+    "tx": 0,
     "ct": 0,
     "va": 0
   },
@@ -29,36 +29,36 @@
       "label": "Congress / Federal",
       "recap_lines": [
         "Congress / Federal:",
-        "SRES 979: An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
-        "   Resolution agreed to in Senate without amendment by Yea-Nay Vote. 51 - 43. Record Vote Number: 294.",
-        "S 5865: A bill to extend the authorization of the EB-5 Immigrant Investor Program, and for other purposes.",
-        "   Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 770.",
-        "S 4631: Expanding Whistleblower Protections for Contractors Act of 2026",
-        "   Message on House action received in Senate and at desk: House amendment to Senate bill.",
-        "   Plus 2 immigration, 23 healthcare, 7 education, 28 economic, 12 defense, 6 environmental, 6 technology, 12 tax, 3 infrastructure bills, and 97 others.",
-        "18 hearings scheduled."
+        "HR 9416: Ocmulgee Mounds National Park Redesignation Act",
+        "   Passed Senate without amendment by Unanimous Consent.",
+        "HR 11270: Farm, Food, and National Security Act of 2026",
+        "   Cloture motion on the motion to proceed to the measure presented in Senate.",
+        "S 4573: Regional Great Lakes Partnership Act of 2026",
+        "   Held at the desk.",
+        "   Plus 9 immigration, 40 healthcare, 24 education, 84 economic, 36 defense, 32 environmental, 11 technology, 23 tax, 22 infrastructure bills, and 202 others.",
+        "30 hearings scheduled."
       ],
-      "item_count": 217,
+      "item_count": 516,
       "veterans_highlight": {
-        "summary": "SRES 988: A resolution celebrating the 200th anniversary of Jefferson Barracks in Missouri and recognizing its contributions to the...; HR 11240: To amend the Agricultural Marketing Act of 1946 to modify the definition of the term \"hemp\", and for other purposes.; HR 11230: To direct the Secretary of Defense to conduct a study on the feasibility and effectiveness of the use of routine neuroimaging...; plus 15 more",
+        "summary": "HCONRES 126: Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from...; HR 5362: To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H.; HR 6007: To name the Department of Veterans Affairs community-based outpatient clinic in Newton, New Jersey, as the \"Anthony 'Tony' J.; plus 42 more",
         "items": [
           {
             "type": "bill",
-            "title": "SRES 988: A resolution celebrating the 200th anniversary of Jefferson Barracks in Missouri and recognizing its contributions to the...",
-            "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/988"
+            "title": "HCONRES 126: Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from...",
+            "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126"
           },
           {
             "type": "bill",
-            "title": "HR 11240: To amend the Agricultural Marketing Act of 1946 to modify the definition of the term \"hemp\", and for other purposes.",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11240"
+            "title": "HR 5362: To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H.",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/5362"
           },
           {
             "type": "bill",
-            "title": "HR 11230: To direct the Secretary of Defense to conduct a study on the feasibility and effectiveness of the use of routine neuroimaging...",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11230"
+            "title": "HR 6007: To name the Department of Veterans Affairs community-based outpatient clinic in Newton, New Jersey, as the \"Anthony 'Tony' J.",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/6007"
           }
         ],
-        "total_matches": 18
+        "total_matches": 45
       }
     },
     {
@@ -91,9 +91,9 @@
       "label": "Utah",
       "recap_lines": [
         "Utah:",
-        "   1 hearings."
+        "   2 hearings."
       ],
-      "item_count": 1
+      "item_count": 2
     },
     {
       "id": "me",
@@ -147,10 +147,9 @@
       "id": "tn",
       "label": "Tennessee",
       "recap_lines": [
-        "Tennessee:",
-        "   1 bills introduced."
+        "Tennessee: No new activity this week."
       ],
-      "item_count": 1
+      "item_count": 0
     },
     {
       "id": "nc",
@@ -164,19 +163,17 @@
       "id": "mo",
       "label": "Missouri",
       "recap_lines": [
-        "Missouri:",
-        "   8 bills introduced."
+        "Missouri: No new activity this week."
       ],
-      "item_count": 9
+      "item_count": 0
     },
     {
       "id": "ia",
       "label": "Iowa",
       "recap_lines": [
-        "Iowa:",
-        "   8 bills updated."
+        "Iowa: No new activity this week."
       ],
-      "item_count": 8
+      "item_count": 0
     },
     {
       "id": "ga",
@@ -198,10 +195,9 @@
       "id": "tx",
       "label": "Texas",
       "recap_lines": [
-        "Texas:",
-        "   15 bills updated."
+        "Texas: No new activity this week."
       ],
-      "item_count": 15
+      "item_count": 0
     },
     {
       "id": "ct",
@@ -220,8 +216,8 @@
       "item_count": 0
     }
   ],
-  "script": "PolicyWatch weekly overview for December 01 through December 08, 2026.\n\nCongress / Federal:\nSRES 979: An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.\nVeterans & Military highlight: SRES 988: A resolution celebrating the 200th anniversary of Jefferson Barracks in Missouri and recognizing its contributions to the...; HR 11240: To amend the Agricultural Marketing Act of 1946 to modify the definition....\n   Resolution agreed to in Senate without amendment by Yea-Nay Vote. 51 - 43. Record Vote Number: 294.\nS 5865: A bill to extend the authorization of the EB-5 Immigrant Investor Program, and for other purposes.\n   Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 770.\nS 4631: Expanding Whistleblower Protections for Contractors Act of 2026\n   Message on House action received in Senate and at desk: House amendment to Senate bill.\n   Plus 2 immigration, 23 healthcare, 7 education, 28 economic, 12 defense, 6 environmental, 6 technology, 12 tax, 3 infrastructure bills, and 97 others.\n18 hearings scheduled.\n\nKansas: No new activity this week.\n\nColorado:\n   1 hearings.\n\nArizona: No new activity this week.\n\nUtah:\n   1 hearings.\n\nMaine: No new activity this week.\n\nNebraska: No new activity this week.\n\nMaryland: No new activity this week.\n\nPennsylvania: No new activity this week.\n\nMassachusetts: No new activity this week.\n\nWest Virginia: No new activity this week.\n\nTennessee:\n   1 bills introduced.\n\nNorth Carolina: No new activity this week.\n\nMissouri:\n   8 bills introduced.\n\nIowa:\n   8 bills updated.\n\nGeorgia: No new activity this week.\n\nKentucky: No new activity this week.\n\nTexas:\n   15 bills updated.\n\nConnecticut: No new activity this week.\n\nVirginia: No new activity this week.\n\nExplore full details at PolicyWatch.",
-  "generated_at": "2026-12-08T16:56:34.458303-06:00",
+  "script": "PolicyWatch weekly overview for December 06 through December 13, 2026.\n\nCongress / Federal:\nHR 9416: Ocmulgee Mounds National Park Redesignation Act\nVeterans & Military highlight: HCONRES 126: Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from...; HR 5362: To name the Department of Veterans Affairs multispecialty clinic in....\n   Passed Senate without amendment by Unanimous Consent.\nHR 11270: Farm, Food, and National Security Act of 2026\n   Cloture motion on the motion to proceed to the measure presented in Senate.\nS 4573: Regional Great Lakes Partnership Act of 2026\n   Held at the desk.\n   Plus 9 immigration, 40 healthcare, 24 education, 84 economic, 36 defense, 32 environmental, 11 technology, 23 tax, 22 infrastructure bills, and 202 others.\n30 hearings scheduled.\n\nKansas: No new activity this week.\n\nColorado:\n   1 hearings.\n\nArizona: No new activity this week.\n\nUtah:\n   2 hearings.\n\nMaine: No new activity this week.\n\nNebraska: No new activity this week.\n\nMaryland: No new activity this week.\n\nPennsylvania: No new activity this week.\n\nMassachusetts: No new activity this week.\n\nWest Virginia: No new activity this week.\n\nTennessee: No new activity this week.\n\nNorth Carolina: No new activity this week.\n\nMissouri: No new activity this week.\n\nIowa: No new activity this week.\n\nGeorgia: No new activity this week.\n\nKentucky: No new activity this week.\n\nTexas: No new activity this week.\n\nConnecticut: No new activity this week.\n\nVirginia: No new activity this week.\n\nExplore full details at PolicyWatch.",
+  "generated_at": "2026-12-13T17:17:20.236174-06:00",
   "audio_available": false,
   "audio_file": null
 }
