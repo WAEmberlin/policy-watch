@@ -1,9 +1,9 @@
 {
-  "week_start": "2026-11-29",
-  "week_end": "2026-12-06",
+  "week_start": "2026-12-06",
+  "week_end": "2026-12-13",
   "model": "phi-3:mini",
   "prompt_version": "v1",
-  "generated_at": "2026-12-06T15:05:36.923452+00:00",
+  "generated_at": "2026-12-13T20:47:55.560068+00:00",
   "jurisdictions": [
     {
       "name": "Kansas Legislature",
@@ -30,41 +30,33 @@
         {
           "title": "House of Representatives",
           "summary": [
-            "3 House of Representatives bills were presented to president.: HR 185, HR 1155, HR 2347.",
-            "6 House of Representatives bills were referred to the house committee on house administration.: HJRES 226, HJRES 227, HJRES 228, HJRES 223, HJRES 224 and 1 more.",
-            "HRES 1686 was referred to the house committee on education and workforce. on 2026-12-04.",
-            "HR 11240 was referred to the committee on energy and commerce, and in addition to the committees on agriculture, veterans' affairs, and ways and means, for a period to be subsequently determined by the speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. on 2026-12-04.",
-            "HR 11237 was referred to the house committee on the judiciary. on 2026-12-04.",
-            "HRES 1685 was referred to the house committee on energy and commerce. on 2026-12-04.",
-            "HR 11241 was referred to the committee on transportation and infrastructure, and in addition to the committees on energy and commerce, and homeland security, for a period to be subsequently determined by the speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. on 2026-12-04.",
-            "HR 11238 was referred to the house committee on ways and means. on 2026-12-04.",
-            "HR 11239 was referred to the house committee on agriculture. on 2026-12-04.",
-            "2 House of Representatives bills were referred to the committee on oversight and government reform, and in addition to the committees on house administration, and the judiciary, for a period to be subsequently determined by the speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.: HR 11236, HR 11235.",
-            "2 House of Representatives bills were referred to the subcommittee on federal lands.: HR 11059, HR 11004."
+            "10 House of Representatives bills were passed senate without amendment by unanimous consent.: HR 9416, HR 6869, HR 9489, HR 226, HR 4463 and 5 more.",
+            "HR 11270 was cloture motion on the motion to proceed to the measure presented in senate. on 2026-12-11.",
+            "HCONRES 126 was received in the senate and referred to the committee on foreign relations. on 2026-12-11.",
+            "3 House of Representatives bills were message on senate action sent to the house.: HR 5362, HR 6007, HCONRES 128.",
+            "HR 1520 was presented to president. on 2026-12-11.",
+            "HR 9237 was passed senate with an amendment by voice vote. on 2026-12-11.",
+            "HR 6504 was passed senate with an amendment and an amendment to the title by unanimous consent. on 2026-12-11.",
+            "HCONRES 129 was referred to the house committee on house administration. on 2026-12-11.",
+            "HR 11392 was referred to the house committee on the judiciary. on 2026-12-11."
           ],
-          "bill_count": 150
+          "bill_count": 284
         },
         {
           "title": "U.S. Senate",
           "summary": [
-            "4 U.S. Senate bills were held at the desk.: S 1552, S 5463, S 2357, S 1433.",
-            "SRES 979 was by unanimous consent agreement, vote 12/7/2026. on 2026-12-03.",
-            "2 U.S. Senate bills were indefinitely postponed by senate by unanimous consent.: SJRES 209, SJRES 210.",
-            "S 4489 was placed on senate legislative calendar under general orders. calendar no. 762. on 2026-12-03.",
-            "S 4103 was placed on senate legislative calendar under general orders. calendar no. 761. on 2026-12-03.",
-            "S 2644 was placed on senate legislative calendar under general orders. calendar no. 758. on 2026-12-03.",
-            "S 3542 was placed on senate legislative calendar under general orders. calendar no. 760. on 2026-12-03.",
-            "S 3501 was placed on senate legislative calendar under general orders. calendar no. 759. on 2026-12-03.",
-            "S 4767 was placed on senate legislative calendar under general orders. calendar no. 764. on 2026-12-03.",
-            "S 4595 was placed on senate legislative calendar under general orders. calendar no. 763. on 2026-12-03.",
-            "S 791 was placed on senate legislative calendar under general orders. calendar no. 757. on 2026-12-03.",
-            "S 5224 was placed on senate legislative calendar under general orders. calendar no. 756. on 2026-12-03.",
-            "S 3929 was placed on senate legislative calendar under general orders. calendar no. 752. on 2026-12-03.",
-            "S 388 was passed senate with an amendment by unanimous consent. (consideration: cr s6002; text of amendment in the nature of a substitute: cr s6002) on 2026-12-03.",
-            "SJRES 204 was motion to proceed to consideration of measure rejected in senate by yea-nay vote. 36 - 51. record vote number: 292. on 2026-12-03.",
-            "S 1748 was placed on senate legislative calendar under general orders. calendar no. 751. on 2026-12-03."
+            "5 U.S. Senate bills were held at the desk.: S 4573, S 5171, S 1759, S 4691, S 4167.",
+            "S 921 was senate agreed to the house amendment to s. 921 by unanimous consent. on 2026-12-11.",
+            "2 U.S. Senate bills were passed senate with an amendment by unanimous consent.: S 3467, S 3791.",
+            "SRES 954 was resolution agreed to in senate without amendment and an amended preamble by unanimous consent. on 2026-12-11.",
+            "3 U.S. Senate bills were message on senate action sent to the house.: S 4689, S 1954, S 4109.",
+            "S 1262 was passed senate without amendment by unanimous consent. on 2026-12-11.",
+            "S 5931 was read twice and referred to the committee on energy and natural resources. on 2026-12-11.",
+            "2 U.S. Senate bills were read twice and referred to the committee on the judiciary.: S 5939, S 5928.",
+            "3 U.S. Senate bills were read twice and referred to the committee on armed services.: S 5942, S 5947, S 5941.",
+            "S 5929 was read twice and referred to the committee on finance. on 2026-12-11."
           ],
-          "bill_count": 103
+          "bill_count": 203
         }
       ]
     }
