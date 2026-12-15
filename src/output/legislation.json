@@ -1,5 +1,348 @@
 [
   {
+    "bill_number": "1520",
+    "bill_type": "HR",
+    "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Signed by President.",
+    "latest_action_date": "2026-12-12T00:00:00",
+    "actions": [
+      {
+        "text": "Signed by President.",
+        "actionDate": "2026-12-12",
+        "type": "President",
+        "actionCode": "E30000"
+      },
+      {
+        "text": "Signed by President.",
+        "actionDate": "2026-12-12",
+        "type": "BecameLaw",
+        "actionCode": "36000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-11",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305. (consideration: CR S6393)",
+        "actionDate": "2026-12-11",
+        "type": "ResolvingDifferences",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-12T02:16:32Z",
+            "rollNumber": 305,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.xml"
+          }
+        ]
+      },
+      {
+        "text": "Resolving differences -- Senate actions: Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
+        "actionDate": "2026-12-11",
+        "type": "NotUsed",
+        "actionCode": "20500",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-12T02:16:32Z",
+            "rollNumber": 305,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.xml"
+          }
+        ]
+      },
+      {
+        "text": "Motion to table the motion to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) agreed to in Senate by Voice Vote.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304. (CR S6393)",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-12T01:43:10Z",
+            "rollNumber": 304,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00304.xml"
+          }
+        ]
+      },
+      {
+        "text": "Motion to waive all applicable budgetary discipline with respect to the measure made in Senate.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Point of order that Division I, section 101, of the measure, violates section 306 of the Congressional Budget Act raised in Senate.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations with instructions to report back forthwith with the following amendment (SA 7053) fell when cloture was invoked on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 in Senate.",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Considered by Senate. (consideration: CR S6351-6352)",
+        "actionDate": "2026-12-11",
+        "type": "Floor"
+      },
+      {
+        "text": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303. (CR S6351)",
+        "actionDate": "2026-12-11",
+        "type": "Floor",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-11T17:34:54Z",
+            "rollNumber": 303,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.xml"
+          }
+        ]
+      },
+      {
+        "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate. (CR S6092)",
+        "actionDate": "2026-12-09",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) made in Senate. (CR S6092)",
+        "actionDate": "2026-12-09",
+        "type": "Floor"
+      },
+      {
+        "text": "Cloture motion on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 presented in Senate. (CR S6092)",
+        "actionDate": "2026-12-09",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 made in Senate. (CR S6092)",
+        "actionDate": "2026-12-09",
+        "type": "Floor"
+      },
+      {
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6092)",
+        "actionDate": "2026-12-09",
+        "type": "Floor"
+      },
+      {
+        "text": "Message on House action received in Senate and at desk: House amendment to Senate amendment.",
+        "actionDate": "2026-12-09",
+        "type": "Floor"
+      },
+      {
+        "text": "House agreed to Senate amendment with amendment pursuant to H. Res. 1689",
+        "actionDate": "2026-12-09",
+        "type": "Floor",
+        "actionTime": "13:39:36",
+        "actionCode": "H1B000"
+      },
+      {
+        "text": "Resolving differences -- House actions: House agreed to Senate amendment with amendment pursuant to H. Res. 1689",
+        "actionDate": "2026-12-09",
+        "type": "NotUsed",
+        "actionCode": "19500"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-11-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-11-19",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-11-19",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Measure laid before Senate by unanimous consent.",
+        "actionDate": "2026-11-19",
+        "type": "Floor"
+      },
+      {
+        "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
+        "actionDate": "2026-11-19",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
+        "actionDate": "2026-11-19",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+        "actionDate": "2025-06-24",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2025-06-23",
+        "type": "Floor",
+        "actionTime": "15:39:04",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2858-2859)",
+        "actionDate": "2025-06-23",
+        "type": "Floor",
+        "actionTime": "15:39:02",
+        "actionCode": "H37300"
+      },
+      {
+        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2858-2859)",
+        "actionDate": "2025-06-23",
+        "type": "Floor",
+        "actionTime": "15:39:02",
+        "actionCode": "8000"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 1520.",
+        "actionDate": "2025-06-23",
+        "type": "Floor",
+        "actionTime": "15:23:58",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H2858-2860)",
+        "actionDate": "2025-06-23",
+        "type": "Floor",
+        "actionTime": "15:23:56",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Bilirakis moved to suspend the rules and pass the bill.",
+        "actionDate": "2025-06-23",
+        "type": "Floor",
+        "actionTime": "15:23:47",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Placed on the Union Calendar, Calendar No. 126.",
+        "actionDate": "2025-06-12",
+        "type": "Calendars",
+        "actionCode": "H12410"
+      },
+      {
+        "text": "Reported by the Committee on Energy and Commerce. H. Rept. 119-159.",
+        "actionDate": "2025-06-12",
+        "type": "Committee",
+        "actionCode": "H12200"
+      },
+      {
+        "text": "Reported by the Committee on Energy and Commerce. H. Rept. 119-159.",
+        "actionDate": "2025-06-12",
+        "type": "Committee",
+        "actionCode": "5000"
+      },
+      {
+        "text": "Ordered to be Reported by the Yeas and Nays: 46 - 1.",
+        "actionDate": "2025-04-29",
+        "type": "Committee",
+        "actionCode": "H19000"
+      },
+      {
+        "text": "Committee Consideration and Mark-up Session Held",
+        "actionDate": "2025-04-29",
+        "type": "Committee",
+        "actionCode": "H15001"
+      },
+      {
+        "text": "Referred to the House Committee on Energy and Commerce.",
+        "actionDate": "2025-02-24",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-02-24",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-02-24",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Signed by President.",
+    "votes": [
+      {
+        "rollNumber": 305,
+        "chamber": "Senate",
+        "date": "2026-12-12",
+        "result": "Passed",
+        "yeas": 82,
+        "nays": 14,
+        "motion": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305. (consideration: CR S6393)",
+        "tally_text": "Passed 82\u201314"
+      },
+      {
+        "rollNumber": 304,
+        "chamber": "Senate",
+        "date": "2026-12-12",
+        "result": "Passed",
+        "yeas": 70,
+        "nays": 25,
+        "motion": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304. (CR S6393)",
+        "tally_text": "Passed 70\u201325"
+      },
+      {
+        "rollNumber": 303,
+        "chamber": "Senate",
+        "date": "2026-12-11",
+        "result": "",
+        "yeas": 85,
+        "nays": 14,
+        "motion": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303. (CR S6351)",
+        "tally_text": " 85\u201314"
+      }
+    ],
+    "introduced_date": "2025-02-24T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
+    "published": "2025-02-24T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
+    "short_title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act"
+  },
+  {
     "bill_number": "9416",
     "bill_type": "HR",
     "title": "Ocmulgee Mounds National Park Redesignation Act",
@@ -13,7 +356,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6399-6400)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -164,12 +507,12 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Cloture motion on the motion to proceed to the measure presented in Senate.",
+        "text": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S6394)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
       {
-        "text": "Motion to proceed to consideration of measure made in Senate.",
+        "text": "Motion to proceed to consideration of measure made in Senate. (CR S6394)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -186,7 +529,7 @@
         "actionCode": "H38310"
       },
       {
-        "text": "On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355).",
+        "text": "On passage Passed by the Yeas and Nays: 376 - 43 (Roll no. 355). (text: CR H6875-7012)",
         "actionDate": "2026-12-11",
         "type": "Floor",
         "actionTime": "10:54:22",
@@ -248,7 +591,7 @@
         "actionCode": "H8D000"
       },
       {
-        "text": "Considered under the provisions of rule H. Res. 1693.",
+        "text": "Considered under the provisions of rule H. Res. 1693. (consideration: CR H6875-7021)",
         "actionDate": "2026-12-11",
         "type": "Floor",
         "actionTime": "09:18:21",
@@ -1204,7 +1547,7 @@
         "type": "Floor"
       },
       {
-        "text": "Resolution agreed to in Senate without amendment by Unanimous Consent.",
+        "text": "Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration: CR S6394)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -1269,337 +1612,6 @@
     "short_title": "Providing for corrections in the enrollment of H.R. 1520."
   },
   {
-    "bill_number": "1520",
-    "bill_type": "HR",
-    "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
-    "summary": "",
-    "sponsor_name": "",
-    "sponsor_party": "",
-    "sponsor_state": "",
-    "sponsor_district": "",
-    "cosponsors": [],
-    "latest_action": "Presented to President.",
-    "latest_action_date": "2026-12-11T00:00:00",
-    "actions": [
-      {
-        "text": "Presented to President.",
-        "actionDate": "2026-12-11",
-        "type": "Floor",
-        "actionCode": "E20000"
-      },
-      {
-        "text": "Presented to President.",
-        "actionDate": "2026-12-11",
-        "type": "President",
-        "actionCode": "28000"
-      },
-      {
-        "text": "Message on Senate action sent to the House.",
-        "actionDate": "2026-12-11",
-        "type": "Floor"
-      },
-      {
-        "text": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
-        "actionDate": "2026-12-11",
-        "type": "ResolvingDifferences",
-        "recordedVotes": [
-          {
-            "chamber": "Senate",
-            "congress": 119,
-            "date": "2026-12-12T02:16:32Z",
-            "rollNumber": 305,
-            "sessionNumber": 2,
-            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.xml"
-          }
-        ]
-      },
-      {
-        "text": "Resolving differences -- Senate actions: Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
-        "actionDate": "2026-12-11",
-        "type": "NotUsed",
-        "actionCode": "20500",
-        "recordedVotes": [
-          {
-            "chamber": "Senate",
-            "congress": 119,
-            "date": "2026-12-12T02:16:32Z",
-            "rollNumber": 305,
-            "sessionNumber": 2,
-            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00305.xml"
-          }
-        ]
-      },
-      {
-        "text": "Motion to table the motion to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) agreed to in Senate by Voice Vote.",
-        "actionDate": "2026-12-11",
-        "type": "Floor"
-      },
-      {
-        "text": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304.",
-        "actionDate": "2026-12-11",
-        "type": "Floor",
-        "recordedVotes": [
-          {
-            "chamber": "Senate",
-            "congress": 119,
-            "date": "2026-12-12T01:43:10Z",
-            "rollNumber": 304,
-            "sessionNumber": 2,
-            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00304.xml"
-          }
-        ]
-      },
-      {
-        "text": "Motion to waive all applicable budgetary discipline with respect to the measure made in Senate.",
-        "actionDate": "2026-12-11",
-        "type": "Floor"
-      },
-      {
-        "text": "Point of order that Division I, section 101, of the measure, violates section 306 of the Congressional Budget Act raised in Senate.",
-        "actionDate": "2026-12-11",
-        "type": "Floor"
-      },
-      {
-        "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations with instructions to report back forthwith with the following amendment (SA 7053) fell when cloture was invoked on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 in Senate.",
-        "actionDate": "2026-12-11",
-        "type": "Floor"
-      },
-      {
-        "text": "Considered by Senate.",
-        "actionDate": "2026-12-11",
-        "type": "Floor"
-      },
-      {
-        "text": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303.",
-        "actionDate": "2026-12-11",
-        "type": "Floor",
-        "recordedVotes": [
-          {
-            "chamber": "Senate",
-            "congress": 119,
-            "date": "2026-12-11T17:34:54Z",
-            "rollNumber": 303,
-            "sessionNumber": 2,
-            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.xml"
-          }
-        ]
-      },
-      {
-        "text": "Motion by Senator Thune to refer to Senate Committee on Appropriations the House message to accompany H.R. 1520 with instructions to report back forthwith with the following amendment (SA 7053) made in Senate. (CR S6092)",
-        "actionDate": "2026-12-09",
-        "type": "Floor"
-      },
-      {
-        "text": "Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 with an amendment (SA 7051) made in Senate. (CR S6092)",
-        "actionDate": "2026-12-09",
-        "type": "Floor"
-      },
-      {
-        "text": "Cloture motion on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 presented in Senate. (CR S6092)",
-        "actionDate": "2026-12-09",
-        "type": "Floor"
-      },
-      {
-        "text": "Motion by Senator Thune to concur in the House amendment to the Senate amendment to H.R. 1520 made in Senate. (CR S6092)",
-        "actionDate": "2026-12-09",
-        "type": "Floor"
-      },
-      {
-        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6092)",
-        "actionDate": "2026-12-09",
-        "type": "Floor"
-      },
-      {
-        "text": "Message on House action received in Senate and at desk: House amendment to Senate amendment.",
-        "actionDate": "2026-12-09",
-        "type": "Floor"
-      },
-      {
-        "text": "House agreed to Senate amendment with amendment pursuant to H. Res. 1689",
-        "actionDate": "2026-12-09",
-        "type": "Floor",
-        "actionTime": "13:39:36",
-        "actionCode": "H1B000"
-      },
-      {
-        "text": "Resolving differences -- House actions: House agreed to Senate amendment with amendment pursuant to H. Res. 1689",
-        "actionDate": "2026-12-09",
-        "type": "NotUsed",
-        "actionCode": "19500"
-      },
-      {
-        "text": "Message on Senate action sent to the House.",
-        "actionDate": "2026-11-20",
-        "type": "Floor"
-      },
-      {
-        "text": "Passed Senate with an amendment by Unanimous Consent.",
-        "actionDate": "2026-11-19",
-        "type": "Floor"
-      },
-      {
-        "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
-        "actionDate": "2026-11-19",
-        "type": "Floor",
-        "actionCode": "17000"
-      },
-      {
-        "text": "Measure laid before Senate by unanimous consent.",
-        "actionDate": "2026-11-19",
-        "type": "Floor"
-      },
-      {
-        "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
-        "actionDate": "2026-11-19",
-        "type": "Discharge"
-      },
-      {
-        "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent.",
-        "actionDate": "2026-11-19",
-        "type": "Committee",
-        "actionCode": "14500"
-      },
-      {
-        "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-        "actionDate": "2025-06-24",
-        "type": "IntroReferral"
-      },
-      {
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "actionDate": "2025-06-23",
-        "type": "Floor",
-        "actionTime": "15:39:04",
-        "actionCode": "H38310"
-      },
-      {
-        "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2858-2859)",
-        "actionDate": "2025-06-23",
-        "type": "Floor",
-        "actionTime": "15:39:02",
-        "actionCode": "H37300"
-      },
-      {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H2858-2859)",
-        "actionDate": "2025-06-23",
-        "type": "Floor",
-        "actionTime": "15:39:02",
-        "actionCode": "8000"
-      },
-      {
-        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 1520.",
-        "actionDate": "2025-06-23",
-        "type": "Floor",
-        "actionTime": "15:23:58",
-        "actionCode": "H8D000"
-      },
-      {
-        "text": "Considered under suspension of the rules. (consideration: CR H2858-2860)",
-        "actionDate": "2025-06-23",
-        "type": "Floor",
-        "actionTime": "15:23:56",
-        "actionCode": "H30000"
-      },
-      {
-        "text": "Mr. Bilirakis moved to suspend the rules and pass the bill.",
-        "actionDate": "2025-06-23",
-        "type": "Floor",
-        "actionTime": "15:23:47",
-        "actionCode": "H30300"
-      },
-      {
-        "text": "Placed on the Union Calendar, Calendar No. 126.",
-        "actionDate": "2025-06-12",
-        "type": "Calendars",
-        "actionCode": "H12410"
-      },
-      {
-        "text": "Reported by the Committee on Energy and Commerce. H. Rept. 119-159.",
-        "actionDate": "2025-06-12",
-        "type": "Committee",
-        "actionCode": "H12200"
-      },
-      {
-        "text": "Reported by the Committee on Energy and Commerce. H. Rept. 119-159.",
-        "actionDate": "2025-06-12",
-        "type": "Committee",
-        "actionCode": "5000"
-      },
-      {
-        "text": "Ordered to be Reported by the Yeas and Nays: 46 - 1.",
-        "actionDate": "2025-04-29",
-        "type": "Committee",
-        "actionCode": "H19000"
-      },
-      {
-        "text": "Committee Consideration and Mark-up Session Held",
-        "actionDate": "2025-04-29",
-        "type": "Committee",
-        "actionCode": "H15001"
-      },
-      {
-        "text": "Referred to the House Committee on Energy and Commerce.",
-        "actionDate": "2025-02-24",
-        "type": "IntroReferral",
-        "actionCode": "H11100"
-      },
-      {
-        "text": "Introduced in House",
-        "actionDate": "2025-02-24",
-        "type": "IntroReferral",
-        "actionCode": "Intro-H"
-      },
-      {
-        "text": "Introduced in House",
-        "actionDate": "2025-02-24",
-        "type": "IntroReferral",
-        "actionCode": "1000"
-      }
-    ],
-    "committees": [],
-    "policy_areas": [],
-    "status": "Presented to President.",
-    "votes": [
-      {
-        "rollNumber": 305,
-        "chamber": "Senate",
-        "date": "2026-12-12",
-        "result": "Passed",
-        "yeas": 82,
-        "nays": 14,
-        "motion": "Senate agreed to the House amendment to the Senate amendment to H.R. 1520 by Yea-Nay Vote. 82 - 14. Record Vote Number: 305.",
-        "tally_text": "Passed 82\u201314"
-      },
-      {
-        "rollNumber": 304,
-        "chamber": "Senate",
-        "date": "2026-12-12",
-        "result": "Passed",
-        "yeas": 70,
-        "nays": 25,
-        "motion": "Motion to waive all applicable budgetary discipline with respect to the measure (the motion to concur in the House amendment to the Senate amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. Record Vote Number: 304.",
-        "tally_text": "Passed 70\u201325"
-      },
-      {
-        "rollNumber": 303,
-        "chamber": "Senate",
-        "date": "2026-12-11",
-        "result": "",
-        "yeas": 85,
-        "nays": 14,
-        "motion": "Cloture on the motion to concur in the House amendment to the Senate amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record Vote Number: 303.",
-        "tally_text": " 85\u201314"
-      }
-    ],
-    "introduced_date": "2025-02-24T00:00:00",
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
-    "published": "2025-02-24T00:00:00",
-    "source": "Congress.gov API",
-    "congress": 119,
-    "last_synced_at": "2026-12-12T17:21:43.982498+00:00",
-    "official_title": "To prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.",
-    "short_title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act"
-  },
-  {
     "bill_number": "6869",
     "bill_type": "HR",
     "title": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
@@ -1619,7 +1631,7 @@
     "cosponsors": [],
     "actions": [
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6402)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -1764,7 +1776,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6402)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -1867,7 +1879,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Senate agreed to the House amendment to S. 921 by Unanimous Consent.",
+        "text": "Senate agreed to the House amendment to S. 921 by Unanimous Consent. (consideration: CR S6402)",
         "actionDate": "2026-12-11",
         "type": "ResolvingDifferences"
       },
@@ -2014,7 +2026,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6402-6403)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -2149,7 +2161,7 @@
     "cosponsors": [],
     "actions": [
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6403)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -2321,7 +2333,7 @@
     "cosponsors": [],
     "actions": [
       {
-        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6401-6402; text of amendment in the nature of a substitute: CR S6401-6402)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -2385,7 +2397,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6403)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -2547,7 +2559,7 @@
         "actionCode": "17000"
       },
       {
-        "text": "Measure laid before Senate by unanimous consent.",
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6394-6398)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -2748,7 +2760,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6399)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -2970,7 +2982,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+        "text": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent. (text: CR S6405)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -2981,7 +2993,7 @@
         "actionCode": "17000"
       },
       {
-        "text": "Measure laid before Senate by unanimous consent.",
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6404-6405)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -3035,7 +3047,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6401; text of amendment in the nature of a substitute: CR S6401)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -3121,12 +3133,12 @@
         "actionCode": "17000"
       },
       {
-        "text": "The committee substitute withdrawn by Unanimous Consent.",
+        "text": "The committee substitute withdrawn by Unanimous Consent. (CR S6385)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
       {
-        "text": "Measure laid before Senate by unanimous consent.",
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6383-6386)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -3195,7 +3207,7 @@
         "type": "Floor"
       },
       {
-        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "text": "Passed Senate with an amendment by Unanimous Consent. (consideration: CR S6372-6374; text of amendment in the nature of a substitute: CR S6374)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -3270,7 +3282,7 @@
         "type": "Floor"
       },
       {
-        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "text": "Passed Senate with an amendment by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6387)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -3281,12 +3293,12 @@
         "actionCode": "17000"
       },
       {
-        "text": "The committee substitute withdrawn by Unanimous Consent.",
+        "text": "The committee substitute withdrawn by Unanimous Consent. (CR S6386-6387)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
       {
-        "text": "Measure laid before Senate by unanimous consent.",
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6386-6387)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -3356,7 +3368,7 @@
     "cosponsors": [],
     "actions": [
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6403)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -3536,7 +3548,7 @@
     "cosponsors": [],
     "actions": [
       {
-        "text": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent.",
+        "text": "Passed Senate with an amendment and an amendment to the Title by Unanimous Consent. (text of amendment in the nature of a substitute: CR S6400)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -3547,7 +3559,7 @@
         "actionCode": "17000"
       },
       {
-        "text": "Measure laid before Senate by unanimous consent.",
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6400)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -3730,7 +3742,7 @@
     "cosponsors": [],
     "actions": [
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6403)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -3854,7 +3866,7 @@
     "cosponsors": [],
     "actions": [
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6403-6404; text: CR S6403-6404)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -3918,7 +3930,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6399)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -5045,7 +5057,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Read twice and referred to the Committee on the Judiciary.",
+        "text": "Read twice and referred to the Committee on the Judiciary. (text: CR S6414-6419)",
         "actionDate": "2026-12-11",
         "type": "IntroReferral"
       },
@@ -5387,7 +5399,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+        "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6404; text: CR S6419)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -5691,7 +5703,7 @@
     "latest_action_date": "2026-12-11T00:00:00",
     "actions": [
       {
-        "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+        "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (consideration: CR S6401; text: CR S6401)",
         "actionDate": "2026-12-11",
         "type": "Floor"
       },
@@ -474337,6 +474349,84 @@
     "short_title": "Restoring Rights of Medical Residents Act"
   },
   {
+    "bill_number": "2991",
+    "bill_type": "HR",
+    "title": "Ocean Acidification Research Partnerships Act",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
+    "latest_action_date": "2025-04-24T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Referred to the House Committee on Science, Space, and Technology.",
+    "votes": [],
+    "introduced_date": "2025-04-24T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2991",
+    "published": "2025-04-24T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To provide for ocean acidification collaborative research grant opportunities.",
+    "short_title": "Ocean Acidification Research Partnerships Act"
+  },
+  {
+    "bill_number": "2996",
+    "bill_type": "HR",
+    "title": "CAP Act of 2025",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Referred to the House Committee on Energy and Commerce.",
+    "latest_action_date": "2025-04-24T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Referred to the House Committee on Energy and Commerce.",
+    "votes": [],
+    "introduced_date": "2025-04-24T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2996",
+    "published": "2025-04-24T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To direct the Administrator of the Environmental Protection Agency to establish a grant program to facilitate the development of climate adaptation plans by certain entities, and for other purposes.",
+    "short_title": "CAP Act of 2025"
+  },
+  {
+    "bill_number": "3012",
+    "bill_type": "HR",
+    "title": "Improving Reentry for District of Columbia Residents in the Bureau of Prisons Act of 2025",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Referred to the House Committee on the Judiciary.",
+    "latest_action_date": "2025-04-24T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Referred to the House Committee on the Judiciary.",
+    "votes": [],
+    "introduced_date": "2025-04-24T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3012",
+    "published": "2025-04-24T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To direct the Director of the Bureau of Prisons to place certain individuals in the custody of the Bureau of Prisons within 250 miles of the District of Columbia, and for other purposes.",
+    "short_title": "Improving Reentry for District of Columbia Residents in the Bureau of Prisons Act of 2025"
+  },
+  {
     "bill_number": "2979",
     "bill_type": "HR",
     "title": "BUILD Act of 2025",
@@ -474595,6 +474685,32 @@
     "last_synced_at": "2026-08-22T00:27:09.375233+00:00",
     "official_title": "To establish the Mississippi River Restoration and Resilience Initiative to carry out projects for the protection and restoration of the Mississippi River Corridor, and for other purposes.",
     "short_title": "MRRRI Act"
+  },
+  {
+    "bill_number": "2980",
+    "bill_type": "HR",
+    "title": "Energy Cybersecurity University Leadership Act of 2025",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Referred to the House Committee on Science, Space, and Technology.",
+    "latest_action_date": "2025-04-21T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Referred to the House Committee on Science, Space, and Technology.",
+    "votes": [],
+    "introduced_date": "2025-04-21T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2980",
+    "published": "2025-04-21T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To direct the Secretary of Energy to establish a program to provide financial assistance to graduate students and postdoctoral researchers pursuing certain courses of study relating to cybersecurity and energy infrastructure, and for other purposes.",
+    "short_title": "Energy Cybersecurity University Leadership Act of 2025"
   },
   {
     "bill_number": "2235",
@@ -475973,6 +476089,58 @@
     "last_synced_at": "2026-10-08T16:56:56.772477+00:00",
     "official_title": "To amend the Public Health Service Act to support the development and implementation of programs using data analysis to identify and facilitate strategies to improve outcomes for children in geographic areas with a high prevalence of trauma from exposure to adverse childhood experiences, and for other purposes.",
     "short_title": "STRONG Support for Children Act of 2025"
+  },
+  {
+    "bill_number": "2953",
+    "bill_type": "HR",
+    "title": "ALERT Act",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latest_action_date": "2025-04-17T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "votes": [],
+    "introduced_date": "2025-04-17T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2953",
+    "published": "2025-04-17T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To amend title 5, United States Code, to provide for the publication, by the Office of Information and Regulatory Affairs, of information relating to rules, and for other purposes.",
+    "short_title": "ALERT Act"
+  },
+  {
+    "bill_number": "2952",
+    "bill_type": "HR",
+    "title": "SALT Act",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Referred to the House Committee on Education and Workforce.",
+    "latest_action_date": "2025-04-17T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Referred to the House Committee on Education and Workforce.",
+    "votes": [],
+    "introduced_date": "2025-04-17T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2952",
+    "published": "2025-04-17T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To amend the Labor-Management Reporting and Disclosure Act of 1959 to clarify reporting requirements.",
+    "short_title": "SALT Act"
   },
   {
     "bill_number": "22",
@@ -480655,6 +480823,58 @@
     "short_title": "Postal Service Clusterbox Responsibility Act"
   },
   {
+    "bill_number": "2817",
+    "bill_type": "HR",
+    "title": "Coastal Broadband Deployment Act",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "latest_action_date": "2025-04-10T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+    "votes": [],
+    "introduced_date": "2025-04-10T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2817",
+    "published": "2025-04-10T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To provide that a project for the deployment or modification of a communications facility entirely within a floodplain is not subject to requirements to prepare certain environmental or historical preservation reviews.",
+    "short_title": "Coastal Broadband Deployment Act"
+  },
+  {
+    "bill_number": "2895",
+    "bill_type": "HR",
+    "title": "Maurice D. Hinchey Hudson River Valley National Heritage Area Enhancement Act",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Referred to the House Committee on Natural Resources.",
+    "latest_action_date": "2025-04-10T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Referred to the House Committee on Natural Resources.",
+    "votes": [],
+    "introduced_date": "2025-04-10T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2895",
+    "published": "2025-04-10T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To direct the Secretary of the Interior to study the suitability and feasibility of including Saratoga and Washington Counties in the Maurice D. Hinchey Hudson River Valley National Heritage Area.",
+    "short_title": "Maurice D. Hinchey Hudson River Valley National Heritage Area Enhancement Act"
+  },
+  {
     "bill_number": "2762",
     "bill_type": "HR",
     "title": "Expanding Access to Family Planning Act",
@@ -483021,6 +483241,32 @@
     "short_title": "Expressing support for the designation of the week of April 24-29, 2025, as \"Small Businesses in For-Hire Transportation Week\"."
   },
   {
+    "bill_number": "2774",
+    "bill_type": "HR",
+    "title": "Safeguarding Our Levees Act",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Referred to the Subcommittee on Water Resources and Environment.",
+    "latest_action_date": "2025-04-09T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Referred to the Subcommittee on Water Resources and Environment.",
+    "votes": [],
+    "introduced_date": "2025-04-09T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2774",
+    "published": "2025-04-09T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To amend section 5 of the Flood Control Act of 1941 to impose a deadline for initiating the repair or restoration of project under such section, and for other purposes.",
+    "short_title": "Safeguarding Our Levees Act"
+  },
+  {
     "bill_number": "2743",
     "bill_type": "HR",
     "title": "Raise the Wage Act of 2025",
@@ -484659,6 +484905,32 @@
     "short_title": "Healthy Affordable Housing Act"
   },
   {
+    "bill_number": "2746",
+    "bill_type": "HR",
+    "title": "Fix Moldy Housing Act",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Referred to the House Committee on Energy and Commerce.",
+    "latest_action_date": "2025-04-08T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Referred to the House Committee on Energy and Commerce.",
+    "votes": [],
+    "introduced_date": "2025-04-08T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2746",
+    "published": "2025-04-08T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To assist State and Tribal governments in assessing and remediating mold, and for other purposes.",
+    "short_title": "Fix Moldy Housing Act"
+  },
+  {
     "bill_number": "2671",
     "bill_type": "HR",
     "title": "Tax Fairness for Workers Act",
@@ -485593,6 +485865,32 @@
     "last_synced_at": "2026-11-17T23:12:49.821794+00:00",
     "official_title": "To amend the Homeland Security Act of 2002 to require the Under Secretary for Science and Technology of the Department of Homeland Security to research and develop approaches to mitigate identified or potential negative effects of climate change on homeland security, and for other purposes.",
     "short_title": "Department of Homeland Security Climate Change Research Act"
+  },
+  {
+    "bill_number": "2699",
+    "bill_type": "HR",
+    "title": "Veterans\u2019 Telecommunication Protection Act",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Referred to the House Committee on Energy and Commerce.",
+    "latest_action_date": "2025-04-07T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Referred to the House Committee on Energy and Commerce.",
+    "votes": [],
+    "introduced_date": "2025-04-07T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2699",
+    "published": "2025-04-07T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To amend the Communications Act of 1934 to require providers of cable service and telephone service to charge veterans' organizations residential rates for such services, and for other purposes.",
+    "short_title": "Veterans\u2019 Telecommunication Protection Act"
   },
   {
     "bill_number": "157",
@@ -498751,6 +499049,32 @@
     "last_synced_at": "2026-12-11T07:55:31.573248+00:00",
     "official_title": "To study the security of the Soo Locks and effects on the supply chain resulting from a malfunction or failure of the Soo Locks, and for other purposes.",
     "short_title": "Soo Locks Security and Economic Reporting Act of 2025"
+  },
+  {
+    "bill_number": "2193",
+    "bill_type": "HR",
+    "title": "FEHB Protection Act of 2025",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Ordered to be Reported (Amended) by the Yeas and Nays: 29 - 15.",
+    "latest_action_date": "2025-03-25T00:00:00",
+    "actions": [],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Ordered to be Reported (Amended) by the Yeas and Nays: 29 - 15.",
+    "votes": [],
+    "introduced_date": "2025-03-18T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2193",
+    "published": "2025-03-18T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "last_synced_at": "2026-12-15T08:59:06.163771+00:00",
+    "official_title": "To require the Director of the Office of Personnel Management to take certain actions with respect to the health insurance program carried out under chapter 89 of title 5, United States Code, and for other purposes.",
+    "short_title": "FEHB Protection Act of 2025"
   },
   {
     "bill_number": "1090",
