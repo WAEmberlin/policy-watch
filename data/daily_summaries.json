@@ -14793,5 +14793,611 @@
         }
       ]
     }
+  },
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "generated_at": "2026-12-16T12:16:05.668015+00:00",
+    "model": "phi-3:mini",
+    "prompt_version": "v1",
+    "summary": "97 legislative items recorded. U.S. Congress: 64 House bills and 33 Senate bills.",
+    "counts": {
+      "total": 97,
+      "kansas_house": 0,
+      "kansas_senate": 0,
+      "congress_house": 64,
+      "congress_senate": 33
+    },
+    "kansas": {
+      "house": [],
+      "senate": []
+    },
+    "congress": {
+      "house": [
+        {
+          "bill": "HR 11270",
+          "short_title": "Farm, Food, and National Security Act of 2026",
+          "action": "Cloture motion on the measure presented in Senate.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        },
+        {
+          "bill": "HR 11373",
+          "short_title": "SECURE 2.0 Technical Corrections Act of 2026",
+          "action": "Received in the Senate.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11373"
+        },
+        {
+          "bill": "HR 2785",
+          "short_title": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act",
+          "action": "Message on Senate action sent to the House.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2785"
+        },
+        {
+          "bill": "HR 11333",
+          "short_title": "Registration Review of Glyphosate Act of 2026",
+          "action": "Received in the Senate.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11333"
+        },
+        {
+          "bill": "HR 11244",
+          "short_title": "STOP CSAM Act of 2026",
+          "action": "Rule H. Res. 1699 failed passage of House.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244"
+        },
+        {
+          "bill": "HR 7934",
+          "short_title": "Settlement Agreement Information Database Act of 2026",
+          "action": "Message on Senate action sent to the House.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/7934"
+        },
+        {
+          "bill": "HR 2805",
+          "short_title": "PLAN for Broadband Act",
+          "action": "Received in the Senate.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2805"
+        },
+        {
+          "bill": "HR 6207",
+          "short_title": "Chip EQUIP Act",
+          "action": "Received in the Senate.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207"
+        },
+        {
+          "bill": "HR 5584",
+          "short_title": "LIFT AI Act",
+          "action": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/5584"
+        },
+        {
+          "bill": "HR 2493",
+          "short_title": "Improving Care in Rural America Reauthorization Act of 2025",
+          "action": "Message on Senate action sent to the House.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2493"
+        },
+        {
+          "bill": "HR 1681",
+          "short_title": "Expediting Federal Broadband Deployment Reviews Act",
+          "action": "Message on Senate action sent to the House.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/1681"
+        },
+        {
+          "bill": "HR 255",
+          "short_title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
+          "action": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/255"
+        },
+        {
+          "bill": "HRES 1698",
+          "short_title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+          "action": "Motion to reconsider laid on the table Agreed to without objection.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698"
+        },
+        {
+          "bill": "HRES 1699",
+          "short_title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+          "action": "Motion to reconsider laid on the table Agreed to without objection.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699"
+        },
+        {
+          "bill": "HRES 1696",
+          "short_title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
+          "action": "On motion to suspend the rules and agree to the resolution, as amended Failed by the Yeas and Nays: (2/3 required): 220 - 202 (Roll no. 362).",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1696"
+        },
+        {
+          "bill": "HR 6703",
+          "short_title": "Lower Health Care Premiums for All Americans Act",
+          "action": "Message on Senate action sent to the House.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/6703"
+        },
+        {
+          "bill": "HR 11444",
+          "short_title": "Keeping Guns from High-Risk Individuals Act",
+          "action": "Referred to the House Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11444"
+        },
+        {
+          "bill": "HR 11440",
+          "short_title": "To direct the Secretary of Labor to award grants to emerging artists to support their early development.",
+          "action": "Referred to the House Committee on Education and Workforce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11440"
+        },
+        {
+          "bill": "HR 11458",
+          "short_title": "To direct the Secretary of Defense to assess options to expand and enhance Arctic-focused meteorological, oceanographic, and ice-modeling capabilities to improve naval readiness, operational planning, and force posture in the Arctic region, and for other purposes.",
+          "action": "Referred to the House Committee on Armed Services.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11458"
+        },
+        {
+          "bill": "HR 11465",
+          "short_title": "To amend the Internal Revenue Code of 1986 to provide credits for the production of renewable chemicals and investments in renewable chemical production facilities, and for other purposes.",
+          "action": "Referred to the House Committee on Ways and Means.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11465"
+        },
+        {
+          "bill": "HR 11426",
+          "short_title": "To amend the Internal Revenue Code of 1986 to establish a refundable tax credit for qualified safe sleep products, and for other purposes.",
+          "action": "Referred to the House Committee on Ways and Means.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11426"
+        },
+        {
+          "bill": "HR 11463",
+          "short_title": "To amend the Homeland Security Act of 2002 to modernize field intelligence operations and enhance liaison development within the Office of Intelligence and Analysis of the Department of Homeland Security, and for other purposes.",
+          "action": "Referred to the House Committee on Ways and Means.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11463"
+        },
+        {
+          "bill": "HR 11450",
+          "short_title": "To require the Export-Import Bank of the United States to submit its bylaws and policies to appropriate committees, to submit future changes to those provisions, and for other purposes.",
+          "action": "Referred to the House Committee on Financial Services.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11450"
+        },
+        {
+          "bill": "HR 11464",
+          "short_title": "To direct the Secretary of Veterans Affairs and the Secretary of Defense to jointly establish a task force to standardize research on loneliness, social isolation, and suicide among veterans, and for other purposes.",
+          "action": "Referred to the Committee on Veterans' Affairs, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11464"
+        },
+        {
+          "bill": "HR 11425",
+          "short_title": "To prioritize funding for an expanded and sustained national investment in agriculture research.",
+          "action": "Referred to the Committee on Appropriations, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11425"
+        },
+        {
+          "bill": "HR 11461",
+          "short_title": "To require the Administrator of the Environmental Protection Agency to revise certain ethylene oxide emissions standards under the Clean Air Act, and for other purposes.",
+          "action": "Referred to the House Committee on Energy and Commerce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11461"
+        },
+        {
+          "bill": "HR 11457",
+          "short_title": "To amend the Robert T. Stafford Disaster Relief and Emergency Assistance Act to ensure the status of disaster declarations by the Federal Emergency Management Agency remains publicly available, and for other purposes.",
+          "action": "Referred to the House Committee on Transportation and Infrastructure.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11457"
+        },
+        {
+          "bill": "HR 11466",
+          "short_title": "To amend the Internal Revenue Code of 1986 to impose an excise tax on the sale of certain computer chips and to allow a credit for the purchase of products.",
+          "action": "Referred to the House Committee on Ways and Means.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11466"
+        },
+        {
+          "bill": "HR 11451",
+          "short_title": "To prohibit the offset of State employee pension payments on the basis of insurance benefits received under title II of the Social Security Act.",
+          "action": "Referred to the House Committee on Ways and Means.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11451"
+        },
+        {
+          "bill": "HR 11437",
+          "short_title": "To improve access to oral health care for vulnerable and underserved populations.",
+          "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, Veterans' Affairs, the Judiciary, and Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11437"
+        },
+        {
+          "bill": "HR 11449",
+          "short_title": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP coverage to include Russia, where nuclear energy technologies are concerned, and for other purposes.",
+          "action": "Referred to the House Committee on Financial Services.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11449"
+        },
+        {
+          "bill": "HR 11441",
+          "short_title": "To amend the Higher Education Act of 1965 to allow Federal work-study funds to be used for nonpartisan voter outreach, voter registration, and election administration activities.",
+          "action": "Referred to the Committee on Education and Workforce, and in addition to the Committee on House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11441"
+        },
+        {
+          "bill": "HR 11434",
+          "short_title": "Student Loan Deferment for Sex-Based Harassment Survivors Act",
+          "action": "Referred to the House Committee on Education and Workforce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11434"
+        },
+        {
+          "bill": "HR 11439",
+          "short_title": "To make certain requirements for Build America, Buy America procurements, and for other purposes.",
+          "action": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11439"
+        },
+        {
+          "bill": "HR 11421",
+          "short_title": "To amend the Internal Revenue Code of 1986 to treat Indian Tribal Governments in the same manner as States with respect to bond issuance, and for other purposes.",
+          "action": "Referred to the House Committee on Ways and Means.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11421"
+        },
+        {
+          "bill": "HR 11462",
+          "short_title": "To amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers.",
+          "action": "Referred to the House Committee on Ways and Means.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11462"
+        },
+        {
+          "bill": "HR 11436",
+          "short_title": "To require the Secretary of Energy to carry out a program to provide grants and loans to support and expand the domestic solar component manufacturing supply chain, and for other purposes.",
+          "action": "Referred to the House Committee on Energy and Commerce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11436"
+        },
+        {
+          "bill": "HR 11460",
+          "short_title": "CONNECT Act of 2026",
+          "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11460"
+        },
+        {
+          "bill": "HR 11447",
+          "short_title": "To amend chapters 95 and 96 of the Internal Revenue Code of 1986 to reform the system of public financing for Presidential election campaigns, to amend the Federal Election Campaign Act of 1971 to clarify the treatment of coordinated expenditures as contributions to candidates, and for other purposes.",
+          "action": "Referred to the Committee on House Administration, and in addition to the Committees on Ways and Means, and the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11447"
+        },
+        {
+          "bill": "HR 11448",
+          "short_title": "To authorize payments to the Alabama-Coushatta Tribe of Texas in accordance with the recommendation of the United States Court of Federal Claims, and for other purposes.",
+          "action": "Referred to the House Committee on Natural Resources.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11448"
+        },
+        {
+          "bill": "HR 11429",
+          "short_title": "To amend the Help America Vote Act of 2002 to require that voting systems used in Federal elections are made in the United States, and for other purposes.",
+          "action": "Referred to the House Committee on House Administration.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11429"
+        },
+        {
+          "bill": "HR 11456",
+          "short_title": "To amend title 18, United States Code, to extend to matter left for collection by any common carrier moving in interstate or foreign commerce the same protections as matter carried throughout the country as interstate or foreign commerce.",
+          "action": "Referred to the House Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11456"
+        },
+        {
+          "bill": "HR 11446",
+          "short_title": "To direct the Office for Civil Rights of the Department of Health and Human Services to collect and analyze data with respect to racial, ethnic, and religious discrimination, and for other purposes.",
+          "action": "Referred to the House Committee on Energy and Commerce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11446"
+        },
+        {
+          "bill": "HR 11454",
+          "short_title": "Local Solutions to End Homelessness Act of 2026",
+          "action": "Referred to the House Committee on Financial Services.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11454"
+        },
+        {
+          "bill": "HR 11423",
+          "short_title": "To incentivize States and localities to improve access to justice, and for other purposes.",
+          "action": "Referred to the House Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11423"
+        },
+        {
+          "bill": "HR 11438",
+          "short_title": "To authorize certain additional civilian employees to use commissary stores, exchange stores, and other Department of Defense retail facilities, and for other purposes.",
+          "action": "Referred to the House Committee on Armed Services.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11438"
+        },
+        {
+          "bill": "HR 11452",
+          "short_title": "MEASURES Act",
+          "action": "Referred to the House Committee on Transportation and Infrastructure.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11452"
+        },
+        {
+          "bill": "HR 11445",
+          "short_title": "To amend the Commodity Exchange Act to prohibit trading of water and water rights for future delivery, and for other purposes.",
+          "action": "Referred to the House Committee on Agriculture.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11445"
+        },
+        {
+          "bill": "HR 11422",
+          "short_title": "To rescind funds made available for U.S. Immigration and Customs Enforcement and Customs and Border Protection, and for other purposes.",
+          "action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11422"
+        },
+        {
+          "bill": "HR 11433",
+          "short_title": "To amend the Internal Revenue Code of 1986 to qualify homeless youth and veterans who are full-time students for purposes of the low-income housing tax credit.",
+          "action": "Referred to the House Committee on Ways and Means.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11433"
+        },
+        {
+          "bill": "HR 11453",
+          "short_title": "To establish independent oversight of artificial intelligence, duties for developers and deployers, protections for individuals affected by consequential decisions, and remedies for violations, and for other purposes.",
+          "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Oversight and Government Reform, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11453"
+        },
+        {
+          "bill": "HR 11430",
+          "short_title": "To require the Secretary of the Treasury to mint coins to honor and memorialize the tragedy of the Sultana steamboat explosion of 1865.",
+          "action": "Referred to the House Committee on Financial Services.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11430"
+        },
+        {
+          "bill": "HR 11443",
+          "short_title": "To direct the Secretary of the Treasury and the Director of the Bureau of Consumer Financial Protection to establish the Interagency Task Force on Coerced Debt, and for other purposes.",
+          "action": "Referred to the House Committee on Financial Services.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11443"
+        },
+        {
+          "bill": "HR 11432",
+          "short_title": "To amend the Food Security Act of 1985 to include Tribal entities as eligible providers of technical assistance, and for other purposes.",
+          "action": "Referred to the House Committee on Agriculture.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11432"
+        },
+        {
+          "bill": "HR 11431",
+          "short_title": "To amend the Public Health Service Act to direct the Director of the National Institutes of Health to maintain the Tribal Health Research Office, and for other purposes.",
+          "action": "Referred to the House Committee on Energy and Commerce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11431"
+        },
+        {
+          "bill": "HR 11455",
+          "short_title": "To prohibit the operation on critical infrastructure property of certain robots produced by, or incorporating connectivity hardware from, certain entities or countries, and for other purposes.",
+          "action": "Referred to the House Committee on Energy and Commerce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11455"
+        },
+        {
+          "bill": "HR 11459",
+          "short_title": "To establish the Office of Global Competition Analysis, and for other purposes.",
+          "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Foreign Affairs, Science, Space, and Technology, Armed Services, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11459"
+        },
+        {
+          "bill": "HRES 1701",
+          "short_title": "Expressing support for the designation of December 16, 2026, as the \"National Day of Awareness for Missing and Murdered Black Women and Girls\".",
+          "action": "Referred to the House Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1701"
+        },
+        {
+          "bill": "HR 11442",
+          "short_title": "To amend section 117 of the Higher Education Act of 1965 to reduce the threshold for disclosures of foreign gifts.",
+          "action": "Referred to the House Committee on Education and Workforce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11442"
+        },
+        {
+          "bill": "HRES 1702",
+          "short_title": "Commemorating the 175 Anniversary of Sojourner Truth's \"Ain't I a Woman\" Speech.",
+          "action": "Referred to the House Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1702"
+        },
+        {
+          "bill": "HR 11435",
+          "short_title": "Private Loan Disability Discharge Act of 2026",
+          "action": "Referred to the House Committee on Financial Services.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11435"
+        },
+        {
+          "bill": "HR 11428",
+          "short_title": "To amend the Higher Education Act of 1965, to add a work-study program for off-campus community service at selected after-school activities, and for other purposes.",
+          "action": "Referred to the House Committee on Education and Workforce.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11428"
+        },
+        {
+          "bill": "HR 11427",
+          "short_title": "To require an investigation into all non-natural deaths of journalists in a foreign nation, who are United States citizens or working on behalf of a United States-based news media entity, and for other purposes.",
+          "action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11427"
+        },
+        {
+          "bill": "HR 11424",
+          "short_title": "Sam Graves Water Resources Development Act of 2026",
+          "action": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committees on Natural Resources, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11424"
+        }
+      ],
+      "senate": [
+        {
+          "bill": "S 5354",
+          "short_title": "Native American Housing Assistance and Self-Determination Modernization Act of 2026",
+          "action": "Held at the desk.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5354"
+        },
+        {
+          "bill": "S 2807",
+          "short_title": "RESPECT Act of 2025",
+          "action": "By Senator Moran from Committee on Veterans' Affairs filed written report. Report No. 119-182.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2807"
+        },
+        {
+          "bill": "S 4802",
+          "short_title": "Hurricane Hunter Aircraft Recapitalization Act",
+          "action": "Passed Senate with an amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4802"
+        },
+        {
+          "bill": "S 3618",
+          "short_title": "No Fentanyl on Social Media Act",
+          "action": "Passed Senate with amendments by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3618"
+        },
+        {
+          "bill": "S 2548",
+          "short_title": "Shawnee National Forest Conservation Act of 2025",
+          "action": "Passed Senate with an amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2548"
+        },
+        {
+          "bill": "S 1681",
+          "short_title": "Shenandoah Mountain Act",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1681"
+        },
+        {
+          "bill": "S 1680",
+          "short_title": "Virginia Wilderness Additions Act of 2025",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1680"
+        },
+        {
+          "bill": "S 2765",
+          "short_title": "Advisory Committee on the Records of Congress Sunset Act",
+          "action": "Held at the desk.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2765"
+        },
+        {
+          "bill": "S 443",
+          "short_title": "Fire Management Assistance Grants for Tribal Governments Act",
+          "action": "Held at the desk.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/443"
+        },
+        {
+          "bill": "S 444",
+          "short_title": "Federal Emergency Mobilization Accountability (FEMA) Workforce Planning Act",
+          "action": "Held at the desk.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/444"
+        },
+        {
+          "bill": "S 5973",
+          "short_title": "A bill to prohibit the use of generated low output voltage emitters and similar devices by Federal law enforcement, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5973"
+        },
+        {
+          "bill": "S 5970",
+          "short_title": "A bill to improve transparency with respect to adding entities to the Entity List.",
+          "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5970"
+        },
+        {
+          "bill": "S 5959",
+          "short_title": "A bill to require an annual review with respect to United States nationals wrongfully detained in China, to impose certain sanctions to the extent that such wrongful detention persists, and to expand the authority of the Special Presidential Envoy for Hostage Affairs to address additional cases of concern involving non-United States nationals wrongfully detained by China, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Foreign Relations.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5959"
+        },
+        {
+          "bill": "S 5955",
+          "short_title": "A bill to amend title 10, United States Code, to authorize the extension of the course of instruction of a cadet or midshipman at a military service academy, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Armed Services.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5955"
+        },
+        {
+          "bill": "S 5972",
+          "short_title": "A bill to require the United States International Trade Commission to conduct an investigation into articles subject to additional duties and for which domestic supply is insufficient to meet demand in the United States.",
+          "action": "Read twice and referred to the Committee on Finance.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5972"
+        },
+        {
+          "bill": "S 5961",
+          "short_title": "A bill to amend the Sarbanes-Oxley Act of 2002 to address the trading prohibition under that Act with respect to certain issuers, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5961"
+        },
+        {
+          "bill": "S 5975",
+          "short_title": "A bill to amend title 41, United States Code, to build upon and strengthen the Committee for Purchase From People Who Are Blind or Severely Disabled to ensure that the Committee's program continues as an essential procurement and employment program, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5975"
+        },
+        {
+          "bill": "S 5966",
+          "short_title": "A bill to amend title XVIII of the Social Security Act to require the inclusion of certain information to encounter data submitted by Medicare Advantage organizations.",
+          "action": "Read twice and referred to the Committee on Finance.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5966"
+        },
+        {
+          "bill": "S 5963",
+          "short_title": "A bill to provide rental assistance to participants in the Head Start program under the housing choice voucher program, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5963"
+        },
+        {
+          "bill": "S 5956",
+          "short_title": "A bill to ensure that lifesaving motor vehicle safety features are offered independently of convenience and luxury features, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5956"
+        },
+        {
+          "bill": "S 5974",
+          "short_title": "A bill to amend the Higher Education Act of 1965 to allow Federal work-study funds to be used for nonpartisan voter outreach, voter registration, and election administration activities.",
+          "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5974"
+        },
+        {
+          "bill": "S 5964",
+          "short_title": "A bill to establish a program at BARDA for developing medical countermeasures for viral threats with pandemic potential.",
+          "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5964"
+        },
+        {
+          "bill": "S 5958",
+          "short_title": "A bill to impose sanctions relating to undermining democracy in Pakistan.",
+          "action": "Read twice and referred to the Committee on Foreign Relations.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5958"
+        },
+        {
+          "bill": "S 5965",
+          "short_title": "A bill to authorize the Secretary of Education to provide grants to local educational agencies to cover the costs of challenges to determinations not to discontinue the use of specific instructional materials, or the availability of specific school library materials, in public elementary and secondary schoools, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5965"
+        },
+        {
+          "bill": "S 5962",
+          "short_title": "A bill to amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers.",
+          "action": "Read twice and referred to the Committee on Finance.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5962"
+        },
+        {
+          "bill": "S 5957",
+          "short_title": "A bill to improve the Federal judiciary.",
+          "action": "Read twice and referred to the Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5957"
+        },
+        {
+          "bill": "S 5969",
+          "short_title": "A bill to direct the Director of the National Science Foundation to carry out activities to support biotechnology workforce pathways and alignment with Federal research investments, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5969"
+        },
+        {
+          "bill": "S 5968",
+          "short_title": "A bill to support biotechnology education for secondary school students, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5968"
+        },
+        {
+          "bill": "S 5967",
+          "short_title": "A bill to amend the Immigration and Nationality Act to statutorily authorize the Optional Practical Training program.",
+          "action": "Read twice and referred to the Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5967"
+        },
+        {
+          "bill": "S 5960",
+          "short_title": "A bill to require the Secretary of Agriculture to establish a program to provide loans and loan guarantees to assist new and expanded meat processors and renderers, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5960"
+        },
+        {
+          "bill": "S 5971",
+          "short_title": "A bill to direct the Secretary of Labor to establish a pilot program to award grants to establish talent marketplaces, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5971"
+        },
+        {
+          "bill": "S 5976",
+          "short_title": "A bill to provide for regulatory tailoring and capital access.",
+          "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5976"
+        },
+        {
+          "bill": "S 5954",
+          "short_title": "A bill to reauthorize the Money Follows the Person Rebalancing Demonstration for a period of 5 years, and for other purposes.",
+          "action": "Read twice and referred to the Committee on Finance.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5954"
+        }
+      ]
+    }
   }
 }
