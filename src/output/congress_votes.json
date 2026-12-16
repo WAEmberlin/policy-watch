@@ -1,6 +1,36 @@
 [
   {
     "bill_type": "HR",
+    "bill_number": "11373",
+    "congress": 119,
+    "date": "2026-12-15",
+    "chamber": "House",
+    "result": "Passed",
+    "yeas": 355,
+    "nays": 9,
+    "tally_text": "Passed 355\u20139",
+    "motion": "On Motion to Suspend the Rules and Pass, as Amended",
+    "url": "https://www.congress.gov/votes/house/119-2/357",
+    "roll_number": 357,
+    "session": 2
+  },
+  {
+    "bill_type": "HR",
+    "bill_number": "11270",
+    "congress": 119,
+    "date": "2026-12-14",
+    "chamber": "Senate",
+    "result": "",
+    "yeas": 83,
+    "nays": 6,
+    "tally_text": " 83\u20136",
+    "motion": "Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay Vote. 83 - 6. Record Vote Number: 307. (CR S6490-6491)",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+    "roll_number": 307,
+    "session": 2
+  },
+  {
+    "bill_type": "HR",
     "bill_number": "1520",
     "congress": 119,
     "date": "2026-12-12",
