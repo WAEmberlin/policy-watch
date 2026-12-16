@@ -120,6 +120,21 @@
     "session": 2
   },
   {
+    "bill_type": "HRES",
+    "bill_number": "1696",
+    "congress": 119,
+    "date": "2026-12-15",
+    "chamber": "House",
+    "result": "Failed",
+    "yeas": 220,
+    "nays": 202,
+    "tally_text": "Failed 220\u2013202",
+    "motion": "On Motion to Suspend the Rules and Agree, as Amended",
+    "url": "https://www.congress.gov/votes/house/119-2/362",
+    "roll_number": 362,
+    "session": 2
+  },
+  {
     "bill_type": "HR",
     "bill_number": "11270",
     "congress": 119,
@@ -2428,6 +2443,36 @@
     "url": "https://www.congress.gov/votes/house/119-2/15",
     "roll_number": 15,
     "session": 2
+  },
+  {
+    "bill_type": "HR",
+    "bill_number": "6703",
+    "congress": 119,
+    "date": "2025-12-17",
+    "chamber": "House",
+    "result": "Passed",
+    "yeas": 216,
+    "nays": 211,
+    "tally_text": "Passed 216\u2013211",
+    "motion": "On Passage",
+    "url": "https://www.congress.gov/votes/house/119-1/349",
+    "roll_number": 349,
+    "session": 1
+  },
+  {
+    "bill_type": "HR",
+    "bill_number": "6703",
+    "congress": 119,
+    "date": "2025-12-17",
+    "chamber": "House",
+    "result": "Failed",
+    "yeas": 210,
+    "nays": 218,
+    "tally_text": "Failed 210\u2013218",
+    "motion": "On Motion to Recommit",
+    "url": "https://www.congress.gov/votes/house/119-1/348",
+    "roll_number": 348,
+    "session": 1
   },
   {
     "bill_type": "S",
