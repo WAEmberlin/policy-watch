@@ -17871,7 +17871,7 @@
     "enriched_at": "2026-12-16T23:14:48.560844+00:00"
   },
   "_meta": {
-    "updated_at": "2026-12-17T16:53:06.196033+00:00",
+    "updated_at": "2026-12-17T21:31:06.614875+00:00",
     "total_bills": 899,
     "enriched_this_run": 75,
     "errors": 0
@@ -57444,7 +57444,7 @@
         "journal_page_number": "1655",
         "occurred_datetime": "2026-03-13T08:32:21",
         "session_date": "2026-03-13",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 39, Nay 0, Absent 1"
       },
       {
         "action_code": "cow_jcow_191",
@@ -57476,8 +57476,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-05T15:15:03",
         "session_date": "2026-03-05",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2605/cr_2026_hb2605_s_4081.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Transportation",
+        "committee_names": [
+          "Senate Committee on Transportation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2605/cr_2026_hb2605_s_4081.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -57512,7 +57515,7 @@
         "journal_page_number": "1953",
         "occurred_datetime": "2026-02-18T11:02:30",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 124, Nay 0, Absent 1"
       },
       {
         "action_code": "ee_eng_225",
@@ -57552,8 +57555,11 @@
         "journal_page_number": "1789",
         "occurred_datetime": "2026-02-11T18:20:33",
         "session_date": "2026-02-11",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2605/cr_2026_hb2605_h_3556.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Transportation",
+        "committee_names": [
+          "House Committee on Transportation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2605/cr_2026_hb2605_h_3556.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -57587,7 +57593,13 @@
     "latest_action_date": "2026-05-05T10:57:48",
     "committees": [
       {
+        "name": "Senate Committee on Transportation"
+      },
+      {
         "name": "Committee on Transportation"
+      },
+      {
+        "name": "House Committee on Transportation"
       }
     ],
     "votes": [
@@ -57622,15 +57634,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2605/hb2605_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2605_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2605/hb2605_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2605_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2605/hb2605_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2605_00_0000/fisc_note_hb2605_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2605/hb2605_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2605_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2605/hb2605_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2605_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2605/hb2605_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2605_00_0000/fisc_note_hb2605_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:08.260506+00:00"
+    "enriched_at": "2026-12-17T21:29:34.681670+00:00"
   },
   "HB2606": {
     "bill_number": "HB2606",
@@ -57686,7 +57698,7 @@
         "journal_page_number": "1747",
         "occurred_datetime": "2026-03-19T13:08:39",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_191",
@@ -57718,8 +57730,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-05T15:15:24",
         "session_date": "2026-03-05",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2606/cr_2026_hb2606_s_4085.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Transportation",
+        "committee_names": [
+          "Senate Committee on Transportation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2606/cr_2026_hb2606_s_4085.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -57754,7 +57769,7 @@
         "journal_page_number": "1953",
         "occurred_datetime": "2026-02-18T11:03:10",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 124, Nay 0, Absent 1"
       },
       {
         "action_code": "cow_jcow_180",
@@ -57778,8 +57793,11 @@
         "journal_page_number": "1788",
         "occurred_datetime": "2026-02-11T13:12:14",
         "session_date": "2026-02-11",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2606/cr_2026_hb2606_h_3542.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Transportation",
+        "committee_names": [
+          "House Committee on Transportation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2606/cr_2026_hb2606_h_3542.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -57813,7 +57831,13 @@
     "latest_action_date": "2026-05-05T10:57:51",
     "committees": [
       {
+        "name": "Senate Committee on Transportation"
+      },
+      {
         "name": "Committee on Transportation"
+      },
+      {
+        "name": "House Committee on Transportation"
       }
     ],
     "votes": [
@@ -57848,14 +57872,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2606/hb2606_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2606_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2606/hb2606_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2606_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2606_00_0000/fisc_note_hb2606_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2606/hb2606_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2606_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2606/hb2606_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2606_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2606_00_0000/fisc_note_hb2606_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:09.686131+00:00"
+    "enriched_at": "2026-12-17T21:29:35.938600+00:00"
   },
   "HB2607": {
     "bill_number": "HB2607",
@@ -57917,11 +57941,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2607/hb2607_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2607_00_0000/fisc_note_hb2607_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2607/hb2607_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2607_00_0000/fisc_note_hb2607_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:10.846722+00:00"
+    "enriched_at": "2026-12-17T21:29:37.144291+00:00"
   },
   "HB2608": {
     "bill_number": "HB2608",
@@ -57975,11 +57999,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2608/hb2608_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2608_00_0000/fisc_note_hb2608_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2608/hb2608_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2608_00_0000/fisc_note_hb2608_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:12.221899+00:00"
+    "enriched_at": "2026-12-17T21:29:38.935865+00:00"
   },
   "HB2609": {
     "bill_number": "HB2609",
@@ -58036,7 +58060,7 @@
         "journal_page_number": "1990",
         "occurred_datetime": "2026-02-19T08:55:03",
         "session_date": "2026-02-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 122, Nay 0, Absent 3"
       },
       {
         "action_code": "cow_jcow_191",
@@ -58068,8 +58092,11 @@
         "journal_page_number": "1885",
         "occurred_datetime": "2026-02-17T12:42:49",
         "session_date": "2026-02-17",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2023_24/year2/ready_for_publication/hb_2609/cr_2024_hb2609_h_3144.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2609/cr_2026_hb2609_h_3777.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -58104,6 +58131,9 @@
     "committees": [
       {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -58124,13 +58154,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2609/hb2609_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2609_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2609/hb2609_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2609_00_0000/fisc_note_hb2609_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2609/hb2609_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2609_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2609/hb2609_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2609_00_0000/fisc_note_hb2609_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:13.404578+00:00"
+    "enriched_at": "2026-12-17T21:29:40.141542+00:00"
   },
   "HB2610": {
     "bill_number": "HB2610",
@@ -58187,7 +58217,7 @@
         "journal_page_number": "1954",
         "occurred_datetime": "2026-02-18T11:05:20",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 88, Nay 36, Absent 1"
       },
       {
         "action_code": "cow_jcow_180",
@@ -58211,8 +58241,11 @@
         "journal_page_number": "1775",
         "occurred_datetime": "2026-02-10T11:58:45",
         "session_date": "2026-02-10",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2023_24/year2/ready_for_publication/hb_2610/cr_2024_hb2610_h_3514.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2610/cr_2026_hb2610_h_3524.pdf"
       },
       {
         "action_code": "ref_rbc_310",
@@ -58247,6 +58280,9 @@
     "committees": [
       {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -58267,12 +58303,12 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2610/hb2610_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2610_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2610_00_0000/fisc_note_hb2610_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2610/hb2610_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2610_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2610_00_0000/fisc_note_hb2610_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:14.822944+00:00"
+    "enriched_at": "2026-12-17T21:29:41.357811+00:00"
   },
   "HB2611": {
     "bill_number": "HB2611",
@@ -58334,11 +58370,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2611/hb2611_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2611_00_0000/fisc_note_hb2611_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2611/hb2611_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2611_00_0000/fisc_note_hb2611_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:16.204615+00:00"
+    "enriched_at": "2026-12-17T21:29:42.593611+00:00"
   },
   "HB2612": {
     "bill_number": "HB2612",
@@ -58400,11 +58436,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2612/hb2612_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2612_00_0000/fisc_note_hb2612_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2612/hb2612_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2612_00_0000/fisc_note_hb2612_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:17.380676+00:00"
+    "enriched_at": "2026-12-17T21:29:43.826749+00:00"
   },
   "HB2613": {
     "bill_number": "HB2613",
@@ -58450,7 +58486,7 @@
         "journal_page_number": "2953",
         "occurred_datetime": "2026-03-27T15:58:27",
         "session_date": "2026-03-27",
-        "status": "Concurred with amendments in conference"
+        "status": "Concurred with amendments in conference; Yea 96, Nay 27, Absent 2"
       },
       {
         "action_code": "ccac_om_370",
@@ -58484,7 +58520,7 @@
         "journal_page_number": "1758",
         "occurred_datetime": "2026-03-19T19:55:20",
         "session_date": "2026-03-19",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "fa_fabc_912",
@@ -58524,8 +58560,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-17T16:01:30",
         "session_date": "2026-03-17",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2613/cr_2026_hb2613_s_4375.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Judiciary",
+        "committee_names": [
+          "Senate Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2613/cr_2026_hb2613_s_4375.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -58560,7 +58599,7 @@
         "journal_page_number": "2012",
         "occurred_datetime": "2026-02-19T16:32:28",
         "session_date": "2026-02-19",
-        "status": "Emergency Final Action - Passed"
+        "status": "Emergency Final Action - Passed; Yea 112, Nay 4, Absent 9"
       },
       {
         "action_code": "fa_om_912",
@@ -58608,8 +58647,11 @@
         "journal_page_number": "1787",
         "occurred_datetime": "2026-02-11T13:09:17",
         "session_date": "2026-02-11",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2023_24/year2/ready_for_publication/hb_2613/fa_2024_hb2613_h_3325.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2613/cr_2026_hb2613_h_3551.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -58643,7 +58685,13 @@
     "latest_action_date": "2026-04-09T17:55:59",
     "committees": [
       {
+        "name": "Senate Committee on Judiciary"
+      },
+      {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -58692,15 +58740,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2613/hb2613_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2613/hb2613_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2613_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2613/hb2613_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2613_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2613_00_0000/fisc_note_hb2613_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2613/hb2613_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2613/hb2613_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2613_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2613/hb2613_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2613_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2613_00_0000/fisc_note_hb2613_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:18.563836+00:00"
+    "enriched_at": "2026-12-17T21:29:45.145885+00:00"
   },
   "HB2614": {
     "bill_number": "HB2614",
@@ -58765,7 +58813,7 @@
         "journal_page_number": "2012",
         "occurred_datetime": "2026-02-19T16:33:16",
         "session_date": "2026-02-19",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 116, Nay 0, Absent 9"
       },
       {
         "action_code": "fa_om_912",
@@ -58789,7 +58837,7 @@
         "journal_page_number": "2004",
         "occurred_datetime": "2026-02-19T15:55:59",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Humphries was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -58797,7 +58845,7 @@
         "journal_page_number": "2004",
         "occurred_datetime": "2026-02-19T15:54:08",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Humphries"
       },
       {
         "action_code": "cow_jcow_695",
@@ -58829,8 +58877,11 @@
         "journal_page_number": "1787",
         "occurred_datetime": "2026-02-11T13:09:34",
         "session_date": "2026-02-11",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2614/fa_2026_hb2614_h_3726.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2614/cr_2026_hb2614_h_3552.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -58865,6 +58916,9 @@
     "committees": [
       {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -58885,14 +58939,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2614/hb2614_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2614_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2614/hb2614_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2614_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2614_00_0000/fisc_note_hb2614_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2614/hb2614_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2614_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2614/hb2614_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2614_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2614_00_0000/fisc_note_hb2614_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:19.801010+00:00"
+    "enriched_at": "2026-12-17T21:29:46.371047+00:00"
   },
   "HB2615": {
     "bill_number": "HB2615",
@@ -58938,7 +58992,7 @@
         "journal_page_number": "2272",
         "occurred_datetime": "2026-03-24T14:52:18",
         "session_date": "2026-03-24",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 123, Nay 0, Absent 2"
       },
       {
         "action_code": "ccac_om_832",
@@ -58946,7 +59000,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-24T11:14:17",
         "session_date": "2026-03-24",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 40, Nay 0"
       },
       {
         "action_code": "ccr_rel_100",
@@ -58954,7 +59008,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-24T08:46:37",
         "session_date": "2026-03-24",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2615_s_4525.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2615_01_323261030am.pdf"
       },
       {
         "action_code": "ccac_om_370",
@@ -58988,7 +59044,7 @@
         "journal_page_number": "1685",
         "occurred_datetime": "2026-03-17T15:06:27",
         "session_date": "2026-03-17",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_191",
@@ -59020,8 +59076,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-11T15:25:41",
         "session_date": "2026-03-11",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2615_s_4525.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Transportation",
+        "committee_names": [
+          "Senate Committee on Transportation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2615/cr_2026_hb2615_s_4187.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -59056,7 +59115,7 @@
         "journal_page_number": "1876",
         "occurred_datetime": "2026-02-17T09:52:10",
         "session_date": "2026-02-17",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 123, Nay 0, Absent 2"
       },
       {
         "action_code": "cow_jcow_180",
@@ -59080,8 +59139,11 @@
         "journal_page_number": "1788",
         "occurred_datetime": "2026-02-11T13:13:27",
         "session_date": "2026-02-11",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2615/cr_2026_hb2615_h_3544.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Transportation",
+        "committee_names": [
+          "House Committee on Transportation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2615/cr_2026_hb2615_h_3544.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -59115,7 +59177,13 @@
     "latest_action_date": "2026-04-09T17:56:04",
     "committees": [
       {
+        "name": "Senate Committee on Transportation"
+      },
+      {
         "name": "Committee on Transportation"
+      },
+      {
+        "name": "House Committee on Transportation"
       }
     ],
     "votes": [
@@ -59178,15 +59246,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2615/hb2615_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2615_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2615_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2615/hb2615_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2615_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2615_00_0000/fisc_note_hb2615_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2615/hb2615_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2615_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2615_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2615/hb2615_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2615_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2615_00_0000/fisc_note_hb2615_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:21.397557+00:00"
+    "enriched_at": "2026-12-17T21:29:47.606201+00:00"
   },
   "HB2617": {
     "bill_number": "HB2617",
@@ -59248,11 +59316,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2617/hb2617_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2617_00_0000/fisc_note_hb2617_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2617/hb2617_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2617_00_0000/fisc_note_hb2617_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:22.601163+00:00"
+    "enriched_at": "2026-12-17T21:29:48.805502+00:00"
   },
   "HB2618": {
     "bill_number": "HB2618",
@@ -59290,7 +59358,7 @@
         "journal_page_number": "1747",
         "occurred_datetime": "2026-03-19T13:08:58",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_180",
@@ -59314,8 +59382,11 @@
         "journal_page_number": "1650",
         "occurred_datetime": "2026-03-12T15:44:00",
         "session_date": "2026-03-12",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2618/cr_2026_hb2618_s_4279.pdf"
+        "status": "Committee Report recommending bill be passed by Senate Committee on Education",
+        "committee_names": [
+          "Senate Committee on Education"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2618/cr_2026_hb2618_s_4279.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -59358,7 +59429,7 @@
         "journal_page_number": "1990",
         "occurred_datetime": "2026-02-19T08:56:18",
         "session_date": "2026-02-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 102, Nay 20, Absent 3"
       },
       {
         "action_code": "cow_jcow_191",
@@ -59382,8 +59453,11 @@
         "journal_page_number": "1840",
         "occurred_datetime": "2026-02-16T17:45:42",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2618/cr_2026_hb2618_h_3679.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on K-12 Education Budget",
+        "committee_names": [
+          "House Committee on K-12 Education Budget"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2618/cr_2026_hb2618_h_3679.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -59417,7 +59491,13 @@
     "latest_action_date": "2026-04-06T16:50:25",
     "committees": [
       {
+        "name": "Senate Committee on Education"
+      },
+      {
         "name": "Committee on Education"
+      },
+      {
+        "name": "House Committee on K-12 Education Budget"
       },
       {
         "name": "Committee on K-12 Education Budget"
@@ -59455,14 +59535,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2618/hb2618_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2618/hb2618_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2618_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2618/hb2618_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2618_00_0000/fisc_note_hb2618_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2618/hb2618_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2618/hb2618_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2618_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2618/hb2618_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2618_00_0000/fisc_note_hb2618_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:23.796208+00:00"
+    "enriched_at": "2026-12-17T21:29:50.040380+00:00"
   },
   "HB2620": {
     "bill_number": "HB2620",
@@ -59612,11 +59692,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2620/hb2620_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2620_00_0000/fisc_note_hb2620_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2620/hb2620_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2620_00_0000/fisc_note_hb2620_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:24.964700+00:00"
+    "enriched_at": "2026-12-17T21:29:51.541483+00:00"
   },
   "HB2621": {
     "bill_number": "HB2621",
@@ -59678,11 +59758,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2621/hb2621_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2621_00_0000/fisc_note_hb2621_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2621/hb2621_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2621_00_0000/fisc_note_hb2621_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:26.157648+00:00"
+    "enriched_at": "2026-12-17T21:29:52.747556+00:00"
   },
   "HB2622": {
     "bill_number": "HB2622",
@@ -59728,7 +59808,7 @@
         "journal_page_number": "2204",
         "occurred_datetime": "2026-03-19T10:04:21",
         "session_date": "2026-03-19",
-        "status": "Concurred with amendments"
+        "status": "Concurred with amendments; Yea 124, Nay 0, Absent 1"
       },
       {
         "action_code": "fa_fabc_341",
@@ -59736,7 +59816,7 @@
         "journal_page_number": "1685",
         "occurred_datetime": "2026-03-17T15:06:50",
         "session_date": "2026-03-17",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_191",
@@ -59768,8 +59848,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-09T16:21:54",
         "session_date": "2026-03-09",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2622/cr_2026_hb2622_s_4131.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Federal and State Affairs",
+        "committee_names": [
+          "Senate Committee on Federal and State Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2622/cr_2026_hb2622_s_4131.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -59804,7 +59887,7 @@
         "journal_page_number": "1875",
         "occurred_datetime": "2026-02-17T09:49:01",
         "session_date": "2026-02-17",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 121, Nay 1, Absent 3"
       },
       {
         "action_code": "ccal_rcc_850",
@@ -59836,7 +59919,10 @@
         "journal_page_number": "1788",
         "occurred_datetime": "2026-02-11T13:10:53",
         "session_date": "2026-02-11",
-        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by"
+        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by House Committee on Local Government",
+        "committee_names": [
+          "House Committee on Local Government"
+        ]
       },
       {
         "action_code": "misc_he_200",
@@ -59881,7 +59967,13 @@
     "latest_action_date": "2026-04-03T16:21:45",
     "committees": [
       {
+        "name": "Senate Committee on Federal and State Affairs"
+      },
+      {
         "name": "Committee on Federal and State Affairs"
+      },
+      {
+        "name": "House Committee on Local Government"
       },
       {
         "name": "Committee on Local Government"
@@ -59936,15 +60028,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2622/hb2622_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2622/hb2622_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2622_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2622/hb2622_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2622_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2622_00_0000/fisc_note_hb2622_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2622/hb2622_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2622/hb2622_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2622_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2622/hb2622_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2622_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2622_00_0000/fisc_note_hb2622_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:27.425344+00:00"
+    "enriched_at": "2026-12-17T21:29:53.988219+00:00"
   },
   "HB2623": {
     "bill_number": "HB2623",
@@ -59998,11 +60090,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2623/hb2623_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2623_00_0000/fisc_note_hb2623_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2623/hb2623_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2623_00_0000/fisc_note_hb2623_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:28.647330+00:00"
+    "enriched_at": "2026-12-17T21:29:55.169035+00:00"
   },
   "HB2624": {
     "bill_number": "HB2624",
@@ -60056,7 +60148,10 @@
         "journal_page_number": "1593",
         "occurred_datetime": "2026-03-04T16:01:27",
         "session_date": "2026-03-04",
-        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by"
+        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by Senate Committee on Local Government, Transparency and Ethics",
+        "committee_names": [
+          "Senate Committee on Local Government, Transparency and Ethics"
+        ]
       },
       {
         "action_code": "misc_he_200",
@@ -60091,7 +60186,7 @@
         "journal_page_number": "1973",
         "occurred_datetime": "2026-02-19T08:08:17",
         "session_date": "2026-02-19",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 120, Nay 0, Absent 5"
       },
       {
         "action_code": "ccal_rcc_850",
@@ -60123,8 +60218,10 @@
         "journal_page_number": "1839",
         "occurred_datetime": "2026-02-16T13:06:06",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by",
-        "amendment_report": "/bills/download/?apn=b2023_24/year2/ready_for_publication/hb_2624/cr_2024_hb2624_h_3069.pdf"
+        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by House Committee on Local Government",
+        "committee_names": [
+          "House Committee on Local Government"
+        ]
       },
       {
         "action_code": "misc_he_200",
@@ -60158,7 +60255,13 @@
     "latest_action_date": "2026-03-20T17:01:38",
     "committees": [
       {
+        "name": "Senate Committee on Local Government, Transparency and Ethics"
+      },
+      {
         "name": "Committee on Local Government, Transparency and Ethics"
+      },
+      {
+        "name": "House Committee on Local Government"
       },
       {
         "name": "Committee on Local Government"
@@ -60196,13 +60299,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2624/hb2624_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2624/hb2624_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2624_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2624_00_0000/fisc_note_hb2624_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2624/hb2624_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2624/hb2624_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2624_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2624_00_0000/fisc_note_hb2624_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:30.193090+00:00"
+    "enriched_at": "2026-12-17T21:29:56.375266+00:00"
   },
   "HB2625": {
     "bill_number": "HB2625",
@@ -60264,11 +60367,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2625/hb2625_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2625_00_0000/fisc_note_hb2625_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2625/hb2625_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2625_00_0000/fisc_note_hb2625_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:31.372122+00:00"
+    "enriched_at": "2026-12-17T21:29:57.566294+00:00"
   },
   "HB2626": {
     "bill_number": "HB2626",
@@ -60290,7 +60393,7 @@
         "journal_page_number": "3193",
         "occurred_datetime": "2026-04-09T14:29:51",
         "session_date": "2026-04-09",
-        "status": "Motion to override veto failed; Veto sustained"
+        "status": "Motion to override veto failed; Veto sustained; Yea 81, Nay 42, Absent 2"
       },
       {
         "action_code": "gov_mg_154",
@@ -60322,7 +60425,7 @@
         "journal_page_number": "3068",
         "occurred_datetime": "2026-03-27T20:28:21",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 85, Nay 38, Absent 2"
       },
       {
         "action_code": "ccac_om_832",
@@ -60330,7 +60433,7 @@
         "journal_page_number": "2553",
         "occurred_datetime": "2026-03-27T17:20:38",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 33, Nay 7"
       },
       {
         "action_code": "ccr_rel_100",
@@ -60338,7 +60441,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T13:31:59",
         "session_date": "2026-03-27",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2626_s_4600.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2626_01_20260325am.pdf"
       },
       {
         "action_code": "ccac_cc_378",
@@ -60384,7 +60489,7 @@
         "journal_page_number": "1747",
         "occurred_datetime": "2026-03-19T13:09:19",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_191",
@@ -60416,8 +60521,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-16T15:35:59",
         "session_date": "2026-03-16",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2626_s_4600.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Senate Select Committee on Veterans Affairs",
+        "committee_names": [
+          "Senate Committee on Senate Select Committee on Veterans Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2626/cr_2026_hb2626_s_4299.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -60460,7 +60568,7 @@
         "journal_page_number": "1991",
         "occurred_datetime": "2026-02-19T08:58:08",
         "session_date": "2026-02-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 118, Nay 4, Absent 3"
       },
       {
         "action_code": "cow_jcow_191",
@@ -60492,8 +60600,11 @@
         "journal_page_number": "1869",
         "occurred_datetime": "2026-02-16T17:34:14",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2626/cr_2026_hb2626_h_3656.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Veterans and Military",
+        "committee_names": [
+          "House Committee on Veterans and Military"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2626/cr_2026_hb2626_h_3656.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -60523,11 +60634,17 @@
         "status": "Introduced"
       }
     ],
-    "latest_action": "Motion to override veto failed; Veto sustained",
+    "latest_action": "Motion to override veto failed; Veto sustained; Yea 81, Nay 42, Absent 2",
     "latest_action_date": "2026-04-09T14:29:51",
     "committees": [
       {
+        "name": "Senate Committee on Senate Select Committee on Veterans Affairs"
+      },
+      {
         "name": "Committee on Senate Select Committee on Veterans Affairs"
+      },
+      {
+        "name": "House Committee on Veterans and Military"
       },
       {
         "name": "Committee on Veterans and Military"
@@ -60607,16 +60724,16 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2626/hb2626_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2626_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2626_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2626/hb2626_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2626_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2626/hb2626_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2626_00_0000/fisc_note_hb2626_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2626/hb2626_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2626_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2626_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2626/hb2626_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2626_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2626/hb2626_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2626_00_0000/fisc_note_hb2626_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:32.581489+00:00"
+    "enriched_at": "2026-12-17T21:29:58.876158+00:00"
   },
   "HB2627": {
     "bill_number": "HB2627",
@@ -60684,7 +60801,7 @@
         "journal_page_number": "1748",
         "occurred_datetime": "2026-03-19T13:09:47",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_191",
@@ -60716,8 +60833,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-16T15:36:15",
         "session_date": "2026-03-16",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2627/cr_2026_hb2627_s_4300.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Senate Select Committee on Veterans Affairs",
+        "committee_names": [
+          "Senate Committee on Senate Select Committee on Veterans Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2627/cr_2026_hb2627_s_4300.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -60760,7 +60880,7 @@
         "journal_page_number": "1992",
         "occurred_datetime": "2026-02-19T08:59:02",
         "session_date": "2026-02-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 111, Nay 11, Absent 3"
       },
       {
         "action_code": "cow_jcow_191",
@@ -60792,8 +60912,11 @@
         "journal_page_number": "1869",
         "occurred_datetime": "2026-02-16T17:34:26",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2627/cr_2026_hb2627_h_3702.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Veterans and Military",
+        "committee_names": [
+          "House Committee on Veterans and Military"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2627/cr_2026_hb2627_h_3702.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -60827,7 +60950,13 @@
     "latest_action_date": "2026-05-05T10:57:54",
     "committees": [
       {
+        "name": "Senate Committee on Senate Select Committee on Veterans Affairs"
+      },
+      {
         "name": "Committee on Senate Select Committee on Veterans Affairs"
+      },
+      {
+        "name": "House Committee on Veterans and Military"
       },
       {
         "name": "Committee on Veterans and Military"
@@ -60865,15 +60994,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2627/hb2627_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2627_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2627/hb2627_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2627_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2627/hb2627_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2627_00_0000/fisc_note_hb2627_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2627/hb2627_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2627_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2627/hb2627_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2627_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2627/hb2627_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2627_00_0000/fisc_note_hb2627_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:33.765309+00:00"
+    "enriched_at": "2026-12-17T21:30:00.108257+00:00"
   },
   "HB2628": {
     "bill_number": "HB2628",
@@ -61027,11 +61156,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2628/hb2628_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2628_00_0000/fisc_note_hb2628_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2628/hb2628_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2628_00_0000/fisc_note_hb2628_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:35.398080+00:00"
+    "enriched_at": "2026-12-17T21:30:01.302567+00:00"
   },
   "HB2629": {
     "bill_number": "HB2629",
@@ -61173,11 +61302,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2629/hb2629_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2629_00_0000/fisc_note_hb2629_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2629/hb2629_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2629_00_0000/fisc_note_hb2629_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:36.568772+00:00"
+    "enriched_at": "2026-12-17T21:30:02.661775+00:00"
   },
   "HB2630": {
     "bill_number": "HB2630",
@@ -61279,11 +61408,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2630/hb2630_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2630_00_0000/fisc_note_hb2630_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2630/hb2630_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2630_00_0000/fisc_note_hb2630_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:37.751836+00:00"
+    "enriched_at": "2026-12-17T21:30:03.875093+00:00"
   },
   "HB2631": {
     "bill_number": "HB2631",
@@ -61417,11 +61546,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2631/hb2631_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2631_00_0000/fisc_note_hb2631_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2631/hb2631_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2631_00_0000/fisc_note_hb2631_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:38.927591+00:00"
+    "enriched_at": "2026-12-17T21:30:05.114914+00:00"
   },
   "HB2632": {
     "bill_number": "HB2632",
@@ -61543,11 +61672,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2632/hb2632_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2632_00_0000/fisc_note_hb2632_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2632/hb2632_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2632_00_0000/fisc_note_hb2632_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:40.118261+00:00"
+    "enriched_at": "2026-12-17T21:30:06.339816+00:00"
   },
   "HB2633": {
     "bill_number": "HB2633",
@@ -61604,7 +61733,7 @@
         "journal_page_number": "1992",
         "occurred_datetime": "2026-02-19T09:00:02",
         "session_date": "2026-02-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 119, Nay 3, Absent 3"
       },
       {
         "action_code": "cow_jcow_191",
@@ -61636,8 +61765,11 @@
         "journal_page_number": "1883",
         "occurred_datetime": "2026-02-17T12:40:08",
         "session_date": "2026-02-17",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2633/cr_2026_hb2633_h_3767.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Agriculture and Natural Resources",
+        "committee_names": [
+          "House Committee on Agriculture and Natural Resources"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2633/cr_2026_hb2633_h_3767.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -61672,6 +61804,9 @@
     "committees": [
       {
         "name": "Committee on Agriculture and Natural Resources"
+      },
+      {
+        "name": "House Committee on Agriculture and Natural Resources"
       }
     ],
     "votes": [
@@ -61692,13 +61827,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2633/hb2633_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2633_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2633/hb2633_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2633_00_0000/fisc_note_hb2633_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2633/hb2633_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2633_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2633/hb2633_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2633_00_0000/fisc_note_hb2633_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:41.307701+00:00"
+    "enriched_at": "2026-12-17T21:30:07.567119+00:00"
   },
   "HB2634": {
     "bill_number": "HB2634",
@@ -61756,8 +61891,11 @@
         "journal_page_number": "1839",
         "occurred_datetime": "2026-02-16T13:06:22",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2634/cr_2026_hb2634_h_3730.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Local Government",
+        "committee_names": [
+          "House Committee on Local Government"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2634/cr_2026_hb2634_h_3730.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -61791,18 +61929,21 @@
     "latest_action_date": "2026-02-19T14:10:25",
     "committees": [
       {
+        "name": "House Committee on Local Government"
+      },
+      {
         "name": "Committee on Local Government"
       }
     ],
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2634/hb2634_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2634_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2634_00_0000/fisc_note_hb2634_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2634/hb2634_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2634_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2634_00_0000/fisc_note_hb2634_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:42.506600+00:00"
+    "enriched_at": "2026-12-17T21:30:08.785122+00:00"
   },
   "HB2635": {
     "bill_number": "HB2635",
@@ -61824,7 +61965,7 @@
         "journal_page_number": "2363",
         "occurred_datetime": "2026-03-27T21:21:42",
         "session_date": "2026-03-27",
-        "status": "Motion to override veto prevailed"
+        "status": "Motion to override veto prevailed; Yea 30, Nay 9, Absent 1"
       },
       {
         "action_code": "gov_avm_885",
@@ -61832,7 +61973,7 @@
         "journal_page_number": "3013",
         "occurred_datetime": "2026-03-27T19:41:22",
         "session_date": "2026-03-27",
-        "status": "Motion to override veto prevailed"
+        "status": "Motion to override veto prevailed; Yea 87, Nay 35, Absent 3"
       },
       {
         "action_code": "gov_mg_154",
@@ -61856,7 +61997,7 @@
         "journal_page_number": "1650",
         "occurred_datetime": "2026-03-12T15:07:05",
         "session_date": "2026-03-12",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 31, Nay 9"
       },
       {
         "action_code": "cow_jcow_180",
@@ -61872,7 +62013,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-11T17:09:44",
         "session_date": "2026-03-11",
-        "status": "Committee of the Whole - Amendment by was withdrawn"
+        "status": "Committee of the Whole - Amendment by Senator Francisco was withdrawn"
       },
       {
         "action_code": "cow_jcow_707",
@@ -61880,7 +62021,7 @@
         "journal_page_number": "1638",
         "occurred_datetime": "2026-03-11T16:52:46",
         "session_date": "2026-03-11",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Francisco"
       },
       {
         "action_code": "cow_jcow_727",
@@ -61888,7 +62029,7 @@
         "journal_page_number": "1638",
         "occurred_datetime": "2026-03-11T16:50:19",
         "session_date": "2026-03-11",
-        "status": "Committee of the Whole - Amendment by was rejected"
+        "status": "Committee of the Whole - Amendment by Senator Francisco was rejected"
       },
       {
         "action_code": "cow_jcow_707",
@@ -61896,7 +62037,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-11T16:38:03",
         "session_date": "2026-03-11",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Francisco"
       },
       {
         "action_code": "cow_jcow_695",
@@ -61912,8 +62053,11 @@
         "journal_page_number": "1593",
         "occurred_datetime": "2026-03-04T16:01:00",
         "session_date": "2026-03-04",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/floor_amendments/4241/fa_2026_hb2635_s_4241.pdf"
+        "status": "Committee Report recommending bill be passed by Senate Committee on Federal and State Affairs",
+        "committee_names": [
+          "Senate Committee on Federal and State Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2635/cr_2026_hb2635_s_4049.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -61948,7 +62092,7 @@
         "journal_page_number": "1955",
         "occurred_datetime": "2026-02-18T11:07:17",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 87, Nay 37, Absent 1"
       },
       {
         "action_code": "cow_jcow_180",
@@ -61972,8 +62116,11 @@
         "journal_page_number": "1824",
         "occurred_datetime": "2026-02-16T13:01:07",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2635/cr_2026_hb2635_h_3667.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Federal and State Affairs",
+        "committee_names": [
+          "House Committee on Federal and State Affairs"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2635/cr_2026_hb2635_h_3667.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -62003,11 +62150,17 @@
         "status": "Introduced"
       }
     ],
-    "latest_action": "Motion to override veto prevailed",
+    "latest_action": "Motion to override veto prevailed; Yea 30, Nay 9, Absent 1",
     "latest_action_date": "2026-03-27T21:21:42",
     "committees": [
       {
+        "name": "Senate Committee on Federal and State Affairs"
+      },
+      {
         "name": "Committee on Federal and State Affairs"
+      },
+      {
+        "name": "House Committee on Federal and State Affairs"
       }
     ],
     "votes": [
@@ -62070,13 +62223,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2635/hb2635_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2635/hb2635_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2635_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2635_00_0000/fisc_note_hb2635_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2635/hb2635_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2635/hb2635_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2635_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2635_00_0000/fisc_note_hb2635_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:43.692021+00:00"
+    "enriched_at": "2026-12-17T21:30:10.000905+00:00"
   },
   "HB2636": {
     "bill_number": "HB2636",
@@ -62130,11 +62283,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2636/hb2636_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2636_00_0000/fisc_note_hb2636_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2636/hb2636_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2636_00_0000/fisc_note_hb2636_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:44.892955+00:00"
+    "enriched_at": "2026-12-17T21:30:11.212503+00:00"
   },
   "HB2637": {
     "bill_number": "HB2637",
@@ -62212,11 +62365,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2637/hb2637_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2637_00_0000/fisc_note_hb2637_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2637/hb2637_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2637_00_0000/fisc_note_hb2637_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:46.069555+00:00"
+    "enriched_at": "2026-12-17T21:30:12.423935+00:00"
   },
   "HB2638": {
     "bill_number": "HB2638",
@@ -62278,11 +62431,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2638/hb2638_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2638_00_0000/fisc_note_hb2638_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2638/hb2638_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2638_00_0000/fisc_note_hb2638_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:47.249492+00:00"
+    "enriched_at": "2026-12-17T21:30:13.666116+00:00"
   },
   "HB2639": {
     "bill_number": "HB2639",
@@ -62312,7 +62465,7 @@
         "journal_page_number": "1748",
         "occurred_datetime": "2026-03-19T13:10:09",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_191",
@@ -62344,8 +62497,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-16T15:26:15",
         "session_date": "2026-03-16",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2639/cr_2026_hb2639_s_4272.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Judiciary",
+        "committee_names": [
+          "Senate Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2639/cr_2026_hb2639_s_4272.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -62388,7 +62544,7 @@
         "journal_page_number": "2008",
         "occurred_datetime": "2026-02-19T16:23:49",
         "session_date": "2026-02-19",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 116, Nay 0, Absent 9"
       },
       {
         "action_code": "fa_om_912",
@@ -62412,7 +62568,7 @@
         "journal_page_number": "2002",
         "occurred_datetime": "2026-02-19T12:07:57",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Howerton was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -62420,7 +62576,7 @@
         "journal_page_number": "2002",
         "occurred_datetime": "2026-02-19T12:07:04",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Howerton"
       },
       {
         "action_code": "cow_jcow_195",
@@ -62444,8 +62600,11 @@
         "journal_page_number": "1922",
         "occurred_datetime": "2026-02-17T20:18:19",
         "session_date": "2026-02-17",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2639/fa_2026_hb2639_h_3861.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Child Welfare and Foster Care",
+        "committee_names": [
+          "House Committee on Child Welfare and Foster Care"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2639/cr_2026_hb2639_h_3796.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -62479,7 +62638,13 @@
     "latest_action_date": "2026-05-05T10:55:54",
     "committees": [
       {
+        "name": "Senate Committee on Judiciary"
+      },
+      {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Child Welfare and Foster Care"
       },
       {
         "name": "Committee on Child Welfare and Foster Care"
@@ -62517,17 +62682,17 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2639/hb2639_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2639_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2639/hb2639_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2639_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2639/hb2639_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2639_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2639/hb2639_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2639_00_0000/fisc_note_hb2639_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2639/hb2639_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2639_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2639/hb2639_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2639_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2639/hb2639_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2639_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2639/hb2639_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2639_00_0000/fisc_note_hb2639_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:48.438144+00:00"
+    "enriched_at": "2026-12-17T21:30:14.890658+00:00"
   },
   "HB2640": {
     "bill_number": "HB2640",
@@ -62581,11 +62746,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2640/hb2640_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2640_00_0000/fisc_note_hb2640_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2640/hb2640_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2640_00_0000/fisc_note_hb2640_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:49.606694+00:00"
+    "enriched_at": "2026-12-17T21:30:16.209808+00:00"
   },
   "HB2641": {
     "bill_number": "HB2641",
@@ -62639,11 +62804,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2641/hb2641_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2641_00_0000/fisc_note_hb2641_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2641/hb2641_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2641_00_0000/fisc_note_hb2641_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:50.750124+00:00"
+    "enriched_at": "2026-12-17T21:30:17.414122+00:00"
   },
   "HB2642": {
     "bill_number": "HB2642",
@@ -62700,7 +62865,7 @@
         "journal_page_number": "1930",
         "occurred_datetime": "2026-02-18T09:50:05",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 124, Nay 0, Absent 1"
       },
       {
         "action_code": "ccal_rcc_850",
@@ -62732,7 +62897,10 @@
         "journal_page_number": "1804",
         "occurred_datetime": "2026-02-12T12:36:38",
         "session_date": "2026-02-12",
-        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by"
+        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by House Committee on Taxation",
+        "committee_names": [
+          "House Committee on Taxation"
+        ]
       },
       {
         "action_code": "misc_he_200",
@@ -62769,6 +62937,9 @@
         "name": "Committee on Assessment and Taxation"
       },
       {
+        "name": "House Committee on Taxation"
+      },
+      {
         "name": "Committee on Taxation"
       }
     ],
@@ -62790,12 +62961,12 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2642/hb2642_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2642_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2642_00_0000/fisc_note_hb2642_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2642/hb2642_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2642_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2642_00_0000/fisc_note_hb2642_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:52.304290+00:00"
+    "enriched_at": "2026-12-17T21:30:18.684270+00:00"
   },
   "HB2643": {
     "bill_number": "HB2643",
@@ -62849,11 +63020,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2643/hb2643_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2643_00_0000/fisc_note_hb2643_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2643/hb2643_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2643_00_0000/fisc_note_hb2643_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:53.494731+00:00"
+    "enriched_at": "2026-12-17T21:30:19.881363+00:00"
   },
   "HB2644": {
     "bill_number": "HB2644",
@@ -62891,7 +63062,7 @@
         "journal_page_number": "1758",
         "occurred_datetime": "2026-03-19T19:55:39",
         "session_date": "2026-03-19",
-        "status": "Emergency Final Action - Passed"
+        "status": "Emergency Final Action - Passed; Yea 36, Nay 4"
       },
       {
         "action_code": "fa_fabc_912",
@@ -62923,8 +63094,11 @@
         "journal_page_number": "1687",
         "occurred_datetime": "2026-03-17T15:12:15",
         "session_date": "2026-03-17",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2644/cr_2026_hb2644_s_4377.pdf"
+        "status": "Committee Report recommending bill be passed by Senate Committee on Assessment and Taxation",
+        "committee_names": [
+          "Senate Committee on Assessment and Taxation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2644/cr_2026_hb2644_s_4377.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -62959,7 +63133,7 @@
         "journal_page_number": "2063",
         "occurred_datetime": "2026-03-04T11:25:27",
         "session_date": "2026-03-04",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 119, Nay 0, Absent 5"
       },
       {
         "action_code": "ee_eng_225",
@@ -62999,8 +63173,11 @@
         "journal_page_number": "2027",
         "occurred_datetime": "2026-02-25T19:01:13",
         "session_date": "2026-02-25",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2644/cr_2026_hb2644_h_3899.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Taxation",
+        "committee_names": [
+          "House Committee on Taxation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2644/cr_2026_hb2644_h_3899.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -63034,7 +63211,13 @@
     "latest_action_date": "2026-04-06T16:50:29",
     "committees": [
       {
+        "name": "Senate Committee on Assessment and Taxation"
+      },
+      {
         "name": "Committee on Assessment and Taxation"
+      },
+      {
+        "name": "House Committee on Taxation"
       },
       {
         "name": "Committee on Taxation"
@@ -63072,14 +63255,14 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2644/hb2644_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2644/hb2644_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2644_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2644/hb2644_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2644_00_0000/fisc_note_hb2644_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2644/hb2644_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2644/hb2644_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2644_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2644/hb2644_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2644_00_0000/fisc_note_hb2644_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:54.675212+00:00"
+    "enriched_at": "2026-12-17T21:30:21.098739+00:00"
   },
   "HB2645": {
     "bill_number": "HB2645",
@@ -63109,8 +63292,11 @@
         "journal_page_number": "2081",
         "occurred_datetime": "2026-03-09T11:41:19",
         "session_date": "2026-03-09",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2645/cr_2026_hb2645_h_4110.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Taxation",
+        "committee_names": [
+          "House Committee on Taxation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2645/cr_2026_hb2645_h_4110.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -63144,18 +63330,21 @@
     "latest_action_date": "2026-05-05T10:55:14",
     "committees": [
       {
+        "name": "House Committee on Taxation"
+      },
+      {
         "name": "Committee on Taxation"
       }
     ],
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2645/hb2645_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2645_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2645_00_0000/fisc_note_hb2645_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2645/hb2645_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2645_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2645_00_0000/fisc_note_hb2645_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:55.977985+00:00"
+    "enriched_at": "2026-12-17T21:30:22.293842+00:00"
   },
   "HB2646": {
     "bill_number": "HB2646",
@@ -63209,11 +63398,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2646/hb2646_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2646_00_0000/fisc_note_hb2646_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2646/hb2646_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2646_00_0000/fisc_note_hb2646_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:57.173289+00:00"
+    "enriched_at": "2026-12-17T21:30:23.524672+00:00"
   },
   "HB2647": {
     "bill_number": "HB2647",
@@ -63259,7 +63448,7 @@
         "journal_page_number": "2281",
         "occurred_datetime": "2026-03-24T16:49:02",
         "session_date": "2026-03-24",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 120, Nay 1, Absent 4"
       },
       {
         "action_code": "ccac_om_832",
@@ -63267,7 +63456,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-24T15:08:10",
         "session_date": "2026-03-24",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 40, Nay 0"
       },
       {
         "action_code": "ccr_rel_100",
@@ -63275,7 +63464,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-24T12:13:51",
         "session_date": "2026-03-24",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2647_s_4536.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2647_01_0323pmKDOTconduitsystem.pdf"
       },
       {
         "action_code": "ccac_om_370",
@@ -63309,7 +63500,7 @@
         "journal_page_number": "1713",
         "occurred_datetime": "2026-03-18T10:25:29",
         "session_date": "2026-03-18",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_708",
@@ -63325,7 +63516,7 @@
         "journal_page_number": "1682",
         "occurred_datetime": "2026-03-17T15:03:13",
         "session_date": "2026-03-17",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Senator Klemp was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -63333,7 +63524,7 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-17T15:01:22",
         "session_date": "2026-03-17",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Senator Klemp"
       },
       {
         "action_code": "cow_jcow_195",
@@ -63357,8 +63548,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-11T15:26:03",
         "session_date": "2026-03-11",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2647_s_4536.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Transportation",
+        "committee_names": [
+          "Senate Committee on Transportation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2647/cr_2026_hb2647_s_4229.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -63401,7 +63595,7 @@
         "journal_page_number": "1993",
         "occurred_datetime": "2026-02-19T09:01:55",
         "session_date": "2026-02-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 116, Nay 5, Absent 4"
       },
       {
         "action_code": "cow_jcow_191",
@@ -63433,8 +63627,11 @@
         "journal_page_number": "1869",
         "occurred_datetime": "2026-02-16T17:46:02",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2647/cr_2026_hb2647_h_3712.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Transportation",
+        "committee_names": [
+          "House Committee on Transportation"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2647/cr_2026_hb2647_h_3712.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -63476,7 +63673,13 @@
     "latest_action_date": "2026-04-09T17:56:09",
     "committees": [
       {
+        "name": "Senate Committee on Transportation"
+      },
+      {
         "name": "Committee on Transportation"
+      },
+      {
+        "name": "House Committee on Transportation"
       }
     ],
     "votes": [
@@ -63539,18 +63742,18 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2647/hb2647_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2647_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2647_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2647/hb2647_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2647_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2647/hb2647_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2647_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2647/hb2647_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2647_00_0000/fisc_note_hb2647_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2647/hb2647_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2647_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2647_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2647/hb2647_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2647_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2647/hb2647_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2647_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2647/hb2647_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2647_00_0000/fisc_note_hb2647_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:13:58.358010+00:00"
+    "enriched_at": "2026-12-17T21:30:24.945283+00:00"
   },
   "HB2648": {
     "bill_number": "HB2648",
@@ -63604,11 +63807,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2648/hb2648_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2648_00_0000/fisc_note_hb2648_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2648/hb2648_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2648_00_0000/fisc_note_hb2648_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:00.098830+00:00"
+    "enriched_at": "2026-12-17T21:30:26.217934+00:00"
   },
   "HB2649": {
     "bill_number": "HB2649",
@@ -63670,11 +63873,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2649/hb2649_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2649_00_0000/fisc_note_hb2649_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2649/hb2649_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2649_00_0000/fisc_note_hb2649_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:01.285648+00:00"
+    "enriched_at": "2026-12-17T21:30:27.394041+00:00"
   },
   "HB2650": {
     "bill_number": "HB2650",
@@ -63728,11 +63931,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2650/hb2650_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2650_00_0000/fisc_note_hb2650_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2650/hb2650_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2650_00_0000/fisc_note_hb2650_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:02.861437+00:00"
+    "enriched_at": "2026-12-17T21:30:28.611481+00:00"
   },
   "HB2651": {
     "bill_number": "HB2651",
@@ -63786,7 +63989,7 @@
         "journal_page_number": "3111",
         "occurred_datetime": "2026-03-28T00:22:02",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 72, Nay 48, Absent 5"
       },
       {
         "action_code": "ccac_om_832",
@@ -63794,7 +63997,7 @@
         "journal_page_number": "2556",
         "occurred_datetime": "2026-03-27T19:34:57",
         "session_date": "2026-03-27",
-        "status": "Conference Committee Report was adopted"
+        "status": "Conference Committee Report was adopted; Yea 28, Nay 12"
       },
       {
         "action_code": "ccr_rel_100",
@@ -63802,7 +64005,9 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-27T17:33:29",
         "session_date": "2026-03-27",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2651_s_4631.pdf",
+        "conference_committee_report_brief": "/api/v1/files/?apn=b2025_26/ds_docs_li/ccrb_hb2651_02_0000.pdf"
       },
       {
         "action_code": "ccac_ccr_375",
@@ -63836,7 +64041,8 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-26T21:14:19",
         "session_date": "2026-03-26",
-        "status": "Conference committee report now available"
+        "status": "Conference committee report now available",
+        "conference_committee_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2651_s_4629.pdf"
       },
       {
         "action_code": "ccac_om_370",
@@ -63870,7 +64076,7 @@
         "journal_page_number": "1759",
         "occurred_datetime": "2026-03-19T19:55:59",
         "session_date": "2026-03-19",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "fa_fabc_912",
@@ -63910,8 +64116,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-17T16:39:03",
         "session_date": "2026-03-17",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/ccr_2026_hb2651_s_4631.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Judiciary",
+        "committee_names": [
+          "Senate Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2651/cr_2026_hb2651_s_4382.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -63954,7 +64163,7 @@
         "journal_page_number": "2008",
         "occurred_datetime": "2026-02-19T16:25:02",
         "session_date": "2026-02-19",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 116, Nay 0, Absent 9"
       },
       {
         "action_code": "fa_om_912",
@@ -63978,7 +64187,7 @@
         "journal_page_number": "2002",
         "occurred_datetime": "2026-02-19T12:39:20",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Amendment by was adopted"
+        "status": "Committee of the Whole - Amendment by Representative Kessler was adopted"
       },
       {
         "action_code": "cow_jcow_707",
@@ -63986,7 +64195,7 @@
         "journal_page_number": "2002",
         "occurred_datetime": "2026-02-19T12:16:56",
         "session_date": "2026-02-19",
-        "status": "Committee of the Whole - Motion to Amend - Offered by"
+        "status": "Committee of the Whole - Motion to Amend - Offered by Representative Kessler"
       },
       {
         "action_code": "cow_jcow_195",
@@ -64010,8 +64219,11 @@
         "journal_page_number": "1914",
         "occurred_datetime": "2026-02-17T18:23:59",
         "session_date": "2026-02-17",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2651/fa_2026_hb2651_h_3856.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2651/cr_2026_hb2651_h_3788.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -64045,7 +64257,13 @@
     "latest_action_date": "2026-04-10T22:14:23",
     "committees": [
       {
+        "name": "Senate Committee on Judiciary"
+      },
+      {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -64108,18 +64326,18 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb2651_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2651_03_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2651_02_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2651_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2651_00_0000/fisc_note_hb2651_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb2651_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2651_03_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2651_02_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2651_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2651/hb2651_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2651_00_0000/fisc_note_hb2651_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:04.789378+00:00"
+    "enriched_at": "2026-12-17T21:30:29.891563+00:00"
   },
   "HB2652": {
     "bill_number": "HB2652",
@@ -64165,7 +64383,7 @@
         "journal_page_number": "2510",
         "occurred_datetime": "2026-03-26T23:26:40",
         "session_date": "2026-03-26",
-        "status": "Concurred with amendments in conference"
+        "status": "Concurred with amendments in conference; Yea 83, Nay 36, Absent 6"
       },
       {
         "action_code": "ccac_om_370",
@@ -64199,7 +64417,7 @@
         "journal_page_number": "1656",
         "occurred_datetime": "2026-03-13T08:32:37",
         "session_date": "2026-03-13",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 38, Nay 0, Absent 1"
       },
       {
         "action_code": "cow_jcow_191",
@@ -64231,8 +64449,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-09T15:27:31",
         "session_date": "2026-03-09",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2652/cr_2026_hb2652_s_4124.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Judiciary",
+        "committee_names": [
+          "Senate Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2652/cr_2026_hb2652_s_4124.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -64267,7 +64488,7 @@
         "journal_page_number": "2013",
         "occurred_datetime": "2026-02-19T16:34:49",
         "session_date": "2026-02-19",
-        "status": "Emergency Final Action - Passed"
+        "status": "Emergency Final Action - Passed; Yea 80, Nay 36, Absent 9"
       },
       {
         "action_code": "fa_om_912",
@@ -64299,8 +64520,11 @@
         "journal_page_number": "1885",
         "occurred_datetime": "2026-02-17T12:42:20",
         "session_date": "2026-02-17",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2652/cr_2026_hb2652_h_3773.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Judiciary",
+        "committee_names": [
+          "House Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2652/cr_2026_hb2652_h_3773.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -64342,7 +64566,13 @@
     "latest_action_date": "2026-04-08T08:07:49",
     "committees": [
       {
+        "name": "Senate Committee on Judiciary"
+      },
+      {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Judiciary"
       }
     ],
     "votes": [
@@ -64391,15 +64621,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2652/hb2652_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2652/hb2652_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2652_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2652/hb2652_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2652_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2652_00_0000/fisc_note_hb2652_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2652/hb2652_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2652/hb2652_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2652_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2652/hb2652_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2652_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2652_00_0000/fisc_note_hb2652_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:06.003700+00:00"
+    "enriched_at": "2026-12-17T21:30:31.139163+00:00"
   },
   "HB2653": {
     "bill_number": "HB2653",
@@ -64445,7 +64675,7 @@
         "journal_page_number": "2953",
         "occurred_datetime": "2026-03-27T15:43:38",
         "session_date": "2026-03-27",
-        "status": "Concurred with amendments in conference"
+        "status": "Concurred with amendments in conference; Yea 123, Nay 0, Absent 2"
       },
       {
         "action_code": "ccac_om_370",
@@ -64479,7 +64709,7 @@
         "journal_page_number": "1748",
         "occurred_datetime": "2026-03-19T13:10:28",
         "session_date": "2026-03-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 40, Nay 0"
       },
       {
         "action_code": "cow_jcow_191",
@@ -64511,8 +64741,11 @@
         "journal_page_number": "",
         "occurred_datetime": "2026-03-03T15:17:18",
         "session_date": "2026-03-03",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2653/cr_2026_hb2653_s_3966.pdf"
+        "status": "Committee Report recommending bill be passed as amended by Senate Committee on Judiciary",
+        "committee_names": [
+          "Senate Committee on Judiciary"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2653/cr_2026_hb2653_s_3966.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -64547,7 +64780,7 @@
         "journal_page_number": "1815",
         "occurred_datetime": "2026-02-16T11:09:29",
         "session_date": "2026-02-16",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 124, Nay 0, Absent 1"
       },
       {
         "action_code": "ccal_rcc_850",
@@ -64579,8 +64812,10 @@
         "journal_page_number": "1775",
         "occurred_datetime": "2026-02-10T11:56:47",
         "session_date": "2026-02-10",
-        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by",
-        "amendment_report": "/bills/download/?apn=b2023_24/year2/ready_for_publication/hb_2653/cr_2024_hb2653_h_3671.pdf"
+        "status": "Committee Report recommending bill be passed and placed on Consent Calendar by House Committee on Corrections and Juvenile Justice",
+        "committee_names": [
+          "House Committee on Corrections and Juvenile Justice"
+        ]
       },
       {
         "action_code": "misc_he_200",
@@ -64614,7 +64849,13 @@
     "latest_action_date": "2026-04-09T17:56:13",
     "committees": [
       {
+        "name": "Senate Committee on Judiciary"
+      },
+      {
         "name": "Committee on Judiciary"
+      },
+      {
+        "name": "House Committee on Corrections and Juvenile Justice"
       },
       {
         "name": "Committee on Corrections and Juvenile Justice"
@@ -64666,15 +64907,15 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2653/hb2653_enrolled.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2653/hb2653_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2653_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2653/hb2653_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2653_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2653_00_0000/fisc_note_hb2653_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2653/hb2653_enrolled.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2653/hb2653_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2653_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2653/hb2653_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2653_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2653_00_0000/fisc_note_hb2653_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:07.211647+00:00"
+    "enriched_at": "2026-12-17T21:30:32.606061+00:00"
   },
   "HB2654": {
     "bill_number": "HB2654",
@@ -64736,11 +64977,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2654/hb2654_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2654_00_0000/fisc_note_hb2654_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2654/hb2654_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2654_00_0000/fisc_note_hb2654_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:08.383797+00:00"
+    "enriched_at": "2026-12-17T21:30:33.809390+00:00"
   },
   "HB2655": {
     "bill_number": "HB2655",
@@ -64789,7 +65030,7 @@
         "journal_page_number": "2009",
         "occurred_datetime": "2026-02-19T16:26:16",
         "session_date": "2026-02-19",
-        "status": "Emergency Final Action - Passed as amended"
+        "status": "Emergency Final Action - Passed as amended; Yea 115, Nay 1, Absent 9"
       },
       {
         "action_code": "fa_om_912",
@@ -64829,8 +65070,11 @@
         "journal_page_number": "1821",
         "occurred_datetime": "2026-02-16T12:54:52",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2655/cr_2026_hb2655_h_3644.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Corrections and Juvenile Justice",
+        "committee_names": [
+          "House Committee on Corrections and Juvenile Justice"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2655/cr_2026_hb2655_h_3644.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -64867,6 +65111,9 @@
         "name": "Committee on Judiciary"
       },
       {
+        "name": "House Committee on Corrections and Juvenile Justice"
+      },
+      {
         "name": "Committee on Corrections and Juvenile Justice"
       }
     ],
@@ -64888,13 +65135,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2655/hb2655_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2655_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2655/hb2655_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2655_00_0000/fisc_note_hb2655_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2655/hb2655_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2655_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2655/hb2655_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2655_00_0000/fisc_note_hb2655_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:09.555979+00:00"
+    "enriched_at": "2026-12-17T21:30:35.062887+00:00"
   },
   "HB2656": {
     "bill_number": "HB2656",
@@ -65012,11 +65259,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2656/hb2656_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2656_00_0000/fisc_note_hb2656_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2656/hb2656_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2656_00_0000/fisc_note_hb2656_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:10.727277+00:00"
+    "enriched_at": "2026-12-17T21:30:36.301451+00:00"
   },
   "HB2657": {
     "bill_number": "HB2657",
@@ -65070,11 +65317,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2657/hb2657_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2657_00_0000/fisc_note_hb2657_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2657/hb2657_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2657_00_0000/fisc_note_hb2657_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:11.865510+00:00"
+    "enriched_at": "2026-12-17T21:30:37.497756+00:00"
   },
   "HB2658": {
     "bill_number": "HB2658",
@@ -65128,11 +65375,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2658/hb2658_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2658_00_0000/fisc_note_hb2658_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2658/hb2658_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2658_00_0000/fisc_note_hb2658_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:13.029995+00:00"
+    "enriched_at": "2026-12-17T21:30:38.725121+00:00"
   },
   "HB2659": {
     "bill_number": "HB2659",
@@ -65186,11 +65433,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2659/hb2659_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2659_00_0000/fisc_note_hb2659_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2659/hb2659_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2659_00_0000/fisc_note_hb2659_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:14.216103+00:00"
+    "enriched_at": "2026-12-17T21:30:39.929362+00:00"
   },
   "HB2660": {
     "bill_number": "HB2660",
@@ -65244,11 +65491,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2660/hb2660_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2660_00_0000/fisc_note_hb2660_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2660/hb2660_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2660_00_0000/fisc_note_hb2660_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:15.382637+00:00"
+    "enriched_at": "2026-12-17T21:30:41.167182+00:00"
   },
   "HB2661": {
     "bill_number": "HB2661",
@@ -65302,11 +65549,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2661/hb2661_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2661_00_0000/fisc_note_hb2661_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2661/hb2661_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2661_00_0000/fisc_note_hb2661_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:16.546569+00:00"
+    "enriched_at": "2026-12-17T21:30:42.402951+00:00"
   },
   "HB2662": {
     "bill_number": "HB2662",
@@ -65360,11 +65607,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2662/hb2662_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2662_00_0000/fisc_note_hb2662_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2662/hb2662_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2662_00_0000/fisc_note_hb2662_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:17.732304+00:00"
+    "enriched_at": "2026-12-17T21:30:43.619947+00:00"
   },
   "HB2663": {
     "bill_number": "HB2663",
@@ -65413,7 +65660,7 @@
         "journal_page_number": "1955",
         "occurred_datetime": "2026-02-18T11:07:58",
         "session_date": "2026-02-18",
-        "status": "Final Action - Passed"
+        "status": "Final Action - Passed; Yea 124, Nay 0, Absent 1"
       },
       {
         "action_code": "cow_jcow_180",
@@ -65437,8 +65684,11 @@
         "journal_page_number": "1787",
         "occurred_datetime": "2026-02-11T13:07:18",
         "session_date": "2026-02-11",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2663/cr_2026_hb2663_h_3565.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on Education",
+        "committee_names": [
+          "House Committee on Education"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2663/cr_2026_hb2663_h_3565.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -65473,6 +65723,9 @@
     "committees": [
       {
         "name": "Committee on Education"
+      },
+      {
+        "name": "House Committee on Education"
       }
     ],
     "votes": [
@@ -65493,12 +65746,12 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2663/hb2663_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2663_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2663_00_0000/fisc_note_hb2663_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2663/hb2663_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2663_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2663_00_0000/fisc_note_hb2663_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:18.921138+00:00"
+    "enriched_at": "2026-12-17T21:30:44.844426+00:00"
   },
   "HB2664": {
     "bill_number": "HB2664",
@@ -65564,11 +65817,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2664/hb2664_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2664_00_0000/fisc_note_hb2664_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2664/hb2664_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2664_00_0000/fisc_note_hb2664_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:20.105425+00:00"
+    "enriched_at": "2026-12-17T21:30:46.039284+00:00"
   },
   "HB2665": {
     "bill_number": "HB2665",
@@ -65622,11 +65875,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2665/hb2665_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2665_00_0000/fisc_note_hb2665_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2665/hb2665_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2665_00_0000/fisc_note_hb2665_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:21.254264+00:00"
+    "enriched_at": "2026-12-17T21:30:47.287609+00:00"
   },
   "HB2666": {
     "bill_number": "HB2666",
@@ -65680,11 +65933,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2666/hb2666_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2666_00_0000/fisc_note_hb2666_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2666/hb2666_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2666_00_0000/fisc_note_hb2666_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:22.412596+00:00"
+    "enriched_at": "2026-12-17T21:30:48.473402+00:00"
   },
   "HB2667": {
     "bill_number": "HB2667",
@@ -65738,11 +65991,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2667/hb2667_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2667_00_0000/fisc_note_hb2667_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2667/hb2667_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2667_00_0000/fisc_note_hb2667_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:23.626199+00:00"
+    "enriched_at": "2026-12-17T21:30:49.660734+00:00"
   },
   "HB2668": {
     "bill_number": "HB2668",
@@ -65796,11 +66049,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2668/hb2668_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2668_00_0000/fisc_note_hb2668_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2668/hb2668_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2668_00_0000/fisc_note_hb2668_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:24.806324+00:00"
+    "enriched_at": "2026-12-17T21:30:50.882891+00:00"
   },
   "HB2669": {
     "bill_number": "HB2669",
@@ -65854,11 +66107,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2669/hb2669_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2669_00_0000/fisc_note_hb2669_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2669/hb2669_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2669_00_0000/fisc_note_hb2669_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:25.975246+00:00"
+    "enriched_at": "2026-12-17T21:30:52.090327+00:00"
   },
   "HB2670": {
     "bill_number": "HB2670",
@@ -66144,11 +66397,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2670/hb2670_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2670_00_0000/fisc_note_hb2670_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2670/hb2670_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2670_00_0000/fisc_note_hb2670_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:27.152786+00:00"
+    "enriched_at": "2026-12-17T21:30:53.389561+00:00"
   },
   "HB2671": {
     "bill_number": "HB2671",
@@ -66202,11 +66455,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2671/hb2671_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2671_00_0000/fisc_note_hb2671_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2671/hb2671_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2671_00_0000/fisc_note_hb2671_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:28.316125+00:00"
+    "enriched_at": "2026-12-17T21:30:54.575120+00:00"
   },
   "HB2672": {
     "bill_number": "HB2672",
@@ -66252,8 +66505,11 @@
         "journal_page_number": "1839",
         "occurred_datetime": "2026-02-16T13:05:36",
         "session_date": "2026-02-16",
-        "status": "Committee Report recommending bill be passed by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2672/cr_2026_hb2672_h_3678.pdf"
+        "status": "Committee Report recommending bill be passed by House Committee on K-12 Education Budget",
+        "committee_names": [
+          "House Committee on K-12 Education Budget"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2672/cr_2026_hb2672_h_3678.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -66298,6 +66554,9 @@
     "latest_action_date": "2026-02-19T14:11:07",
     "committees": [
       {
+        "name": "House Committee on K-12 Education Budget"
+      },
+      {
         "name": "Committee on K-12 Education Budget"
       },
       {
@@ -66307,12 +66566,12 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2672/hb2672_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2672_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2672_00_0000/fisc_note_hb2672_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2672/hb2672_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2672_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2672_00_0000/fisc_note_hb2672_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:29.483768+00:00"
+    "enriched_at": "2026-12-17T21:30:55.750179+00:00"
   },
   "HB2673": {
     "bill_number": "HB2673",
@@ -66366,11 +66625,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2673/hb2673_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2673_00_0000/fisc_note_hb2673_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2673/hb2673_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2673_00_0000/fisc_note_hb2673_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:30.668492+00:00"
+    "enriched_at": "2026-12-17T21:30:56.977269+00:00"
   },
   "HB2674": {
     "bill_number": "HB2674",
@@ -66424,11 +66683,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2674/hb2674_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2674_00_0000/fisc_note_hb2674_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2674/hb2674_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2674_00_0000/fisc_note_hb2674_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:31.838406+00:00"
+    "enriched_at": "2026-12-17T21:30:58.204599+00:00"
   },
   "HB2675": {
     "bill_number": "HB2675",
@@ -66482,11 +66741,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2675/hb2675_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2675_00_0000/fisc_note_hb2675_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2675/hb2675_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2675_00_0000/fisc_note_hb2675_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:33.038451+00:00"
+    "enriched_at": "2026-12-17T21:30:59.412471+00:00"
   },
   "HB2676": {
     "bill_number": "HB2676",
@@ -66543,7 +66802,7 @@
         "journal_page_number": "1993",
         "occurred_datetime": "2026-02-19T09:07:00",
         "session_date": "2026-02-19",
-        "status": "Final Action - Passed as amended"
+        "status": "Final Action - Passed as amended; Yea 95, Nay 27, Absent 3"
       },
       {
         "action_code": "cow_jcow_191",
@@ -66575,8 +66834,11 @@
         "journal_page_number": "1909",
         "occurred_datetime": "2026-02-17T18:22:28",
         "session_date": "2026-02-17",
-        "status": "Committee Report recommending bill be passed as amended by",
-        "amendment_report": "/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2676/cr_2026_hb2676_h_3772.pdf"
+        "status": "Committee Report recommending bill be passed as amended by House Committee on Health and Human Services",
+        "committee_names": [
+          "House Committee on Health and Human Services"
+        ],
+        "amendment_report": "/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2676/cr_2026_hb2676_h_3772.pdf"
       },
       {
         "action_code": "misc_he_200",
@@ -66613,6 +66875,9 @@
         "name": "Committee on Public Health and Welfare"
       },
       {
+        "name": "House Committee on Health and Human Services"
+      },
+      {
         "name": "Committee on Health and Human Services"
       }
     ],
@@ -66634,13 +66899,13 @@
     ],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2676/hb2676_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/supp_note_hb2676_01_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2676/hb2676_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2676_00_0000/fisc_note_hb2676_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2676/hb2676_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/supp_note_hb2676_01_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2676/hb2676_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2676_00_0000/fisc_note_hb2676_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:34.226517+00:00"
+    "enriched_at": "2026-12-17T21:31:00.621224+00:00"
   },
   "HB2677": {
     "bill_number": "HB2677",
@@ -66694,11 +66959,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2677/hb2677_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2677_00_0000/fisc_note_hb2677_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2677/hb2677_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2677_00_0000/fisc_note_hb2677_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:35.422797+00:00"
+    "enriched_at": "2026-12-17T21:31:01.850449+00:00"
   },
   "HB2678": {
     "bill_number": "HB2678",
@@ -66874,11 +67139,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2678/hb2678_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2678_00_0000/fisc_note_hb2678_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2678/hb2678_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2678_00_0000/fisc_note_hb2678_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:36.587805+00:00"
+    "enriched_at": "2026-12-17T21:31:03.044152+00:00"
   },
   "HB2679": {
     "bill_number": "HB2679",
@@ -67018,11 +67283,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2679/hb2679_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2679_00_0000/fisc_note_hb2679_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2679/hb2679_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2679_00_0000/fisc_note_hb2679_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:37.780990+00:00"
+    "enriched_at": "2026-12-17T21:31:04.220283+00:00"
   },
   "HB2680": {
     "bill_number": "HB2680",
@@ -67076,11 +67341,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2680/hb2680_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2680_00_0000/fisc_note_hb2680_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2680/hb2680_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2680_00_0000/fisc_note_hb2680_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:38.953181+00:00"
+    "enriched_at": "2026-12-17T21:31:05.404530+00:00"
   },
   "HB2681": {
     "bill_number": "HB2681",
@@ -67142,11 +67407,11 @@
     "votes": [],
     "hearings": [],
     "document_urls": [
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/year2/ready_for_publication/hb_2681/hb2681_00_0000.pdf",
-      "https://kslegislature.gov/bills/download/?apn=b2025_26/ds_docs_li/fisc_note_hb2681_00_0000/fisc_note_hb2681_00_0000.pdf"
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/year2/ready_for_publication/hb_2681/hb2681_00_0000.pdf",
+      "https://kslegislature.gov/api/v1/files/?apn=b2025_26/ds_docs_li/fisc_note_hb2681_00_0000/fisc_note_hb2681_00_0000.pdf"
     ],
     "source": "kansas_api",
-    "enriched_at": "2026-11-23T15:14:40.151299+00:00"
+    "enriched_at": "2026-12-17T21:31:06.614849+00:00"
   },
   "HB2682": {
     "bill_number": "HB2682",
