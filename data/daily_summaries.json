@@ -15421,5 +15421,113 @@
       "house": [],
       "senate": []
     }
+  },
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "generated_at": "2026-12-18T06:01:12.825977+00:00",
+    "model": "phi-3:mini",
+    "prompt_version": "v1",
+    "summary": "14 legislative items recorded. U.S. Congress: 9 House bills and 5 Senate bills.",
+    "counts": {
+      "total": 14,
+      "kansas_house": 0,
+      "kansas_senate": 0,
+      "congress_house": 9,
+      "congress_senate": 5
+    },
+    "kansas": {
+      "house": [],
+      "senate": []
+    },
+    "congress": {
+      "house": [
+        {
+          "bill": "HR 2332",
+          "short_title": "SHARE Act of 2025",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2332"
+        },
+        {
+          "bill": "HR 10136",
+          "short_title": "To require the Secretary of Agriculture to convey the Crossett Experimental Forest to the State of Arkansas, and for other purposes.",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/10136"
+        },
+        {
+          "bill": "HR 2768",
+          "short_title": "Benton MacKaye National Scenic Trail Feasibility Study Act of 2025",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2768"
+        },
+        {
+          "bill": "HR 197",
+          "short_title": "Lake Winnibigoshish Land Exchange Act of 2025",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/197"
+        },
+        {
+          "bill": "HR 4490",
+          "short_title": "PARTNER Act",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/4490"
+        },
+        {
+          "bill": "HR 2625",
+          "short_title": "VERY Act of 2025",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/2625"
+        },
+        {
+          "bill": "HR 8409",
+          "short_title": "Post-Disaster Protection Act",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8409"
+        },
+        {
+          "bill": "HR 9342",
+          "short_title": "GPO Modernization Act of 2026",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/9342"
+        },
+        {
+          "bill": "HR 3187",
+          "short_title": "To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/3187"
+        }
+      ],
+      "senate": [
+        {
+          "bill": "S 2807",
+          "short_title": "RESPECT Act of 2025",
+          "action": "Passed Senate with an amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2807"
+        },
+        {
+          "bill": "S 2440",
+          "short_title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes.",
+          "action": "Passed Senate with an amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440"
+        },
+        {
+          "bill": "S 638",
+          "short_title": "A bill to amend the Act of June 22, 1948.",
+          "action": "Passed Senate without amendment by Unanimous Consent.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/638"
+        },
+        {
+          "bill": "S 4668",
+          "short_title": "Protect College Sports Act of 2026",
+          "action": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+        },
+        {
+          "bill": "S 1353",
+          "short_title": "A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.",
+          "action": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1353"
+        }
+      ]
+    }
   }
 }
