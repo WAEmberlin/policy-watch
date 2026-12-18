@@ -1,25 +1,25 @@
 {
-  "week_start": "2026-12-06T17:17:20.236174-06:00",
-  "week_end": "2026-12-13T17:17:20.236174-06:00",
+  "week_start": "2026-12-11T17:26:39.919856-06:00",
+  "week_end": "2026-12-18T17:26:39.919856-06:00",
   "item_counts": {
-    "federal": 516,
+    "federal": 481,
     "ks": 0,
-    "co": 1,
+    "co": 0,
     "az": 0,
-    "ut": 2,
+    "ut": 0,
     "me": 0,
     "ne": 0,
     "md": 0,
     "pa": 0,
-    "ma": 0,
+    "ma": 15,
     "wv": 0,
-    "tn": 0,
+    "tn": 1,
     "nc": 0,
-    "mo": 0,
-    "ia": 0,
+    "mo": 108,
+    "ia": 1,
     "ga": 0,
     "ky": 0,
-    "tx": 0,
+    "tx": 27,
     "ct": 0,
     "va": 0
   },
@@ -29,36 +29,36 @@
       "label": "Congress / Federal",
       "recap_lines": [
         "Congress / Federal:",
-        "HR 9416: Ocmulgee Mounds National Park Redesignation Act",
+        "S 2807: RESPECT Act of 2025",
+        "   Passed Senate with an amendment by Unanimous Consent.",
+        "HR 2332: SHARE Act of 2025",
         "   Passed Senate without amendment by Unanimous Consent.",
-        "HR 11270: Farm, Food, and National Security Act of 2026",
-        "   Cloture motion on the motion to proceed to the measure presented in Senate.",
-        "S 4573: Regional Great Lakes Partnership Act of 2026",
-        "   Held at the desk.",
-        "   Plus 9 immigration, 40 healthcare, 24 education, 84 economic, 36 defense, 32 environmental, 11 technology, 23 tax, 22 infrastructure bills, and 202 others.",
-        "30 hearings scheduled."
+        "HR 10136: To require the Secretary of Agriculture to convey the Crossett Experimental Forest to the State of Arkansas, and for other purposes.",
+        "   Passed Senate without amendment by Unanimous Consent.",
+        "   Plus 6 immigration, 63 healthcare, 31 education, 84 economic, 23 defense, 15 environmental, 12 technology, 36 tax, 12 infrastructure bills, and 175 others.",
+        "21 hearings scheduled."
       ],
-      "item_count": 516,
+      "item_count": 481,
       "veterans_highlight": {
-        "summary": "HCONRES 126: Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from...; HR 5362: To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H.; HR 6007: To name the Department of Veterans Affairs community-based outpatient clinic in Newton, New Jersey, as the \"Anthony 'Tony' J.; plus 42 more",
+        "summary": "S 2220: Fighting for the Overlooked Recognition of Groups Operating in Toxic Test Environments in Nevada (FORGOTTEN) Veterans Act of 2025; HR 11535: To direct the Secretary of Defense to provide funding to solar photovoltaic and battery storage projects to certain military...; HR 11544: To direct the Secretary of the Navy to conduct a pilot program for the expansion of the use of additive manufacturing and...; plus 26 more",
         "items": [
           {
             "type": "bill",
-            "title": "HCONRES 126: Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from...",
-            "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126"
+            "title": "S 2220: Fighting for the Overlooked Recognition of Groups Operating in Toxic Test Environments in Nevada (FORGOTTEN) Veterans Act of 2025",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2220"
           },
           {
             "type": "bill",
-            "title": "HR 5362: To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the \"Colonel Michael H.",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/5362"
+            "title": "HR 11535: To direct the Secretary of Defense to provide funding to solar photovoltaic and battery storage projects to certain military...",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11535"
           },
           {
             "type": "bill",
-            "title": "HR 6007: To name the Department of Veterans Affairs community-based outpatient clinic in Newton, New Jersey, as the \"Anthony 'Tony' J.",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/6007"
+            "title": "HR 11544: To direct the Secretary of the Navy to conduct a pilot program for the expansion of the use of additive manufacturing and...",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11544"
           }
         ],
-        "total_matches": 45
+        "total_matches": 29
       }
     },
     {
@@ -73,10 +73,9 @@
       "id": "co",
       "label": "Colorado",
       "recap_lines": [
-        "Colorado:",
-        "   1 hearings."
+        "Colorado: No new activity this week."
       ],
-      "item_count": 1
+      "item_count": 0
     },
     {
       "id": "az",
@@ -90,10 +89,9 @@
       "id": "ut",
       "label": "Utah",
       "recap_lines": [
-        "Utah:",
-        "   2 hearings."
+        "Utah: No new activity this week."
       ],
-      "item_count": 2
+      "item_count": 0
     },
     {
       "id": "me",
@@ -131,9 +129,10 @@
       "id": "ma",
       "label": "Massachusetts",
       "recap_lines": [
-        "Massachusetts: No new activity this week."
+        "Massachusetts:",
+        "   2 votes."
       ],
-      "item_count": 0
+      "item_count": 15
     },
     {
       "id": "wv",
@@ -147,9 +146,10 @@
       "id": "tn",
       "label": "Tennessee",
       "recap_lines": [
-        "Tennessee: No new activity this week."
+        "Tennessee:",
+        "   1 bills introduced."
       ],
-      "item_count": 0
+      "item_count": 1
     },
     {
       "id": "nc",
@@ -163,17 +163,40 @@
       "id": "mo",
       "label": "Missouri",
       "recap_lines": [
-        "Missouri: No new activity this week."
+        "Missouri:",
+        "   108 bills introduced."
       ],
-      "item_count": 0
+      "item_count": 108,
+      "veterans_highlight": {
+        "summary": "HB 571: Provides for the distribution of certain moneys for a memorial or museum dedicated to veterans in Perry County; HJR 29: Proposes a constitutional amendment relating to property tax exemptions for certain disabled veterans; HB 520: Modifies provisions relating to alternative therapies for veterans and first responders; plus 2 more",
+        "items": [
+          {
+            "type": "bill",
+            "title": "HB 571: Provides for the distribution of certain moneys for a memorial or museum dedicated to veterans in Perry County",
+            "url": "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0825H.01I.pdf"
+          },
+          {
+            "type": "bill",
+            "title": "HJR 29: Proposes a constitutional amendment relating to property tax exemptions for certain disabled veterans",
+            "url": "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/1890H.01I.pdf"
+          },
+          {
+            "type": "bill",
+            "title": "HB 520: Modifies provisions relating to alternative therapies for veterans and first responders",
+            "url": "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/1920H.01I.pdf"
+          }
+        ],
+        "total_matches": 5
+      }
     },
     {
       "id": "ia",
       "label": "Iowa",
       "recap_lines": [
-        "Iowa: No new activity this week."
+        "Iowa:",
+        "   1 bills updated."
       ],
-      "item_count": 0
+      "item_count": 1
     },
     {
       "id": "ga",
@@ -195,9 +218,10 @@
       "id": "tx",
       "label": "Texas",
       "recap_lines": [
-        "Texas: No new activity this week."
+        "Texas:",
+        "   27 bills updated."
       ],
-      "item_count": 0
+      "item_count": 27
     },
     {
       "id": "ct",
@@ -216,8 +240,8 @@
       "item_count": 0
     }
   ],
-  "script": "PolicyWatch weekly overview for December 06 through December 13, 2026.\n\nCongress / Federal:\nHR 9416: Ocmulgee Mounds National Park Redesignation Act\nVeterans & Military highlight: HCONRES 126: Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from...; HR 5362: To name the Department of Veterans Affairs multispecialty clinic in....\n   Passed Senate without amendment by Unanimous Consent.\nHR 11270: Farm, Food, and National Security Act of 2026\n   Cloture motion on the motion to proceed to the measure presented in Senate.\nS 4573: Regional Great Lakes Partnership Act of 2026\n   Held at the desk.\n   Plus 9 immigration, 40 healthcare, 24 education, 84 economic, 36 defense, 32 environmental, 11 technology, 23 tax, 22 infrastructure bills, and 202 others.\n30 hearings scheduled.\n\nKansas: No new activity this week.\n\nColorado:\n   1 hearings.\n\nArizona: No new activity this week.\n\nUtah:\n   2 hearings.\n\nMaine: No new activity this week.\n\nNebraska: No new activity this week.\n\nMaryland: No new activity this week.\n\nPennsylvania: No new activity this week.\n\nMassachusetts: No new activity this week.\n\nWest Virginia: No new activity this week.\n\nTennessee: No new activity this week.\n\nNorth Carolina: No new activity this week.\n\nMissouri: No new activity this week.\n\nIowa: No new activity this week.\n\nGeorgia: No new activity this week.\n\nKentucky: No new activity this week.\n\nTexas: No new activity this week.\n\nConnecticut: No new activity this week.\n\nVirginia: No new activity this week.\n\nExplore full details at PolicyWatch.",
-  "generated_at": "2026-12-13T17:17:20.236174-06:00",
+  "script": "PolicyWatch weekly overview for December 11 through December 18, 2026.\n\nCongress / Federal:\nS 2807: RESPECT Act of 2025\nVeterans & Military highlight: S 2220: Fighting for the Overlooked Recognition of Groups Operating in Toxic Test Environments in Nevada (FORGOTTEN) Veterans Act of 2025; HR 11535: To direct the Secretary of Defense to provide funding to solar....\n   Passed Senate with an amendment by Unanimous Consent.\nHR 2332: SHARE Act of 2025\n   Passed Senate without amendment by Unanimous Consent.\nHR 10136: To require the Secretary of Agriculture to convey the Crossett Experimental Forest to the State of Arkansas, and for other purposes.\n   Passed Senate without amendment by Unanimous Consent.\n   Plus 6 immigration, 63 healthcare, 31 education, 84 economic, 23 defense, 15 environmental, 12 technology, 36 tax, 12 infrastructure bills, and 175 others.\n21 hearings scheduled.\n\nKansas: No new activity this week.\n\nColorado: No new activity this week.\n\nArizona: No new activity this week.\n\nUtah: No new activity this week.\n\nMaine: No new activity this week.\n\nNebraska: No new activity this week.\n\nMaryland: No new activity this week.\n\nPennsylvania: No new activity this week.\n\nMassachusetts:\n   2 votes.\n\nWest Virginia: No new activity this week.\n\nTennessee:\n   1 bills introduced.\n\nNorth Carolina: No new activity this week.\n\nMissouri:\n   108 bills introduced.\nVeterans & Military highlight: HB 571: Provides for the distribution of certain moneys for a memorial or museum dedicated to veterans in Perry County; HJR 29: Proposes a constitutional amendment relating to property tax exemptions for certain....\n\nIowa:\n   1 bills updated.\n\nGeorgia: No new activity this week.\n\nKentucky: No new activity this week.\n\nTexas:\n   27 bills updated.\n\nConnecticut: No new activity this week.\n\nVirginia: No new activity this week.\n\nExplore full details at PolicyWatch.",
+  "generated_at": "2026-12-18T17:26:39.919856-06:00",
   "audio_available": false,
   "audio_file": null
 }
