@@ -13,6 +13,67 @@
     "latest_action_date": "2026-12-20T00:00:00",
     "actions": [
       {
+        "text": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333.",
+        "actionDate": "2026-12-20",
+        "type": "ResolvingDifferences",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-20T06:49:22Z",
+            "rollNumber": 333,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00333.xml"
+          }
+        ]
+      },
+      {
+        "text": "Resolving differences -- Senate actions: Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333.",
+        "actionDate": "2026-12-20",
+        "type": "NotUsed",
+        "actionCode": "20500",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-20T06:49:22Z",
+            "rollNumber": 333,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00333.xml"
+          }
+        ]
+      },
+      {
+        "text": "Considered by Senate.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Cloture on the motion to concur in the House amendments to S. 4668 invoked in Senate by Yea-Nay Vote. 71 - 27. Record Vote Number: 332.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-20T06:45:10Z",
+            "rollNumber": 332,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00332.xml"
+          }
+        ]
+      },
+      {
+        "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) withdrawn in Senate by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) withdrawn in Senate by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
         "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.",
         "actionDate": "2026-12-17",
         "type": "Floor"
@@ -452,6 +513,26 @@
         "nays": 209,
         "motion": "On Motion to Commit",
         "tally_text": "Failed 208\u2013209"
+      },
+      {
+        "rollNumber": 333,
+        "chamber": "Senate",
+        "date": "2026-12-20",
+        "result": "Passed",
+        "yeas": 71,
+        "nays": 27,
+        "motion": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333.",
+        "tally_text": "Passed 71\u201327"
+      },
+      {
+        "rollNumber": 332,
+        "chamber": "Senate",
+        "date": "2026-12-20",
+        "result": "",
+        "yeas": 71,
+        "nays": 27,
+        "motion": "Cloture on the motion to concur in the House amendments to S. 4668 invoked in Senate by Yea-Nay Vote. 71 - 27. Record Vote Number: 332.",
+        "tally_text": " 71\u201327"
       }
     ],
     "introduced_date": "2026-06-02T00:00:00",
@@ -482,6 +563,52 @@
     "sponsor_district": "",
     "cosponsors": [],
     "actions": [
+      {
+        "text": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339.",
+        "actionDate": "2026-12-20",
+        "type": "ResolvingDifferences",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-20T08:12:44Z",
+            "rollNumber": 339,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.xml"
+          }
+        ]
+      },
+      {
+        "text": "Resolving differences -- Senate actions: Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339.",
+        "actionDate": "2026-12-20",
+        "type": "NotUsed",
+        "actionCode": "20500",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-20T08:12:44Z",
+            "rollNumber": 339,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.xml"
+          }
+        ]
+      },
+      {
+        "text": "Motion by Senator Thune to concur in the House amendment to S. 1353 with an amendment (SA 7120) withdrawn in Senate by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Cloture motion on the motion to concur in the House amendment to S. 1353 withdrawn by unanimous consent in Senate.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) withdrawn in Senate by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
       {
         "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate.",
         "actionDate": "2026-12-17",
@@ -655,6 +782,16 @@
         "nays": 88,
         "motion": "On Motion to Suspend the Rules and Pass, as Amended",
         "tally_text": "Passed 333\u201388"
+      },
+      {
+        "rollNumber": 339,
+        "chamber": "Senate",
+        "date": "2026-12-20",
+        "result": "",
+        "yeas": 73,
+        "nays": 25,
+        "motion": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339.",
+        "tally_text": " 73\u201325"
       }
     ],
     "introduced_date": "2025-04-08T00:00:00",
@@ -674,7 +811,18 @@
     "latest_action_date": "2026-12-20T00:00:00",
     "actions": [
       {
-        "text": "Received in the Senate.",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
         "actionDate": "2026-12-17",
         "type": "IntroReferral"
       },
@@ -771,7 +919,18 @@
     "latest_action_date": "2026-12-20T00:00:00",
     "actions": [
       {
-        "text": "Received in the Senate.",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
         "actionDate": "2026-12-17",
         "type": "IntroReferral"
       },
@@ -868,7 +1027,18 @@
     "latest_action_date": "2026-12-20T00:00:00",
     "actions": [
       {
-        "text": "Received in the Senate.",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
         "actionDate": "2026-12-17",
         "type": "IntroReferral"
       },
@@ -965,7 +1135,18 @@
     "latest_action_date": "2026-12-20T00:00:00",
     "actions": [
       {
-        "text": "Received in the Senate.",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
         "actionDate": "2026-12-17",
         "type": "IntroReferral"
       },
@@ -1062,7 +1243,18 @@
     "latest_action_date": "2026-12-20T00:00:00",
     "actions": [
       {
-        "text": "Received in the Senate.",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
         "actionDate": "2026-12-17",
         "type": "IntroReferral"
       },
@@ -1159,7 +1351,18 @@
     "latest_action_date": "2026-12-20T00:00:00",
     "actions": [
       {
-        "text": "Received in the Senate.",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
         "actionDate": "2026-12-17",
         "type": "IntroReferral"
       },
@@ -1261,6 +1464,32 @@
     "sponsor_district": "",
     "cosponsors": [],
     "actions": [
+      {
+        "text": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
+        "actionDate": "2026-12-20",
+        "type": "ResolvingDifferences"
+      },
+      {
+        "text": "Resolving differences -- Senate actions: Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.",
+        "actionDate": "2026-12-20",
+        "type": "NotUsed",
+        "actionCode": "20500"
+      },
+      {
+        "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) withdrawn in Senate.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 withdrawn by unanimous consent in Senate.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) withdrawn in Senate by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
       {
         "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate.",
         "actionDate": "2026-12-17",
@@ -1471,7 +1700,18 @@
     "latest_action_date": "2026-12-20T00:00:00",
     "actions": [
       {
-        "text": "Received in the Senate.",
+        "text": "Passed Senate without amendment by Voice Vote.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Voice Vote.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
         "actionDate": "2026-12-16",
         "type": "IntroReferral"
       },
@@ -1574,6 +1814,28 @@
     "latest_action": "Passed Senate without amendment by Unanimous Consent.",
     "latest_action_date": "2026-12-20T00:00:00",
     "actions": [
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
       {
         "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
         "actionDate": "2026-12-15",
@@ -1687,6 +1949,28 @@
     "latest_action_date": "2026-12-20T00:00:00",
     "actions": [
       {
+        "text": "Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Agreed to in Senate: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
         "text": "Referred to the Committee on the Judiciary. (text: CR S5892)",
         "actionDate": "2026-12-01",
         "type": "IntroReferral"
@@ -1724,6 +2008,33 @@
     "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
     "latest_action_date": "2026-12-20T00:00:00",
     "actions": [
+      {
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Measure laid before Senate by unanimous consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
       {
         "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
         "actionDate": "2026-11-18",
@@ -1916,6 +2227,28 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
         "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
         "actionDate": "2026-09-14",
         "type": "IntroReferral"
@@ -2019,6 +2352,28 @@
     "sponsor_district": "",
     "cosponsors": [],
     "actions": [
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
       {
         "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
         "actionDate": "2026-09-14",
@@ -2124,6 +2479,28 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
         "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
         "actionDate": "2026-09-14",
         "type": "IntroReferral"
@@ -2227,6 +2604,28 @@
     "sponsor_district": "",
     "cosponsors": [],
     "actions": [
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
       {
         "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
         "actionDate": "2026-09-14",
@@ -2332,6 +2731,28 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
         "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
         "actionDate": "2026-09-14",
         "type": "IntroReferral"
@@ -2435,6 +2856,28 @@
     "sponsor_district": "",
     "cosponsors": [],
     "actions": [
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
       {
         "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
         "actionDate": "2026-09-14",
@@ -2540,6 +2983,28 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on the Judiciary discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
         "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
         "actionDate": "2026-09-14",
         "type": "IntroReferral"
@@ -2636,11 +3101,124 @@
     "cosponsors": [],
     "latest_action": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-12-20T08:32:55Z",
+            "rollNumber": 340,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.xml"
+          }
+        ]
+      },
+      {
+        "text": "Motion by Senator Thune to reconsider the vote (Record Vote No. 195) by which cloture was not invoked on the motion to proceed to the measure agreed to in Senate by Voice Vote.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion to proceed to consideration of measure made in Senate. (CR S4276)",
+        "actionDate": "2026-07-27",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion to proceed to consideration of measure withdrawn in Senate.",
+        "actionDate": "2026-07-23",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion to proceed to consideration of measure made in Senate. (CR S4241-4242)",
+        "actionDate": "2026-07-23",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion to proceed to consideration of measure made in Senate. (CR S4145)",
+        "actionDate": "2026-07-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion to proceed to consideration of measure made in Senate. (CR S3919)",
+        "actionDate": "2026-07-14",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion by Senator Thune to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 195) entered in Senate.",
+        "actionDate": "2026-07-14",
+        "type": "Floor"
+      },
+      {
+        "text": "Cloture motion on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 50 - 46. Record Vote Number: 195. (CR S3918)",
+        "actionDate": "2026-07-14",
+        "type": "Floor",
+        "recordedVotes": [
+          {
+            "chamber": "Senate",
+            "congress": 119,
+            "date": "2026-07-14T19:39:15Z",
+            "rollNumber": 195,
+            "sessionNumber": 2,
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00195.xml"
+          }
+        ]
+      },
+      {
+        "text": "Cloture motion on the motion to proceed to the measure presented in Senate. (CR S3193)",
+        "actionDate": "2026-06-24",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion to proceed to consideration of measure made in Senate. (CR S3193)",
+        "actionDate": "2026-06-24",
+        "type": "Floor"
+      },
+      {
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 436.",
+        "actionDate": "2026-06-15",
+        "type": "Calendars"
+      },
+      {
+        "text": "Committee on Armed Services. Original measure reported to Senate by Senator Wicker. With written report No. 119-127.",
+        "actionDate": "2026-06-15",
+        "type": "Committee"
+      },
+      {
+        "text": "Committee on Armed Services. Original measure reported to Senate by Senator Wicker. With written report No. 119-127.",
+        "actionDate": "2026-06-15",
+        "type": "Committee",
+        "actionCode": "14000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
-    "votes": [],
+    "votes": [
+      {
+        "rollNumber": 340,
+        "chamber": "Senate",
+        "date": "2026-12-20",
+        "result": "",
+        "yeas": 56,
+        "nays": 42,
+        "motion": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340.",
+        "tally_text": " 56\u201342"
+      },
+      {
+        "rollNumber": 195,
+        "chamber": "Senate",
+        "date": "2026-07-14",
+        "result": "",
+        "yeas": 50,
+        "nays": 46,
+        "motion": "Cloture motion on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 50 - 46. Record Vote Number: 195. (CR S3918)",
+        "tally_text": " 50\u201346"
+      }
+    ],
     "introduced_date": "2026-06-15T00:00:00",
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
     "published": "2026-06-15T00:00:00",
@@ -2662,7 +3240,46 @@
     "cosponsors": [],
     "latest_action": "Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Agreed to in Senate: Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Measure laid before Senate by unanimous consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Senate Committee on Foreign Relations discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Foreign Relations discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Referred to the Committee on Foreign Relations. (text: CR S2702)",
+        "actionDate": "2026-06-09",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Submitted in Senate",
+        "actionDate": "2026-06-09",
+        "type": "IntroReferral",
+        "actionCode": "10025"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Resolution agreed to in Senate with an amendment and an amended preamble by Unanimous Consent.",
@@ -2688,7 +3305,46 @@
     "cosponsors": [],
     "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Measure laid before Senate by unanimous consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+        "actionDate": "2025-06-10",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2025-06-10",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Passed Senate with an amendment by Unanimous Consent.",
@@ -2714,7 +3370,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Environment and Public Works.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Environment and Public Works.",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Environment and Public Works.",
@@ -2740,7 +3408,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
@@ -2766,7 +3446,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
@@ -2792,7 +3484,19 @@
     "cosponsors": [],
     "latest_action": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
@@ -2818,7 +3522,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
@@ -2844,7 +3560,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Environment and Public Works.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Environment and Public Works.",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Environment and Public Works.",
@@ -2870,7 +3598,19 @@
     "cosponsors": [],
     "latest_action": "Referred to the Committee on the Judiciary.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the Committee on the Judiciary.",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Submitted in Senate",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral",
+        "actionCode": "10025"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the Committee on the Judiciary.",
@@ -2896,7 +3636,19 @@
     "cosponsors": [],
     "latest_action": "Referred to the Committee on Armed Services.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the Committee on Armed Services.",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Submitted in Senate",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral",
+        "actionCode": "10025"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the Committee on Armed Services.",
@@ -2922,7 +3674,25 @@
     "cosponsors": [],
     "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
@@ -2948,7 +3718,25 @@
     "cosponsors": [],
     "latest_action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-20",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
@@ -2974,7 +3762,19 @@
     "cosponsors": [],
     "latest_action": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent.",
     "latest_action_date": "2026-12-20T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor"
+      },
+      {
+        "text": "Agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-20",
+        "type": "Floor",
+        "actionCode": "17000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent.",
@@ -3002,7 +3802,18 @@
     "latest_action_date": "2026-12-19T00:00:00",
     "actions": [
       {
-        "text": "Received in the Senate.",
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-19",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-19",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
         "actionDate": "2026-12-17",
         "type": "IntroReferral"
       },
@@ -3151,6 +3962,27 @@
     "latest_action_date": "2026-12-19T00:00:00",
     "actions": [
       {
+        "text": "Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-19",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate with an amendment by Unanimous Consent.",
+        "actionDate": "2026-12-19",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Measure laid before Senate by unanimous consent.",
+        "actionDate": "2026-12-19",
+        "type": "Floor"
+      },
+      {
+        "text": "The committee substitute withdrawn by Unanimous Consent.",
+        "actionDate": "2026-12-19",
+        "type": "Floor"
+      },
+      {
         "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 527.",
         "actionDate": "2026-07-28",
         "type": "Calendars"
@@ -3208,7 +4040,51 @@
     "cosponsors": [],
     "latest_action": "Passed Senate with an amendment by Voice Vote.",
     "latest_action_date": "2026-12-19T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Passed Senate with an amendment by Voice Vote.",
+        "actionDate": "2026-12-19",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate with an amendment by Voice Vote.",
+        "actionDate": "2026-12-19",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 82.",
+        "actionDate": "2025-05-20",
+        "type": "Calendars"
+      },
+      {
+        "text": "Committee on the Judiciary. Reported by Senator Grassley with an amendment. Without written report.",
+        "actionDate": "2025-05-20",
+        "type": "Committee"
+      },
+      {
+        "text": "Committee on the Judiciary. Reported by Senator Grassley with an amendment. Without written report.",
+        "actionDate": "2025-05-20",
+        "type": "Committee",
+        "actionCode": "14000"
+      },
+      {
+        "text": "Committee on the Judiciary. Ordered to be reported with an amendment favorably.",
+        "actionDate": "2025-05-15",
+        "type": "Committee"
+      },
+      {
+        "text": "Read twice and referred to the Committee on the Judiciary.",
+        "actionDate": "2025-04-07",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2025-04-07",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Passed Senate with an amendment by Voice Vote.",
@@ -3234,7 +4110,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Finance.",
     "latest_action_date": "2026-12-19T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Finance.",
+        "actionDate": "2026-12-19",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-19",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Finance.",
@@ -3260,7 +4148,19 @@
     "cosponsors": [],
     "latest_action": "Referred to the Committee on Rules and Administration.",
     "latest_action_date": "2026-12-19T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the Committee on Rules and Administration.",
+        "actionDate": "2026-12-19",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Submitted in Senate",
+        "actionDate": "2026-12-19",
+        "type": "IntroReferral",
+        "actionCode": "10025"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the Committee on Rules and Administration.",
@@ -3286,7 +4186,19 @@
     "cosponsors": [],
     "latest_action": "Read twice and referred to the Committee on Foreign Relations.",
     "latest_action_date": "2026-12-19T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Read twice and referred to the Committee on Foreign Relations.",
+        "actionDate": "2026-12-19",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2026-12-19",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Read twice and referred to the Committee on Foreign Relations.",
@@ -3312,7 +4224,19 @@
     "cosponsors": [],
     "latest_action": "Referred to the Committee on the Judiciary.",
     "latest_action_date": "2026-12-19T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the Committee on the Judiciary.",
+        "actionDate": "2026-12-19",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Submitted in Senate",
+        "actionDate": "2026-12-19",
+        "type": "IntroReferral",
+        "actionCode": "10025"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the Committee on the Judiciary.",
@@ -3338,7 +4262,19 @@
     "cosponsors": [],
     "latest_action": "Referred to the Committee on Rules and Administration.",
     "latest_action_date": "2026-12-19T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Referred to the Committee on Rules and Administration.",
+        "actionDate": "2026-12-19",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Submitted in Senate",
+        "actionDate": "2026-12-19",
+        "type": "IntroReferral",
+        "actionCode": "10025"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Referred to the Committee on Rules and Administration.",
