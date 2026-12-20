@@ -1,9 +1,9 @@
 {
-  "week_start": "2026-12-06",
-  "week_end": "2026-12-13",
+  "week_start": "2026-12-13",
+  "week_end": "2026-12-20",
   "model": "phi-3:mini",
   "prompt_version": "v1",
-  "generated_at": "2026-12-13T20:47:55.560068+00:00",
+  "generated_at": "2026-12-20T11:31:28.682560+00:00",
   "jurisdictions": [
     {
       "name": "Kansas Legislature",
@@ -30,33 +30,20 @@
         {
           "title": "House of Representatives",
           "summary": [
-            "10 House of Representatives bills were passed senate without amendment by unanimous consent.: HR 9416, HR 6869, HR 9489, HR 226, HR 4463 and 5 more.",
-            "HR 11270 was cloture motion on the motion to proceed to the measure presented in senate. on 2026-12-11.",
-            "HCONRES 126 was received in the senate and referred to the committee on foreign relations. on 2026-12-11.",
-            "3 House of Representatives bills were message on senate action sent to the house.: HR 5362, HR 6007, HCONRES 128.",
-            "HR 1520 was presented to president. on 2026-12-11.",
-            "HR 9237 was passed senate with an amendment by voice vote. on 2026-12-11.",
-            "HR 6504 was passed senate with an amendment and an amendment to the title by unanimous consent. on 2026-12-11.",
-            "HCONRES 129 was referred to the house committee on house administration. on 2026-12-11.",
-            "HR 11392 was referred to the house committee on the judiciary. on 2026-12-11."
+            "HR 6703 was message on senate action sent to the house. on 2026-12-18.",
+            "HR 2317 was senate agreed to the house amendment to senate amendment to h.r. 2317 by unanimous consent. on 2026-12-18.",
+            "HR 7273 was passed senate without amendment by unanimous consent. on 2026-12-18.",
+            "17 House of Representatives bills were presented to president.: HR 11270, HR 9327, HR 2247, HR 2785, HR 5682 and 12 more."
           ],
-          "bill_count": 284
+          "bill_count": 345
         },
         {
           "title": "U.S. Senate",
           "summary": [
-            "5 U.S. Senate bills were held at the desk.: S 4573, S 5171, S 1759, S 4691, S 4167.",
-            "S 921 was senate agreed to the house amendment to s. 921 by unanimous consent. on 2026-12-11.",
-            "2 U.S. Senate bills were passed senate with an amendment by unanimous consent.: S 3467, S 3791.",
-            "SRES 954 was resolution agreed to in senate without amendment and an amended preamble by unanimous consent. on 2026-12-11.",
-            "3 U.S. Senate bills were message on senate action sent to the house.: S 4689, S 1954, S 4109.",
-            "S 1262 was passed senate without amendment by unanimous consent. on 2026-12-11.",
-            "S 5931 was read twice and referred to the committee on energy and natural resources. on 2026-12-11.",
-            "2 U.S. Senate bills were read twice and referred to the committee on the judiciary.: S 5939, S 5928.",
-            "3 U.S. Senate bills were read twice and referred to the committee on armed services.: S 5942, S 5947, S 5941.",
-            "S 5929 was read twice and referred to the committee on finance. on 2026-12-11."
+            "2 U.S. Senate bills were message on senate action sent to the house.: S 1784, S 1924.",
+            "18 U.S. Senate bills were presented to president.: S 432, S 2437, S 3798, S 3219, S 2933 and 13 more."
           ],
-          "bill_count": 203
+          "bill_count": 236
         }
       ]
     }
