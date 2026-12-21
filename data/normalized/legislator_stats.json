@@ -227,16 +227,16 @@
       "race_available": false
     },
     "ME": {
-      "total": 190,
+      "total": 258,
       "party": {
-        "Independent": 6,
-        "Republican": 87,
-        "Democratic": 97
+        "Independent": 11,
+        "Republican": 107,
+        "Democratic": 140
       },
       "gender": {
-        "Male": 110,
-        "Female": 77,
-        "X": 1,
+        "Male": 151,
+        "Female": 103,
+        "X": 2,
         "Unknown": 2
       },
       "chamber": {
@@ -244,15 +244,16 @@
         "Senator": 35,
         "Attorney General": 1,
         "Governor": 1,
-        "House": 1
+        "House": 63,
+        "Senate": 6
       },
       "age_buckets": {
-        "under_40": 4,
-        "40_59": 7,
-        "60_plus": 21,
-        "unknown": 158
+        "under_40": 6,
+        "40_59": 8,
+        "60_plus": 22,
+        "unknown": 222
       },
-      "average_age": 59.9,
+      "average_age": 58.0,
       "race_available": false
     },
     "MO": {
