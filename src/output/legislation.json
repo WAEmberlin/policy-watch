@@ -5406,6 +5406,45 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-21",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
         "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
         "actionDate": "2026-07-16",
         "type": "IntroReferral"
@@ -5425,7 +5464,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4474)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4474)",
         "actionDate": "2026-07-15",
         "type": "Floor",
         "actionTime": "11:37:00",
@@ -5504,6 +5543,45 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-21",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
         "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
         "actionDate": "2026-07-16",
         "type": "IntroReferral"
@@ -5523,7 +5601,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4478)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H4478)",
         "actionDate": "2026-07-15",
         "type": "Floor",
         "actionTime": "12:04:31",
@@ -5594,11 +5672,198 @@
     "cosponsors": [],
     "latest_action": "Presented to President.",
     "latest_action_date": "2026-12-22T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-21",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on Foreign Relations discharged by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Foreign Relations discharged by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
+        "actionDate": "2026-05-13",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "The title of the measure was amended. Agreed to without objection.",
+        "actionDate": "2026-05-12",
+        "type": "Floor",
+        "actionTime": "19:05:51",
+        "actionCode": "H38800"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2026-05-12",
+        "type": "Floor",
+        "actionTime": "19:05:50",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 391 - 18, 1 Present (Roll no. 156). (text: CR H3352)",
+        "actionDate": "2026-05-12",
+        "type": "Floor",
+        "actionTime": "19:05:49",
+        "actionCode": "H37300",
+        "recordedVotes": [
+          {
+            "chamber": "House",
+            "congress": 119,
+            "date": "2026-05-12T23:05:49Z",
+            "rollNumber": 156,
+            "sessionNumber": 2,
+            "url": "https://clerk.house.gov/evs/2026/roll156.xml"
+          }
+        ]
+      },
+      {
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 391 - 18, 1 Present (Roll no. 156). (text: CR H3352)",
+        "actionDate": "2026-05-12",
+        "type": "Floor",
+        "actionTime": "19:05:49",
+        "actionCode": "8000",
+        "recordedVotes": [
+          {
+            "chamber": "House",
+            "congress": 119,
+            "date": "2026-05-12T23:05:49Z",
+            "rollNumber": 156,
+            "sessionNumber": 2,
+            "url": "https://clerk.house.gov/evs/2026/roll156.xml"
+          }
+        ]
+      },
+      {
+        "text": "Considered as unfinished business. (consideration: CR H3375-3376)",
+        "actionDate": "2026-05-12",
+        "type": "Floor",
+        "actionTime": "18:31:30",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+        "actionDate": "2026-05-12",
+        "type": "Floor",
+        "actionTime": "15:15:19",
+        "actionCode": "H37220"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 2071.",
+        "actionDate": "2026-05-12",
+        "type": "Floor",
+        "actionTime": "15:07:07",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H3352-3353)",
+        "actionDate": "2026-05-12",
+        "type": "Floor",
+        "actionTime": "15:07:06",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Hill (AR) moved to suspend the rules and pass the bill, as amended.",
+        "actionDate": "2026-05-12",
+        "type": "Floor",
+        "actionTime": "15:07:04",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Placed on the Union Calendar, Calendar No. 491.",
+        "actionDate": "2026-03-25",
+        "type": "Calendars",
+        "actionCode": "H12410"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Financial Services. H. Rept. 119-571.",
+        "actionDate": "2026-03-25",
+        "type": "Committee",
+        "actionCode": "H12200"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Financial Services. H. Rept. 119-571.",
+        "actionDate": "2026-03-25",
+        "type": "Committee",
+        "actionCode": "5000"
+      },
+      {
+        "text": "Ordered to be Reported by the Yeas and Nays: 42 - 1.",
+        "actionDate": "2026-03-04",
+        "type": "Committee",
+        "actionCode": "H19000"
+      },
+      {
+        "text": "Committee Consideration and Mark-up Session Held",
+        "actionDate": "2026-03-04",
+        "type": "Committee",
+        "actionCode": "H15001"
+      },
+      {
+        "text": "Referred to the House Committee on Financial Services.",
+        "actionDate": "2025-03-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-03-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-03-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Presented to President.",
-    "votes": [],
+    "votes": [
+      {
+        "rollNumber": 156,
+        "chamber": "House",
+        "date": "2026-05-12",
+        "result": "Passed",
+        "yeas": 391,
+        "nays": 18,
+        "motion": "On Motion to Suspend the Rules and Pass, as Amended",
+        "tally_text": "Passed 391\u201318"
+      }
+    ],
     "introduced_date": "2025-03-11T00:00:00",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/2071",
     "published": "2025-03-11T00:00:00",
@@ -5626,7 +5891,152 @@
     "sponsor_state": "",
     "sponsor_district": "",
     "cosponsors": [],
-    "actions": [],
+    "actions": [
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-21",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 370.",
+        "actionDate": "2026-04-14",
+        "type": "Calendars"
+      },
+      {
+        "text": "Committee on the Judiciary. Reported by Senator Grassley without amendment. Without written report.",
+        "actionDate": "2026-04-14",
+        "type": "Committee"
+      },
+      {
+        "text": "Committee on the Judiciary. Reported by Senator Grassley without amendment. Without written report.",
+        "actionDate": "2026-04-14",
+        "type": "Committee",
+        "actionCode": "14000"
+      },
+      {
+        "text": "Committee on the Judiciary. Ordered to be reported without amendment favorably.",
+        "actionDate": "2026-03-26",
+        "type": "Committee"
+      },
+      {
+        "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+        "actionDate": "2025-12-02",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2025-12-01",
+        "type": "Floor",
+        "actionTime": "15:36:33",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4923)",
+        "actionDate": "2025-12-01",
+        "type": "Floor",
+        "actionTime": "15:36:32",
+        "actionCode": "H37300"
+      },
+      {
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H4923)",
+        "actionDate": "2025-12-01",
+        "type": "Floor",
+        "actionTime": "15:36:32",
+        "actionCode": "8000"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 2159.",
+        "actionDate": "2025-12-01",
+        "type": "Floor",
+        "actionTime": "15:11:41",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H4923-4926)",
+        "actionDate": "2025-12-01",
+        "type": "Floor",
+        "actionTime": "15:11:40",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Roy moved to suspend the rules and pass the bill, as amended.",
+        "actionDate": "2025-12-01",
+        "type": "Floor",
+        "actionTime": "15:11:23",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Placed on the Union Calendar, Calendar No. 298.",
+        "actionDate": "2025-10-17",
+        "type": "Calendars",
+        "actionCode": "H12410"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Judiciary. H. Rept. 119-346.",
+        "actionDate": "2025-10-17",
+        "type": "Committee",
+        "actionCode": "H12200"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Judiciary. H. Rept. 119-346.",
+        "actionDate": "2025-10-17",
+        "type": "Committee",
+        "actionCode": "5000"
+      },
+      {
+        "text": "Ordered to be Reported in the Nature of a Substitute by Voice Vote.",
+        "actionDate": "2025-06-10",
+        "type": "Committee",
+        "actionCode": "H19000"
+      },
+      {
+        "text": "Committee Consideration and Mark-up Session Held",
+        "actionDate": "2025-06-10",
+        "type": "Committee",
+        "actionCode": "H15001"
+      },
+      {
+        "text": "Referred to the House Committee on the Judiciary.",
+        "actionDate": "2025-03-14",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-03-14",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-03-14",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Presented to President.",
@@ -5646,11 +6056,167 @@
     "cosponsors": [],
     "latest_action": "Presented to President.",
     "latest_action_date": "2026-12-22T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-21",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous Consent.",
+        "actionDate": "2026-12-18",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Received in the Senate and Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+        "actionDate": "2025-01-24",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2025-01-23",
+        "type": "Floor",
+        "actionTime": "15:38:39",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 359 - 62 (Roll no. 24). (text: 1/21/2025 CR H248)",
+        "actionDate": "2025-01-23",
+        "type": "Floor",
+        "actionTime": "15:38:38",
+        "actionCode": "H37300",
+        "recordedVotes": [
+          {
+            "chamber": "House",
+            "congress": 119,
+            "date": "2025-01-23T20:38:38Z",
+            "rollNumber": 24,
+            "sessionNumber": 1,
+            "url": "https://clerk.house.gov/evs/2025/roll024.xml"
+          }
+        ]
+      },
+      {
+        "text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 359 - 62 (Roll no. 24). (text: 1/21/2025 CR H248)",
+        "actionDate": "2025-01-23",
+        "type": "Floor",
+        "actionTime": "15:38:38",
+        "actionCode": "8000",
+        "recordedVotes": [
+          {
+            "chamber": "House",
+            "congress": 119,
+            "date": "2025-01-23T20:38:38Z",
+            "rollNumber": 24,
+            "sessionNumber": 1,
+            "url": "https://clerk.house.gov/evs/2025/roll024.xml"
+          }
+        ]
+      },
+      {
+        "text": "Considered as unfinished business. (consideration: CR H346)",
+        "actionDate": "2025-01-23",
+        "type": "Floor",
+        "actionTime": "15:10:04",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
+        "actionDate": "2025-01-21",
+        "type": "Floor",
+        "actionTime": "15:23:13",
+        "actionCode": "H37220"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 375.",
+        "actionDate": "2025-01-21",
+        "type": "Floor",
+        "actionTime": "15:12:57",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H248-250)",
+        "actionDate": "2025-01-21",
+        "type": "Floor",
+        "actionTime": "15:12:55",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Westerman moved to suspend the rules and pass the bill.",
+        "actionDate": "2025-01-21",
+        "type": "Floor",
+        "actionTime": "15:12:32",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2025-01-13",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2025-01-13",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-01-13",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-01-13",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Presented to President.",
-    "votes": [],
+    "votes": [
+      {
+        "rollNumber": 24,
+        "chamber": "House",
+        "date": "2025-01-23",
+        "result": "Passed",
+        "yeas": 359,
+        "nays": 62,
+        "motion": "On Motion to Suspend the Rules and Pass",
+        "tally_text": "Passed 359\u201362"
+      }
+    ],
     "introduced_date": "2025-01-13T00:00:00",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/375",
     "published": "2025-01-13T00:00:00",
@@ -5679,6 +6245,18 @@
     "sponsor_district": "",
     "cosponsors": [],
     "actions": [
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
       {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-18",
@@ -5764,7 +6342,7 @@
         ]
       },
       {
-        "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 349). (text: CR H5956-5966)",
+        "text": "Passed House: On passage Passed by the Yeas and Nays: 216 - 211 (Roll no. 349). (text: CR H5956-5966)",
         "actionDate": "2025-12-17",
         "type": "Floor",
         "actionTime": "18:27:54",
@@ -5933,12 +6511,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6634)",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
@@ -5979,7 +6569,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6349-6350)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6349-6350)",
         "actionDate": "2026-11-30",
         "type": "Floor",
         "actionTime": "16:01:50",
@@ -6100,12 +6690,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6631-6632)",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
@@ -6146,7 +6748,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6243)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6243)",
         "actionDate": "2026-11-17",
         "type": "Floor",
         "actionTime": "16:54:20",
@@ -6267,12 +6869,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
@@ -6302,7 +6916,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3749-3750)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3749-3750)",
         "actionDate": "2026-06-02",
         "type": "Floor",
         "actionTime": "14:55:31",
@@ -6411,12 +7025,24 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
@@ -6467,7 +7093,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H242-243)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H242-243)",
         "actionDate": "2025-01-21",
         "type": "Floor",
         "actionTime": "14:49:23",
@@ -6540,12 +7166,24 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
@@ -6593,7 +7231,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3734)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3734)",
         "actionDate": "2025-09-02",
         "type": "Floor",
         "actionTime": "17:04:37",
@@ -6672,12 +7310,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
@@ -6718,7 +7368,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3491)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3491)",
         "actionDate": "2025-07-21",
         "type": "Floor",
         "actionTime": "15:47:34",
@@ -6821,12 +7471,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6634)",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
@@ -6867,7 +7529,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+        "text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6699)",
         "actionDate": "2026-12-09",
         "type": "Floor",
         "actionTime": "19:26:03",
@@ -6982,12 +7644,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6631)",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
@@ -7017,7 +7691,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5546-5550)",
         "actionDate": "2026-09-14",
         "type": "Floor",
         "actionTime": "15:14:11",
@@ -7144,12 +7818,24 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
@@ -7189,7 +7875,7 @@
         ]
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 388 - 0 (Roll no. 336). (text: CR H5883)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 388 - 0 (Roll no. 336). (text: CR H5883)",
         "actionDate": "2025-12-15",
         "type": "Floor",
         "actionTime": "19:02:48",
@@ -7339,6 +8025,18 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Motion to reconsider laid on the table Agreed to without objection.",
         "actionDate": "2026-12-17",
         "type": "ResolvingDifferences",
@@ -7346,7 +8044,7 @@
         "actionCode": "H41931"
       },
       {
-        "text": "On motion that the House suspend the rules and agree to the Senate amendments Agreed to by the Yeas and Nays: (2/3 required): 405 - 7, 1 Present (Roll no. 380).",
+        "text": "On motion that the House suspend the rules and agree to the Senate amendments Agreed to by the Yeas and Nays: (2/3 required): 405 - 7, 1 Present (Roll no. 380). (consideration: CR H8040-8041)",
         "actionDate": "2026-12-17",
         "type": "ResolvingDifferences",
         "actionTime": "10:56:12",
@@ -7363,7 +8061,7 @@
         ]
       },
       {
-        "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendments Agreed to by the Yeas and Nays: (2/3 required): 405 - 7, 1 Present (Roll no. 380).",
+        "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendments Agreed to by the Yeas and Nays: (2/3 required): 405 - 7, 1 Present (Roll no. 380). (consideration: CR H8040-8041)",
         "actionDate": "2026-12-17",
         "type": "NotUsed",
         "actionCode": "19500",
@@ -7393,7 +8091,7 @@
         "actionCode": "H8D000"
       },
       {
-        "text": "Mr. Guthrie moved that the House suspend the rules and agree to the Senate amendments.",
+        "text": "Mr. Guthrie moved that the House suspend the rules and agree to the Senate amendments. (consideration: CR H7496-7497)",
         "actionDate": "2026-12-16",
         "type": "ResolvingDifferences",
         "actionTime": "20:57:24",
@@ -7416,7 +8114,7 @@
         "actionCode": "17000"
       },
       {
-        "text": "Measure laid before Senate by unanimous consent.",
+        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6598)",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
@@ -7559,12 +8257,24 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6648)",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
@@ -7605,7 +8315,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6590)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6590)",
         "actionDate": "2026-12-08",
         "type": "Floor",
         "actionTime": "17:47:18",
@@ -7672,12 +8382,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6604-6605)",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
@@ -7717,7 +8439,7 @@
         ]
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 355 - 9 (Roll no. 357). (text: CR H7123-7144)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 355 - 9 (Roll no. 357). (text: CR H7123-7144)",
         "actionDate": "2026-12-14",
         "type": "Floor",
         "actionTime": "19:08:13",
@@ -7831,12 +8553,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6605)",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
@@ -7866,7 +8600,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7065-7066)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7065-7066)",
         "actionDate": "2026-12-14",
         "type": "Floor",
         "actionTime": "15:28:33",
@@ -7975,12 +8709,24 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Unanimous Consent.",
+        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6602)",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
@@ -8010,7 +8756,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7070-7071)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7070-7071)",
         "actionDate": "2026-12-14",
         "type": "Floor",
         "actionTime": "15:51:52",
@@ -8113,12 +8859,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Voice Vote.",
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
@@ -8148,7 +8906,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6704)",
         "actionDate": "2026-12-09",
         "type": "Floor",
         "actionTime": "19:53:58",
@@ -8269,12 +9027,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Voice Vote.",
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
@@ -8304,7 +9074,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6707-6708)",
         "actionDate": "2026-12-09",
         "type": "Floor",
         "actionTime": "20:09:34",
@@ -8425,12 +9195,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Voice Vote.",
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
@@ -8460,7 +9242,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6724)",
         "actionDate": "2026-12-09",
         "type": "Floor",
         "actionTime": "21:24:30",
@@ -8581,6 +9363,18 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Motion to reconsider laid on the table Agreed to without objection.",
         "actionDate": "2026-12-16",
         "type": "ResolvingDifferences",
@@ -8588,7 +9382,7 @@
         "actionCode": "H41931"
       },
       {
-        "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367).",
+        "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367). (text: CR H7308-7324)",
         "actionDate": "2026-12-16",
         "type": "ResolvingDifferences",
         "actionTime": "22:42:05",
@@ -8605,7 +9399,7 @@
         ]
       },
       {
-        "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367).",
+        "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367). (text: CR H7308-7324)",
         "actionDate": "2026-12-16",
         "type": "NotUsed",
         "actionCode": "19500",
@@ -8635,7 +9429,7 @@
         "actionCode": "H8D000"
       },
       {
-        "text": "Mr. Graves moved that the House suspend the rules and agree to the Senate amendment.",
+        "text": "Mr. Graves moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H7308-7327, H7506-7507)",
         "actionDate": "2026-12-16",
         "type": "ResolvingDifferences",
         "actionTime": "17:48:31",
@@ -8710,7 +9504,7 @@
         ]
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 396 - 10 (Roll no. 110). (text: CR H2856-2870)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 396 - 10 (Roll no. 110). (text: CR H2856-2870)",
         "actionDate": "2026-04-14",
         "type": "Floor",
         "actionTime": "19:59:34",
@@ -8900,12 +9694,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Voice Vote.",
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
@@ -8961,7 +9767,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3223)",
         "actionDate": "2025-07-14",
         "type": "Floor",
         "actionTime": "16:26:17",
@@ -9064,12 +9870,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Voice Vote.",
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
@@ -9099,7 +9917,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6248-6249)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6248-6249)",
         "actionDate": "2026-11-17",
         "type": "Floor",
         "actionTime": "17:28:32",
@@ -9202,12 +10020,24 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Voice Vote.",
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6588)",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
@@ -9248,7 +10078,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6238-6239)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6238-6239)",
         "actionDate": "2026-11-17",
         "type": "Floor",
         "actionTime": "16:26:18",
@@ -9375,12 +10205,24 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Voice Vote.",
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
         "actionDate": "2026-12-16",
         "type": "Floor"
       },
@@ -9436,7 +10278,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2521)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2521)",
         "actionDate": "2026-03-16",
         "type": "Floor",
         "actionTime": "17:29:32",
@@ -9555,7 +10397,184 @@
     "sponsor_state": "",
     "sponsor_district": "",
     "cosponsors": [],
-    "actions": [],
+    "actions": [
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+        "actionDate": "2026-12-16",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+        "actionDate": "2026-12-16",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+        "actionDate": "2026-12-16",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+        "actionDate": "2025-12-16",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2025-12-15",
+        "type": "Floor",
+        "actionTime": "16:20:26",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5876-5877)",
+        "actionDate": "2025-12-15",
+        "type": "Floor",
+        "actionTime": "16:20:23",
+        "actionCode": "H37300"
+      },
+      {
+        "text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H5876-5877)",
+        "actionDate": "2025-12-15",
+        "type": "Floor",
+        "actionTime": "16:20:23",
+        "actionCode": "8000"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 1045.",
+        "actionDate": "2025-12-15",
+        "type": "Floor",
+        "actionTime": "16:11:50",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H5876-5878)",
+        "actionDate": "2025-12-15",
+        "type": "Floor",
+        "actionTime": "16:11:48",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Stauber moved to suspend the rules and pass the bill.",
+        "actionDate": "2025-12-15",
+        "type": "Floor",
+        "actionTime": "16:11:32",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Placed on the Union Calendar, Calendar No. 236.",
+        "actionDate": "2025-09-15",
+        "type": "Calendars",
+        "actionCode": "H12410"
+      },
+      {
+        "text": "Committee on Agriculture discharged.",
+        "actionDate": "2025-09-15",
+        "type": "Discharge",
+        "actionCode": "H12300"
+      },
+      {
+        "text": "Committee on Agriculture discharged.",
+        "actionDate": "2025-09-15",
+        "type": "Committee",
+        "actionCode": "5500"
+      },
+      {
+        "text": "Reported by the Committee on Natural Resources. H. Rept. 119-280, Part I.",
+        "actionDate": "2025-09-15",
+        "type": "Committee",
+        "actionCode": "H12200"
+      },
+      {
+        "text": "Reported by the Committee on Natural Resources. H. Rept. 119-280, Part I.",
+        "actionDate": "2025-09-15",
+        "type": "Committee",
+        "actionCode": "5000"
+      },
+      {
+        "text": "Ordered to be Reported by Unanimous Consent.",
+        "actionDate": "2025-07-23",
+        "type": "Committee",
+        "actionCode": "H19000"
+      },
+      {
+        "text": "Committee Consideration and Mark-up Session Held",
+        "actionDate": "2025-07-23",
+        "type": "Committee",
+        "actionCode": "H15001"
+      },
+      {
+        "text": "Subcommittee on Federal Lands Discharged",
+        "actionDate": "2025-07-23",
+        "type": "Committee",
+        "actionCode": "H25000"
+      },
+      {
+        "text": "Subcommittee Hearings Held",
+        "actionDate": "2025-06-10",
+        "type": "Committee",
+        "actionCode": "H21000"
+      },
+      {
+        "text": "Referred to the Subcommittee on Federal Lands.",
+        "actionDate": "2025-06-03",
+        "type": "Committee",
+        "actionCode": "H11000"
+      },
+      {
+        "text": "Referred to the Subcommittee on Forestry and Horticulture.",
+        "actionDate": "2025-03-14",
+        "type": "Committee",
+        "actionCode": "H11000"
+      },
+      {
+        "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2025-02-06",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2025-02-06",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-02-06",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-02-06",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Presented to President.",
@@ -9575,7 +10594,142 @@
     "cosponsors": [],
     "latest_action": "Presented to President.",
     "latest_action_date": "2026-12-22T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+        "actionDate": "2026-12-16",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+        "actionDate": "2026-12-16",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+        "actionDate": "2026-12-16",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+        "actionDate": "2025-07-15",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2025-07-14",
+        "type": "Floor",
+        "actionTime": "16:41:00",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3225)",
+        "actionDate": "2025-07-14",
+        "type": "Floor",
+        "actionTime": "16:40:58",
+        "actionCode": "H37300"
+      },
+      {
+        "text": "Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H3225)",
+        "actionDate": "2025-07-14",
+        "type": "Floor",
+        "actionTime": "16:40:58",
+        "actionCode": "8000"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 1729.",
+        "actionDate": "2025-07-14",
+        "type": "Floor",
+        "actionTime": "16:34:12",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H3225)",
+        "actionDate": "2025-07-14",
+        "type": "Floor",
+        "actionTime": "16:34:11",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Westerman moved to suspend the rules and pass the bill.",
+        "actionDate": "2025-07-14",
+        "type": "Floor",
+        "actionTime": "16:34:09",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Placed on the Union Calendar, Calendar No. 155.",
+        "actionDate": "2025-07-10",
+        "type": "Calendars",
+        "actionCode": "H12410"
+      },
+      {
+        "text": "Reported by the Committee on Natural Resources. H. Rept. 119-190.",
+        "actionDate": "2025-07-10",
+        "type": "Committee",
+        "actionCode": "H12200"
+      },
+      {
+        "text": "Reported by the Committee on Natural Resources. H. Rept. 119-190.",
+        "actionDate": "2025-07-10",
+        "type": "Committee",
+        "actionCode": "5000"
+      },
+      {
+        "text": "Ordered to be Reported by Unanimous Consent.",
+        "actionDate": "2025-06-25",
+        "type": "Committee",
+        "actionCode": "H19000"
+      },
+      {
+        "text": "Committee Consideration and Mark-up Session Held",
+        "actionDate": "2025-06-25",
+        "type": "Committee",
+        "actionCode": "H15001"
+      },
+      {
+        "text": "Referred to the House Committee on Natural Resources.",
+        "actionDate": "2025-02-27",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-02-27",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-02-27",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Presented to President.",
@@ -9608,6 +10762,52 @@
     "sponsor_district": "",
     "cosponsors": [],
     "actions": [
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2026-12-16",
+        "type": "ResolvingDifferences",
+        "actionTime": "17:07:27",
+        "actionCode": "H41931"
+      },
+      {
+        "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H7302-7303)",
+        "actionDate": "2026-12-16",
+        "type": "ResolvingDifferences",
+        "actionTime": "17:07:26",
+        "actionCode": "H41610"
+      },
+      {
+        "text": "Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H7302-7303)",
+        "actionDate": "2026-12-16",
+        "type": "NotUsed",
+        "actionCode": "19500"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on the Senate amendment to H.R. 2306.",
+        "actionDate": "2026-12-16",
+        "type": "Floor",
+        "actionTime": "17:01:31",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Mr. Westerman moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H7302-7304)",
+        "actionDate": "2026-12-16",
+        "type": "ResolvingDifferences",
+        "actionTime": "17:01:21",
+        "actionCode": "H40140"
+      },
       {
         "text": "Message on Senate action sent to the House.",
         "actionDate": "2026-12-10",
@@ -9675,7 +10875,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5083-5084)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5083-5084)",
         "actionDate": "2025-12-09",
         "type": "Floor",
         "actionTime": "16:22:12",
@@ -9790,6 +10990,34 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+        "actionDate": "2026-12-16",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
         "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 767.",
         "actionDate": "2026-12-03",
         "type": "Calendars"
@@ -9835,7 +11063,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2503-2507)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2503-2507)",
         "actionDate": "2026-03-16",
         "type": "Floor",
         "actionTime": "16:13:58",
@@ -9962,6 +11190,34 @@
     "latest_action_date": "2026-12-22T00:00:00",
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+        "actionDate": "2026-12-16",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
         "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 712.",
         "actionDate": "2026-11-12",
         "type": "Calendars"
@@ -10002,7 +11258,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1969)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H1969)",
         "actionDate": "2025-05-13",
         "type": "Floor",
         "actionTime": "16:23:10",
@@ -10129,6 +11385,34 @@
     "cosponsors": [],
     "actions": [
       {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+        "actionDate": "2026-12-16",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
         "text": "Star Print ordered on the reported bill, by unanimous consent.",
         "actionDate": "2026-11-10",
         "type": "Floor"
@@ -10179,7 +11463,7 @@
         "actionCode": "H37300"
       },
       {
-        "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2347)",
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2347)",
         "actionDate": "2026-03-03",
         "type": "Floor",
         "actionTime": "15:13:25",
@@ -10292,7 +11576,172 @@
     "cosponsors": [],
     "latest_action": "Presented to President.",
     "latest_action_date": "2026-12-22T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+        "actionDate": "2026-12-16",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Read twice. Placed on Senate Legislative Calendar under General Orders. Calendar No. 435.",
+        "actionDate": "2026-06-15",
+        "type": "Calendars"
+      },
+      {
+        "text": "Received in the Senate.",
+        "actionDate": "2026-06-03",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2026-06-02",
+        "type": "Floor",
+        "actionTime": "16:30:21",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3767)",
+        "actionDate": "2026-06-02",
+        "type": "Floor",
+        "actionTime": "16:30:18",
+        "actionCode": "H37300"
+      },
+      {
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3767)",
+        "actionDate": "2026-06-02",
+        "type": "Floor",
+        "actionTime": "16:30:18",
+        "actionCode": "8000"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 3922.",
+        "actionDate": "2026-06-02",
+        "type": "Floor",
+        "actionTime": "16:21:19",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H3767-3769)",
+        "actionDate": "2026-06-02",
+        "type": "Floor",
+        "actionTime": "16:21:17",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
+        "actionDate": "2026-06-02",
+        "type": "Floor",
+        "actionTime": "16:21:01",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Placed on the Union Calendar, Calendar No. 587.",
+        "actionDate": "2026-06-02",
+        "type": "Calendars",
+        "actionCode": "H12410"
+      },
+      {
+        "text": "Committee on Agriculture discharged.",
+        "actionDate": "2026-06-02",
+        "type": "Discharge",
+        "actionCode": "H12300"
+      },
+      {
+        "text": "Committee on Agriculture discharged.",
+        "actionDate": "2026-06-02",
+        "type": "Committee",
+        "actionCode": "5500"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-673, Part I.",
+        "actionDate": "2026-06-02",
+        "type": "Committee",
+        "actionCode": "H12200"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-673, Part I.",
+        "actionDate": "2026-06-02",
+        "type": "Committee",
+        "actionCode": "5000"
+      },
+      {
+        "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by Unanimous Consent.",
+        "actionDate": "2026-02-11",
+        "type": "Committee",
+        "actionCode": "H19000"
+      },
+      {
+        "text": "Committee Consideration and Mark-up Session Held",
+        "actionDate": "2026-02-11",
+        "type": "Committee",
+        "actionCode": "H15001"
+      },
+      {
+        "text": "Subcommittee on Federal Lands Discharged",
+        "actionDate": "2026-02-11",
+        "type": "Committee",
+        "actionCode": "H25000"
+      },
+      {
+        "text": "Subcommittee Hearings Held",
+        "actionDate": "2026-01-14",
+        "type": "Committee",
+        "actionCode": "H21000"
+      },
+      {
+        "text": "Referred to the Subcommittee on Federal Lands.",
+        "actionDate": "2026-01-07",
+        "type": "Committee",
+        "actionCode": "H11000"
+      },
+      {
+        "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2025-06-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "actionDate": "2025-06-11",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-06-11",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-06-11",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Presented to President.",
@@ -10318,7 +11767,160 @@
     "cosponsors": [],
     "latest_action": "Presented to President.",
     "latest_action_date": "2026-12-22T00:00:00",
-    "actions": [],
+    "actions": [
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+        "actionDate": "2026-12-16",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+        "actionDate": "2026-12-16",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+        "actionDate": "2026-12-16",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+        "actionDate": "2026-05-20",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2026-05-19",
+        "type": "Floor",
+        "actionTime": "15:58:17",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3570)",
+        "actionDate": "2026-05-19",
+        "type": "Floor",
+        "actionTime": "15:58:15",
+        "actionCode": "H37300"
+      },
+      {
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3570)",
+        "actionDate": "2026-05-19",
+        "type": "Floor",
+        "actionTime": "15:58:15",
+        "actionCode": "8000"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 4684.",
+        "actionDate": "2026-05-19",
+        "type": "Floor",
+        "actionTime": "15:50:14",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H3570-3572)",
+        "actionDate": "2026-05-19",
+        "type": "Floor",
+        "actionTime": "15:50:13",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
+        "actionDate": "2026-05-19",
+        "type": "Floor",
+        "actionTime": "15:50:10",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Placed on the Union Calendar, Calendar No. 504.",
+        "actionDate": "2026-04-02",
+        "type": "Calendars",
+        "actionCode": "H12410"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-584.",
+        "actionDate": "2026-04-02",
+        "type": "Committee",
+        "actionCode": "H12200"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-584.",
+        "actionDate": "2026-04-02",
+        "type": "Committee",
+        "actionCode": "5000"
+      },
+      {
+        "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by Unanimous Consent.",
+        "actionDate": "2026-03-05",
+        "type": "Committee",
+        "actionCode": "H19000"
+      },
+      {
+        "text": "Committee Consideration and Mark-up Session Held",
+        "actionDate": "2026-03-05",
+        "type": "Committee",
+        "actionCode": "H15001"
+      },
+      {
+        "text": "Subcommittee on Federal Lands Discharged",
+        "actionDate": "2026-03-05",
+        "type": "Committee",
+        "actionCode": "H25000"
+      },
+      {
+        "text": "Subcommittee Hearings Held",
+        "actionDate": "2026-01-14",
+        "type": "Committee",
+        "actionCode": "H21000"
+      },
+      {
+        "text": "Referred to the Subcommittee on Federal Lands.",
+        "actionDate": "2026-01-07",
+        "type": "Committee",
+        "actionCode": "H11000"
+      },
+      {
+        "text": "Referred to the House Committee on Natural Resources.",
+        "actionDate": "2025-07-23",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-07-23",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-07-23",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Presented to President.",
@@ -10350,13 +11952,333 @@
     "sponsor_state": "",
     "sponsor_district": "",
     "cosponsors": [],
-    "actions": [],
+    "actions": [
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "Floor",
+        "actionCode": "E20000"
+      },
+      {
+        "text": "Presented to President.",
+        "actionDate": "2026-12-22",
+        "type": "President",
+        "actionCode": "28000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6609-6610)",
+        "actionDate": "2026-12-16",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+        "actionDate": "2026-12-16",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Received in the Senate, read twice.",
+        "actionDate": "2026-03-17",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "18:02:12",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2527)",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "18:02:10",
+        "actionCode": "H37300"
+      },
+      {
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2527)",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "18:02:10",
+        "actionCode": "8000"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 831.",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "17:52:11",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H2527-2529)",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "17:52:10",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Wittman moved to suspend the rules and pass the bill, as amended.",
+        "actionDate": "2026-03-16",
+        "type": "Floor",
+        "actionTime": "17:52:07",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Placed on the Union Calendar, Calendar No. 234.",
+        "actionDate": "2025-09-15",
+        "type": "Calendars",
+        "actionCode": "H12410"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-278.",
+        "actionDate": "2025-09-15",
+        "type": "Committee",
+        "actionCode": "H12200"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-278.",
+        "actionDate": "2025-09-15",
+        "type": "Committee",
+        "actionCode": "5000"
+      },
+      {
+        "text": "Ordered to be Reported (Amended) by Unanimous Consent.",
+        "actionDate": "2025-07-15",
+        "type": "Committee",
+        "actionCode": "H19000"
+      },
+      {
+        "text": "Committee Consideration and Mark-up Session Held",
+        "actionDate": "2025-07-15",
+        "type": "Committee",
+        "actionCode": "H15001"
+      },
+      {
+        "text": "Referred to the House Committee on Natural Resources.",
+        "actionDate": "2025-01-31",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-01-31",
+        "type": "IntroReferral",
+        "actionCode": "Intro-H"
+      },
+      {
+        "text": "Introduced in House",
+        "actionDate": "2025-01-31",
+        "type": "IntroReferral",
+        "actionCode": "1000"
+      }
+    ],
     "committees": [],
     "policy_areas": [],
     "status": "Presented to President.",
     "votes": [],
     "introduced_date": "2025-01-31T00:00:00",
     "last_synced_at": "2026-12-23T10:57:37.099428+00:00"
+  },
+  {
+    "bill_number": "282",
+    "bill_type": "S",
+    "title": "Katahdin Woods and Waters National Monument Access Act",
+    "summary": "",
+    "sponsor_name": "",
+    "sponsor_party": "",
+    "sponsor_state": "",
+    "sponsor_district": "",
+    "cosponsors": [],
+    "latest_action": "Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent.",
+    "latest_action_date": "2026-12-22T00:00:00",
+    "actions": [
+      {
+        "text": "Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent.",
+        "actionDate": "2026-12-22",
+        "type": "ResolvingDifferences"
+      },
+      {
+        "text": "Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent.",
+        "actionDate": "2026-12-22",
+        "type": "NotUsed",
+        "actionCode": "20500"
+      },
+      {
+        "text": "Message on House action received in Senate and at desk: House amendment to Senate bill.",
+        "actionDate": "2026-12-22",
+        "type": "Floor"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2026-12-22",
+        "type": "Floor"
+      },
+      {
+        "text": "Motion to reconsider laid on the table Agreed to without objection.",
+        "actionDate": "2026-12-21",
+        "type": "Floor",
+        "actionTime": "12:28:48",
+        "actionCode": "H38310"
+      },
+      {
+        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H8138-8139)",
+        "actionDate": "2026-12-21",
+        "type": "Floor",
+        "actionTime": "12:28:47",
+        "actionCode": "H37300"
+      },
+      {
+        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H8138-8139)",
+        "actionDate": "2026-12-21",
+        "type": "Floor",
+        "actionTime": "12:28:47",
+        "actionCode": "8000"
+      },
+      {
+        "text": "DEBATE - The House proceeded with forty minutes of debate on S. 282.",
+        "actionDate": "2026-12-21",
+        "type": "Floor",
+        "actionTime": "12:16:22",
+        "actionCode": "H8D000"
+      },
+      {
+        "text": "Considered under suspension of the rules. (consideration: CR H8138-8140)",
+        "actionDate": "2026-12-21",
+        "type": "Floor",
+        "actionTime": "12:16:21",
+        "actionCode": "H30000"
+      },
+      {
+        "text": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
+        "actionDate": "2026-12-21",
+        "type": "Floor",
+        "actionTime": "12:16:06",
+        "actionCode": "H30300"
+      },
+      {
+        "text": "Placed on the Union Calendar, Calendar No. 821.",
+        "actionDate": "2026-12-21",
+        "type": "Calendars",
+        "actionCode": "H12410"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-941.",
+        "actionDate": "2026-12-21",
+        "type": "Committee",
+        "actionCode": "H12200"
+      },
+      {
+        "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-941.",
+        "actionDate": "2026-12-21",
+        "type": "Committee",
+        "actionCode": "5000"
+      },
+      {
+        "text": "Ordered to be Reported (Amended) by Unanimous Consent.",
+        "actionDate": "2026-11-18",
+        "type": "Committee",
+        "actionCode": "H19000"
+      },
+      {
+        "text": "Committee Consideration and Mark-up Session Held",
+        "actionDate": "2026-11-18",
+        "type": "Committee",
+        "actionCode": "H15001"
+      },
+      {
+        "text": "Subcommittee on Federal Lands Discharged",
+        "actionDate": "2026-11-18",
+        "type": "Committee",
+        "actionCode": "H25000"
+      },
+      {
+        "text": "Subcommittee Hearings Held",
+        "actionDate": "2026-02-10",
+        "type": "Committee",
+        "actionCode": "H21000"
+      },
+      {
+        "text": "Referred to the Subcommittee on Federal Lands.",
+        "actionDate": "2026-02-03",
+        "type": "Committee",
+        "actionCode": "H11000"
+      },
+      {
+        "text": "Referred to the House Committee on Natural Resources.",
+        "actionDate": "2026-02-02",
+        "type": "IntroReferral",
+        "actionCode": "H11100"
+      },
+      {
+        "text": "Held at the desk.",
+        "actionDate": "2025-06-23",
+        "type": "Floor",
+        "actionTime": "15:28:46",
+        "actionCode": "H15000"
+      },
+      {
+        "text": "Received in the House.",
+        "actionDate": "2025-06-23",
+        "type": "Floor",
+        "actionTime": "15:19:22",
+        "actionCode": "H14000"
+      },
+      {
+        "text": "Message on Senate action sent to the House.",
+        "actionDate": "2025-06-23",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed Senate without amendment by Voice Vote. (text: CR S3459)",
+        "actionDate": "2025-06-18",
+        "type": "Floor"
+      },
+      {
+        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
+        "actionDate": "2025-06-18",
+        "type": "Floor",
+        "actionCode": "17000"
+      },
+      {
+        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent. (consideration: CR S3458)",
+        "actionDate": "2025-06-18",
+        "type": "Discharge"
+      },
+      {
+        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
+        "actionDate": "2025-06-18",
+        "type": "Committee",
+        "actionCode": "14500"
+      },
+      {
+        "text": "Read twice and referred to the Committee on Energy and Natural Resources.",
+        "actionDate": "2025-01-28",
+        "type": "IntroReferral"
+      },
+      {
+        "text": "Introduced in Senate",
+        "actionDate": "2025-01-28",
+        "type": "IntroReferral",
+        "actionCode": "10000"
+      }
+    ],
+    "committees": [],
+    "policy_areas": [],
+    "status": "Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent.",
+    "votes": [],
+    "introduced_date": "2025-01-28T00:00:00",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
+    "published": "2025-01-28T00:00:00",
+    "source": "Congress.gov API",
+    "congress": 119,
+    "official_title": "A bill to provide greater regional access to the Katahdin Woods and Waters National Monument in the State of Maine, and for other purposes.",
+    "short_title": "Katahdin Woods and Waters National Monument Access Act",
+    "last_synced_at": "2026-12-23T18:11:54.130935+00:00"
   },
   {
     "bill_number": "8",
@@ -12187,181 +14109,6 @@
     "last_synced_at": "2026-12-22T09:32:03.587474+00:00",
     "official_title": "A bill to amend the Commodity Exchange Act to prohibit the listing of contracts relating to war, death, and similar activities.",
     "short_title": "DEATH BETS Act"
-  },
-  {
-    "bill_number": "282",
-    "bill_type": "S",
-    "title": "Katahdin Woods and Waters National Monument Access Act",
-    "summary": "",
-    "sponsor_name": "",
-    "sponsor_party": "",
-    "sponsor_state": "",
-    "sponsor_district": "",
-    "cosponsors": [],
-    "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-    "latest_action_date": "2026-12-21T00:00:00",
-    "actions": [
-      {
-        "text": "Motion to reconsider laid on the table Agreed to without objection.",
-        "actionDate": "2026-12-21",
-        "type": "Floor",
-        "actionTime": "12:28:48",
-        "actionCode": "H38310"
-      },
-      {
-        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H8138-8139)",
-        "actionDate": "2026-12-21",
-        "type": "Floor",
-        "actionTime": "12:28:47",
-        "actionCode": "H37300"
-      },
-      {
-        "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H8138-8139)",
-        "actionDate": "2026-12-21",
-        "type": "Floor",
-        "actionTime": "12:28:47",
-        "actionCode": "8000"
-      },
-      {
-        "text": "DEBATE - The House proceeded with forty minutes of debate on S. 282.",
-        "actionDate": "2026-12-21",
-        "type": "Floor",
-        "actionTime": "12:16:22",
-        "actionCode": "H8D000"
-      },
-      {
-        "text": "Considered under suspension of the rules. (consideration: CR H8138-8140)",
-        "actionDate": "2026-12-21",
-        "type": "Floor",
-        "actionTime": "12:16:21",
-        "actionCode": "H30000"
-      },
-      {
-        "text": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
-        "actionDate": "2026-12-21",
-        "type": "Floor",
-        "actionTime": "12:16:06",
-        "actionCode": "H30300"
-      },
-      {
-        "text": "Placed on the Union Calendar, Calendar No. 821.",
-        "actionDate": "2026-12-21",
-        "type": "Calendars",
-        "actionCode": "H12410"
-      },
-      {
-        "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-941.",
-        "actionDate": "2026-12-21",
-        "type": "Committee",
-        "actionCode": "H12200"
-      },
-      {
-        "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-941.",
-        "actionDate": "2026-12-21",
-        "type": "Committee",
-        "actionCode": "5000"
-      },
-      {
-        "text": "Ordered to be Reported (Amended) by Unanimous Consent.",
-        "actionDate": "2026-11-18",
-        "type": "Committee",
-        "actionCode": "H19000"
-      },
-      {
-        "text": "Committee Consideration and Mark-up Session Held",
-        "actionDate": "2026-11-18",
-        "type": "Committee",
-        "actionCode": "H15001"
-      },
-      {
-        "text": "Subcommittee on Federal Lands Discharged",
-        "actionDate": "2026-11-18",
-        "type": "Committee",
-        "actionCode": "H25000"
-      },
-      {
-        "text": "Subcommittee Hearings Held",
-        "actionDate": "2026-02-10",
-        "type": "Committee",
-        "actionCode": "H21000"
-      },
-      {
-        "text": "Referred to the Subcommittee on Federal Lands.",
-        "actionDate": "2026-02-03",
-        "type": "Committee",
-        "actionCode": "H11000"
-      },
-      {
-        "text": "Referred to the House Committee on Natural Resources.",
-        "actionDate": "2026-02-02",
-        "type": "IntroReferral",
-        "actionCode": "H11100"
-      },
-      {
-        "text": "Held at the desk.",
-        "actionDate": "2025-06-23",
-        "type": "Floor",
-        "actionTime": "15:28:46",
-        "actionCode": "H15000"
-      },
-      {
-        "text": "Received in the House.",
-        "actionDate": "2025-06-23",
-        "type": "Floor",
-        "actionTime": "15:19:22",
-        "actionCode": "H14000"
-      },
-      {
-        "text": "Message on Senate action sent to the House.",
-        "actionDate": "2025-06-23",
-        "type": "Floor"
-      },
-      {
-        "text": "Passed Senate without amendment by Voice Vote. (text: CR S3459)",
-        "actionDate": "2025-06-18",
-        "type": "Floor"
-      },
-      {
-        "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.",
-        "actionDate": "2025-06-18",
-        "type": "Floor",
-        "actionCode": "17000"
-      },
-      {
-        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent. (consideration: CR S3458)",
-        "actionDate": "2025-06-18",
-        "type": "Discharge"
-      },
-      {
-        "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.",
-        "actionDate": "2025-06-18",
-        "type": "Committee",
-        "actionCode": "14500"
-      },
-      {
-        "text": "Read twice and referred to the Committee on Energy and Natural Resources.",
-        "actionDate": "2025-01-28",
-        "type": "IntroReferral"
-      },
-      {
-        "text": "Introduced in Senate",
-        "actionDate": "2025-01-28",
-        "type": "IntroReferral",
-        "actionCode": "10000"
-      }
-    ],
-    "committees": [],
-    "policy_areas": [],
-    "status": "Motion to reconsider laid on the table Agreed to without objection.",
-    "votes": [],
-    "introduced_date": "2025-01-28T00:00:00",
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
-    "published": "2025-01-28T00:00:00",
-    "source": "Congress.gov API",
-    "congress": 119,
-    "official_title": "A bill to provide greater regional access to the Katahdin Woods and Waters National Monument in the State of Maine, and for other purposes.",
-    "short_title": "Katahdin Woods and Waters National Monument Access Act",
-    "last_synced_at": "2026-12-22T09:32:03.587474+00:00"
   },
   {
     "bill_number": "1514",
