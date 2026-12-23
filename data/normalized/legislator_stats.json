@@ -447,26 +447,26 @@
       "race_available": false
     },
     "WV": {
-      "total": 134,
+      "total": 133,
       "party": {
-        "Republican": 123,
-        "Democratic": 11
+        "Republican": 108,
+        "Democratic": 25
       },
       "gender": {
-        "Male": 118,
-        "Female": 16
+        "Male": 111,
+        "Female": 22
       },
       "chamber": {
-        "House": 100,
+        "House": 99,
         "Senate": 34
       },
       "age_buckets": {
-        "under_40": 16,
-        "40_59": 42,
-        "60_plus": 34,
-        "unknown": 42
+        "under_40": 12,
+        "40_59": 31,
+        "60_plus": 23,
+        "unknown": 67
       },
-      "average_age": 54.5,
+      "average_age": 53.9,
       "race_available": false
     }
   },
