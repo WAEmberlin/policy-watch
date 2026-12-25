@@ -58,26 +58,31 @@
       "race_available": false
     },
     "CT": {
-      "total": 187,
+      "total": 191,
       "party": {
-        "Democratic": 127,
+        "Democratic": 131,
         "Republican": 60
       },
       "gender": {
-        "Female": 67,
-        "Male": 120
+        "Female": 68,
+        "Male": 120,
+        "Unknown": 3
       },
       "chamber": {
-        "House": 151,
-        "Senate": 36
+        "Representative": 151,
+        "Senator": 36,
+        "Governor": 1,
+        "Secretary Of State": 1,
+        "Lt_Governor": 1,
+        "Attorney General": 1
       },
       "age_buckets": {
         "under_40": 11,
         "40_59": 37,
-        "60_plus": 33,
-        "unknown": 106
+        "60_plus": 34,
+        "unknown": 109
       },
-      "average_age": 55.3,
+      "average_age": 55.5,
       "race_available": false
     },
     "GA": {
@@ -104,26 +109,31 @@
       "race_available": false
     },
     "IA": {
-      "total": 148,
+      "total": 152,
       "party": {
         "Democratic": 50,
-        "Republican": 98
+        "Republican": 102
       },
       "gender": {
         "Male": 104,
-        "Female": 44
+        "Female": 45,
+        "Unknown": 3
       },
       "chamber": {
-        "House": 99,
-        "Senate": 49
+        "Representative": 99,
+        "Senator": 49,
+        "Attorney General": 1,
+        "Lt_Governor": 1,
+        "Governor": 1,
+        "Secretary Of State": 1
       },
       "age_buckets": {
         "under_40": 8,
         "40_59": 21,
-        "60_plus": 28,
-        "unknown": 91
+        "60_plus": 29,
+        "unknown": 94
       },
-      "average_age": 55.9,
+      "average_age": 56.1,
       "race_available": false
     },
     "KS": {
@@ -155,27 +165,31 @@
       "race_available": false
     },
     "KY": {
-      "total": 138,
+      "total": 141,
       "party": {
-        "Republican": 112,
-        "Democratic": 26
+        "Republican": 113,
+        "Democratic": 28
       },
       "gender": {
         "Male": 97,
         "Female": 40,
+        "Unknown": 3,
         "X": 1
       },
       "chamber": {
-        "Senate": 38,
-        "House": 100
+        "Senator": 38,
+        "Representative": 100,
+        "Governor": 1,
+        "Lt_Governor": 1,
+        "Attorney General": 1
       },
       "age_buckets": {
         "under_40": 11,
-        "40_59": 72,
+        "40_59": 73,
         "60_plus": 48,
-        "unknown": 7
+        "unknown": 9
       },
-      "average_age": 55.1,
+      "average_age": 55.0,
       "race_available": false
     },
     "MA": {
@@ -257,49 +271,57 @@
       "race_available": false
     },
     "MO": {
-      "total": 188,
+      "total": 191,
       "party": {
-        "Republican": 128,
+        "Republican": 131,
         "Democratic": 60
       },
       "gender": {
         "Male": 130,
         "Female": 57,
+        "Unknown": 3,
         "X": 1
       },
       "chamber": {
-        "Senate": 33,
-        "House": 155
+        "Senator": 33,
+        "Representative": 155,
+        "Attorney General": 1,
+        "Lt_Governor": 1,
+        "Governor": 1
       },
       "age_buckets": {
         "under_40": 4,
         "40_59": 19,
         "60_plus": 19,
-        "unknown": 146
+        "unknown": 149
       },
       "average_age": 55.8,
       "race_available": false
     },
     "NC": {
-      "total": 170,
+      "total": 173,
       "party": {
+        "Democratic": 70,
         "Republican": 101,
-        "Democratic": 67,
         "Independent": 2
       },
       "gender": {
-        "Male": 118,
-        "Female": 52
+        "Male": 119,
+        "Female": 53,
+        "Unknown": 1
       },
       "chamber": {
-        "House": 120,
-        "Senate": 50
+        "Representative": 120,
+        "Senator": 50,
+        "Attorney General": 1,
+        "Governor": 1,
+        "Lt_Governor": 1
       },
       "age_buckets": {
         "under_40": 6,
         "40_59": 26,
         "60_plus": 52,
-        "unknown": 86
+        "unknown": 89
       },
       "average_age": 63.5,
       "race_available": false
@@ -349,50 +371,59 @@
       "race_available": false
     },
     "TN": {
-      "total": 132,
+      "total": 134,
       "party": {
-        "Republican": 96,
+        "Republican": 98,
         "Democratic": 36
       },
       "gender": {
         "Male": 108,
-        "Female": 24
+        "Female": 24,
+        "Unknown": 2
       },
       "chamber": {
-        "Senate": 33,
-        "House": 99
+        "Senator": 33,
+        "Representative": 99,
+        "Governor": 1,
+        "Attorney General": 1
       },
       "age_buckets": {
         "under_40": 13,
         "40_59": 52,
-        "60_plus": 46,
-        "unknown": 21
+        "60_plus": 47,
+        "unknown": 22
       },
-      "average_age": 56.3,
+      "average_age": 56.4,
       "race_available": false
     },
     "TX": {
-      "total": 178,
+      "total": 182,
       "party": {
-        "Republican": 104,
+        "Republican": 108,
         "Democratic": 74
       },
       "gender": {
         "Male": 117,
-        "Female": 60,
-        "X": 1
+        "Female": 61,
+        "X": 1,
+        "Unknown": 3
       },
       "chamber": {
-        "House": 148,
-        "Senate": 30
+        "Representative": 146,
+        "Senator": 31,
+        "House": 1,
+        "Lt_Governor": 1,
+        "Governor": 1,
+        "Secretary Of State": 1,
+        "Attorney General": 1
       },
       "age_buckets": {
         "under_40": 6,
         "40_59": 74,
-        "60_plus": 60,
-        "unknown": 38
+        "60_plus": 61,
+        "unknown": 41
       },
-      "average_age": 57.6,
+      "average_age": 57.7,
       "race_available": false
     },
     "UT": {
@@ -424,49 +455,56 @@
       "race_available": false
     },
     "VA": {
-      "total": 140,
+      "total": 143,
       "party": {
-        "Democratic": 85,
+        "Democratic": 88,
         "Republican": 55
       },
       "gender": {
-        "Male": 83,
-        "Female": 57
+        "Male": 84,
+        "Female": 58,
+        "Unknown": 1
       },
       "chamber": {
-        "Senate": 40,
-        "House": 100
+        "Senator": 40,
+        "House": 100,
+        "Governor": 1,
+        "Lt_Governor": 1,
+        "Attorney General": 1
       },
       "age_buckets": {
         "under_40": 3,
         "40_59": 44,
-        "60_plus": 34,
-        "unknown": 59
+        "60_plus": 35,
+        "unknown": 61
       },
       "average_age": 57.2,
       "race_available": false
     },
     "WV": {
-      "total": 133,
+      "total": 135,
       "party": {
-        "Republican": 108,
+        "Republican": 110,
         "Democratic": 25
       },
       "gender": {
         "Male": 111,
-        "Female": 22
+        "Female": 22,
+        "Unknown": 2
       },
       "chamber": {
         "House": 99,
-        "Senate": 34
+        "Senator": 34,
+        "Attorney General": 1,
+        "Governor": 1
       },
       "age_buckets": {
         "under_40": 12,
-        "40_59": 31,
+        "40_59": 32,
         "60_plus": 23,
-        "unknown": 67
+        "unknown": 68
       },
-      "average_age": 53.9,
+      "average_age": 54.0,
       "race_available": false
     }
   },
