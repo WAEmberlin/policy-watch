@@ -1,9 +1,9 @@
 {
-  "week_start": "2026-12-13",
-  "week_end": "2026-12-20",
+  "week_start": "2026-12-20",
+  "week_end": "2026-12-27",
   "model": "phi-3:mini",
   "prompt_version": "v1",
-  "generated_at": "2026-12-20T11:31:28.682560+00:00",
+  "generated_at": "2026-12-27T12:33:34.483582+00:00",
   "jurisdictions": [
     {
       "name": "Kansas Legislature",
@@ -30,20 +30,35 @@
         {
           "title": "House of Representatives",
           "summary": [
-            "HR 6703 was message on senate action sent to the house. on 2026-12-18.",
-            "HR 2317 was senate agreed to the house amendment to senate amendment to h.r. 2317 by unanimous consent. on 2026-12-18.",
-            "HR 7273 was passed senate without amendment by unanimous consent. on 2026-12-18.",
-            "17 House of Representatives bills were presented to president.: HR 11270, HR 9327, HR 2247, HR 2785, HR 5682 and 12 more."
+            "HR 10334 was placed on the union calendar, calendar no. 828. on 2026-12-24.",
+            "HR 3164 was reported (amended) by the committee on ways and means. h. rept. 119-952, part i. on 2026-12-24.",
+            "HR 8875 was reported (amended) by the committee on ways and means. h. rept. 119-951, part i. on 2026-12-24.",
+            "HR 4993 was reported (amended) by the committee on ways and means. h. rept. 119-950, part i. on 2026-12-24.",
+            "HRES 1711 was referred to the house committee on foreign affairs. on 2026-12-24.",
+            "HR 11618 was referred to the house committee on the judiciary. on 2026-12-24.",
+            "2 House of Representatives bills were referred to the house committee on ways and means.: HR 11613, HR 11620.",
+            "HR 11619 was referred to the house committee on financial services. on 2026-12-24.",
+            "2 House of Representatives bills were referred to the house committee on veterans' affairs.: HR 11623, HR 11612.",
+            "HR 11615 was referred to the house committee on education and workforce. on 2026-12-24.",
+            "2 House of Representatives bills were referred to the house committee on energy and commerce.: HR 11614, HR 11616.",
+            "HR 11621 was referred to the house committee on natural resources. on 2026-12-24.",
+            "HR 11617 was referred to the house committee on transportation and infrastructure. on 2026-12-24.",
+            "HR 11622 was referred to the house permanent select committee on intelligence. on 2026-12-24.",
+            "3 House of Representatives bills were presented to president.: HR 2001, HR 6332, HR 2846."
           ],
-          "bill_count": 345
+          "bill_count": 142
         },
         {
           "title": "U.S. Senate",
           "summary": [
-            "2 U.S. Senate bills were message on senate action sent to the house.: S 1784, S 1924.",
-            "18 U.S. Senate bills were presented to president.: S 432, S 2437, S 3798, S 3219, S 2933 and 13 more."
+            "S 282 was senate agreed to the house amendment to s. 282, under the order of 12/19/26, by unanimous consent. on 2026-12-22.",
+            "10 U.S. Senate bills were presented to president.: S 3467, S 5691, S 4035, S 1514, S 277 and 5 more.",
+            "6 U.S. Senate bills were held at the desk.: S 8, S 1052, S 5780, S 4110, S 6085 and 1 more.",
+            "S 6088 was motion to reconsider laid on the table agreed to without objection. on 2026-12-21.",
+            "S 2440 was on motion to suspend the rules and pass the bill failed by the yeas and nays: (2/3 required): 159 - 173 (roll no. 381). on 2026-12-21.",
+            "S 4668 was message on senate action sent to the house. on 2026-12-21."
           ],
-          "bill_count": 236
+          "bill_count": 32
         }
       ]
     }
