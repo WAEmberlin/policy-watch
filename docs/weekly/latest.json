@@ -1,8 +1,8 @@
 {
-  "week_start": "2026-12-16T17:51:23.445577-06:00",
-  "week_end": "2026-12-23T17:51:23.445577-06:00",
+  "week_start": "2026-12-21T23:14:08.563857-06:00",
+  "week_end": "2026-12-28T23:14:08.563857-06:00",
   "item_counts": {
-    "federal": 399,
+    "federal": 23,
     "ks": 0,
     "co": 0,
     "az": 0,
@@ -11,17 +11,17 @@
     "ne": 0,
     "md": 0,
     "pa": 0,
-    "ma": 0,
+    "ma": 25,
     "wv": 0,
-    "tn": 0,
+    "tn": 1,
     "nc": 0,
-    "mo": 0,
-    "ia": 0,
+    "mo": 22,
+    "ia": 1,
     "ga": 0,
     "ky": 0,
     "tx": 0,
     "ct": 0,
-    "va": 0
+    "va": 4
   },
   "sections": [
     {
@@ -29,36 +29,35 @@
       "label": "Congress / Federal",
       "recap_lines": [
         "Congress / Federal:",
-        "HR 8770: Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026",
-        "   Presented to President.",
-        "HJRES 226: Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.",
-        "   Presented to President.",
-        "HJRES 227: Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.",
-        "   Presented to President.",
-        "   Plus 3 immigration, 43 healthcare, 16 education, 31 economic, 27 defense, 9 environmental, 23 technology, 18 tax, 14 infrastructure bills, and 208 others.",
-        "4 hearings scheduled."
+        "HR 9237: Take Care of America\u2019s Veterans Act",
+        "   Signed by President.",
+        "HR 8481: Kayleigh\u2019s Law Act of 2026",
+        "   Signed by President.",
+        "HR 10334: To require validation of electronic filing identification numbers used to electronically file tax returns and other documents.",
+        "   Placed on the Union Calendar, Calendar No. 828.",
+        "   Plus 2 immigration, 4 healthcare, 2 economic, 3 defense, 1 technology, 2 tax, 1 infrastructure bills, and 5 others."
       ],
-      "item_count": 399,
+      "item_count": 23,
       "veterans_highlight": {
-        "summary": "HR 255: To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer...; HR 6963: To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the \"Rodney...; HR 4288: To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the \"Corporal Patrick D.; plus 29 more",
+        "summary": "HR 9237: Take Care of America\u2019s Veterans Act; HR 11623: To direct the Secretary of Veterans Affairs to establish a pilot program to provide appropriate emergency backup power equipment...; HR 11612: To direct the Secretary of Veterans Affairs to establish and maintain national, evidence-based clinical standards for...",
         "items": [
           {
             "type": "bill",
-            "title": "HR 255: To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer...",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/255"
+            "title": "HR 9237: Take Care of America\u2019s Veterans Act",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/9237"
           },
           {
             "type": "bill",
-            "title": "HR 6963: To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the \"Rodney...",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/6963"
+            "title": "HR 11623: To direct the Secretary of Veterans Affairs to establish a pilot program to provide appropriate emergency backup power equipment...",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11623"
           },
           {
             "type": "bill",
-            "title": "HR 4288: To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the \"Corporal Patrick D.",
-            "url": "https://www.congress.gov/bill/119th-congress/house-bill/4288"
+            "title": "HR 11612: To direct the Secretary of Veterans Affairs to establish and maintain national, evidence-based clinical standards for...",
+            "url": "https://www.congress.gov/bill/119th-congress/house-bill/11612"
           }
         ],
-        "total_matches": 32
+        "total_matches": 3
       }
     },
     {
@@ -129,9 +128,10 @@
       "id": "ma",
       "label": "Massachusetts",
       "recap_lines": [
-        "Massachusetts: No new activity this week."
+        "Massachusetts:",
+        "   1 committee actions, 2 votes."
       ],
-      "item_count": 0
+      "item_count": 25
     },
     {
       "id": "wv",
@@ -145,9 +145,21 @@
       "id": "tn",
       "label": "Tennessee",
       "recap_lines": [
-        "Tennessee: No new activity this week."
+        "Tennessee:",
+        "   1 bills introduced."
       ],
-      "item_count": 0
+      "item_count": 1,
+      "veterans_highlight": {
+        "summary": "HB 52: Taxes, Real Property - As introduced, increases from $175,000 to $350,000 the amount of reimbursement paid on a property that...",
+        "items": [
+          {
+            "type": "bill",
+            "title": "HB 52: Taxes, Real Property - As introduced, increases from $175,000 to $350,000 the amount of reimbursement paid on a property that...",
+            "url": "https://capitol.tn.gov/Bills/115/Bill/HB0052.pdf"
+          }
+        ],
+        "total_matches": 1
+      }
     },
     {
       "id": "nc",
@@ -161,17 +173,19 @@
       "id": "mo",
       "label": "Missouri",
       "recap_lines": [
-        "Missouri: No new activity this week."
+        "Missouri:",
+        "   22 bills introduced."
       ],
-      "item_count": 0
+      "item_count": 22
     },
     {
       "id": "ia",
       "label": "Iowa",
       "recap_lines": [
-        "Iowa: No new activity this week."
+        "Iowa:",
+        "   1 bills updated."
       ],
-      "item_count": 0
+      "item_count": 1
     },
     {
       "id": "ga",
@@ -209,13 +223,30 @@
       "id": "va",
       "label": "Virginia",
       "recap_lines": [
-        "Virginia: No new activity this week."
+        "Virginia:",
+        "   4 committee actions."
       ],
-      "item_count": 0
+      "item_count": 4,
+      "veterans_highlight": {
+        "summary": "HB 1564: Real property tax exemption; surviving spouses of members of the armed forces who died in the line of duty.; HJ 323: Study; Department of Energy; feasibility of utilizing state-owned military installations for advanced nuclear energy development;...",
+        "items": [
+          {
+            "type": "bill",
+            "title": "HB 1564: Real property tax exemption; surviving spouses of members of the armed forces who died in the line of duty.",
+            "url": "https://lis.blob.core.windows.net/files/1232529.HTML"
+          },
+          {
+            "type": "bill",
+            "title": "HJ 323: Study; Department of Energy; feasibility of utilizing state-owned military installations for advanced nuclear energy development;...",
+            "url": "https://lis.blob.core.windows.net/files/1232523.HTML"
+          }
+        ],
+        "total_matches": 2
+      }
     }
   ],
-  "script": "PolicyWatch weekly overview for December 16 through December 23, 2026.\n\nCongress / Federal:\nHR 8770: Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026\nVeterans & Military highlight: HR 255: To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer...; HR 6963: To designate the community-based outpatient clinic of the Department....\n   Presented to President.\nHJRES 226: Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.\n   Presented to President.\nHJRES 227: Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.\n   Presented to President.\n   Plus 3 immigration, 43 healthcare, 16 education, 31 economic, 27 defense, 9 environmental, 23 technology, 18 tax, 14 infrastructure bills, and 208 others.\n4 hearings scheduled.\n\nKansas: No new activity this week.\n\nColorado: No new activity this week.\n\nArizona: No new activity this week.\n\nUtah: No new activity this week.\n\nMaine: No new activity this week.\n\nNebraska: No new activity this week.\n\nMaryland: No new activity this week.\n\nPennsylvania: No new activity this week.\n\nMassachusetts: No new activity this week.\n\nWest Virginia: No new activity this week.\n\nTennessee: No new activity this week.\n\nNorth Carolina: No new activity this week.\n\nMissouri: No new activity this week.\n\nIowa: No new activity this week.\n\nGeorgia: No new activity this week.\n\nKentucky: No new activity this week.\n\nTexas: No new activity this week.\n\nConnecticut: No new activity this week.\n\nVirginia: No new activity this week.\n\nExplore full details at PolicyWatch.",
-  "generated_at": "2026-12-23T17:51:23.445577-06:00",
+  "script": "PolicyWatch weekly overview for December 21 through December 28, 2026.\n\nCongress / Federal:\nHR 9237: Take Care of America\u2019s Veterans Act\nVeterans & Military highlight: HR 9237: Take Care of America\u2019s Veterans Act; HR 11623: To direct the Secretary of Veterans Affairs to establish a pilot program to provide appropriate emergency backup power equipment...; HR 11612: To direct the....\n   Signed by President.\nHR 8481: Kayleigh\u2019s Law Act of 2026\n   Signed by President.\nHR 10334: To require validation of electronic filing identification numbers used to electronically file tax returns and other documents.\n   Placed on the Union Calendar, Calendar No. 828.\n   Plus 2 immigration, 4 healthcare, 2 economic, 3 defense, 1 technology, 2 tax, 1 infrastructure bills, and 5 others.\n\nKansas: No new activity this week.\n\nColorado: No new activity this week.\n\nArizona: No new activity this week.\n\nUtah: No new activity this week.\n\nMaine: No new activity this week.\n\nNebraska: No new activity this week.\n\nMaryland: No new activity this week.\n\nPennsylvania: No new activity this week.\n\nMassachusetts:\n   1 committee actions, 2 votes.\n\nWest Virginia: No new activity this week.\n\nTennessee:\n   1 bills introduced.\nVeterans & Military highlight: HB 52: Taxes, Real Property - As introduced, increases from $175,000 to $350,000 the amount of reimbursement paid on a property that....\n\nNorth Carolina: No new activity this week.\n\nMissouri:\n   22 bills introduced.\n\nIowa:\n   1 bills updated.\n\nGeorgia: No new activity this week.\n\nKentucky: No new activity this week.\n\nTexas: No new activity this week.\n\nConnecticut: No new activity this week.\n\nVirginia:\n   4 committee actions.\nVeterans & Military highlight: HB 1564: Real property tax exemption; surviving spouses of members of the armed forces who died in the line of duty.; HJ 323: Study; Department of Energy; feasibility of utilizing state-owned military installations for....\n\nExplore full details at PolicyWatch.",
+  "generated_at": "2026-12-28T23:14:08.563857-06:00",
   "audio_available": false,
   "audio_file": null
 }

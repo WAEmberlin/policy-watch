@@ -13,6 +13,18 @@
     "latest_action_date": "2026-12-28T00:00:00",
     "actions": [
       {
+        "text": "Signed by President.",
+        "actionDate": "2026-12-28",
+        "type": "President",
+        "actionCode": "E30000"
+      },
+      {
+        "text": "Signed by President.",
+        "actionDate": "2026-12-28",
+        "type": "BecameLaw",
+        "actionCode": "36000"
+      },
+      {
         "text": "Presented to President.",
         "actionDate": "2026-12-21",
         "type": "Floor",
@@ -313,6 +325,18 @@
     "latest_action_date": "2026-12-28T00:00:00",
     "actions": [
       {
+        "text": "Signed by President.",
+        "actionDate": "2026-12-28",
+        "type": "President",
+        "actionCode": "E30000"
+      },
+      {
+        "text": "Signed by President.",
+        "actionDate": "2026-12-28",
+        "type": "BecameLaw",
+        "actionCode": "36000"
+      },
+      {
         "text": "Presented to President.",
         "actionDate": "2026-12-21",
         "type": "Floor",
@@ -330,7 +354,7 @@
         "type": "Floor"
       },
       {
-        "text": "Passed Senate without amendment by Voice Vote.",
+        "text": "Passed Senate without amendment by Voice Vote. (consideration: CR S6727-6728)",
         "actionDate": "2026-12-18",
         "type": "Floor"
       },
@@ -1880,6 +1904,18 @@
     "latest_action_date": "2026-12-23T00:00:00",
     "actions": [
       {
+        "text": "Signed by President.",
+        "actionDate": "2026-12-23",
+        "type": "President",
+        "actionCode": "E30000"
+      },
+      {
+        "text": "Signed by President.",
+        "actionDate": "2026-12-23",
+        "type": "BecameLaw",
+        "actionCode": "36000"
+      },
+      {
         "text": "Presented to President.",
         "actionDate": "2026-12-18",
         "type": "Floor",
@@ -1928,7 +1964,7 @@
         ]
       },
       {
-        "text": "Considered by Senate (Message from the House considered).",
+        "text": "Considered by Senate. (consideration: CR S6701-6702)",
         "actionDate": "2026-12-18",
         "type": "Floor"
       },
@@ -1953,7 +1989,7 @@
         ]
       },
       {
-        "text": "Considered by Senate (Message from the House considered). (consideration: CR S6637)",
+        "text": "Considered by Senate. (consideration: CR S6637)",
         "actionDate": "2026-12-17",
         "type": "Floor"
       },
