@@ -15955,5 +15955,40 @@
       "house": [],
       "senate": []
     }
+  },
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "generated_at": "2026-12-29T07:57:44.146980+00:00",
+    "model": "phi-3:mini",
+    "prompt_version": "v1",
+    "summary": "On 2026-12-28, a total of 2 bills were signed by President in the U.S. Congress: The Take Care of America\u2019s Veterans Act (HR 9237) and Kayleigh\u2019s Law Act of 2026 (HR 8481). No bills were signed by President in the Kansas Legislature on this date.\n\n\nIn the U.S. House of Representatives, the Take Care of America\u2019s Veterans Act was signed by President, aiming to improve veterans' healthcare and benefits. Simultaneously, the Kayleigh\u2019s Law Act of 2026 was also signed into law. This act seeks to address the issue of missing and abducted veterans by mandating more rigorous tracking and reporting.\n\n\nThe Kansas Senate did not sign any bills on this date.\n\n\nPlease note that the information above is based on the provided data and that there were no legislative actions in the Kansas Legislature on 2026-12-28.",
+    "counts": {
+      "total": 2,
+      "kansas_house": 0,
+      "kansas_senate": 0,
+      "congress_house": 2,
+      "congress_senate": 0
+    },
+    "kansas": {
+      "house": [],
+      "senate": []
+    },
+    "congress": {
+      "house": [
+        {
+          "bill": "HR 9237",
+          "short_title": "Take Care of America\u2019s Veterans Act",
+          "action": "Signed by President.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/9237"
+        },
+        {
+          "bill": "HR 8481",
+          "short_title": "Kayleigh\u2019s Law Act of 2026",
+          "action": "Signed by President.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/8481"
+        }
+      ],
+      "senate": []
+    }
   }
 }
