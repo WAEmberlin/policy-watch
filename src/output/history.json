@@ -114,6 +114,25 @@
     "action_type": "scheduled"
   },
   {
+    "id": "ut-rss:SSTEDU:2027-02-05T15:00:00+00:00:49a31e693f04",
+    "title": "Senate Education Committee — 2/5/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=SSTEDU",
+    "published": "2027-02-05T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "Senate Education Committee",
+    "location": "210 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
     "id": "ut-rss:HSTTRA:2027-02-04T16:00:00+00:00:080518523912",
     "title": "House Transportation Committee — 2/4/2027",
     "summary": "AGENDA",
@@ -126,6 +145,25 @@
     "feed": "utah_committee_rss",
     "committee": "House Transportation Committee",
     "location": "445 State Capitol",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:HSTNAE:2027-02-04T16:00:00+00:00:48df2ee295fd",
+    "title": "House Natural Resources, Agriculture, and Environment Committee — 2/4/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTNAE",
+    "published": "2027-02-04T16:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Natural Resources, Agriculture, and Environment Committee",
+    "location": "120 Senate Building",
     "agenda_items": [
       "AGENDA"
     ],
@@ -183,6 +221,44 @@
     "feed": "utah_committee_rss",
     "committee": "Senate Revenue and Taxation Committee",
     "location": "210 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:HSTJUD:2027-02-04T15:00:00+00:00:e05ac46353d2",
+    "title": "House Judiciary Committee — 2/4/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTJUD",
+    "published": "2027-02-04T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Judiciary Committee",
+    "location": "110 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:SSTGOP:2027-02-04T15:00:00+00:00:971e9a0cf29c",
+    "title": "Senate Government Operations and Political Subdivisions Committee — 2/4/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=SSTGOP",
+    "published": "2027-02-04T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "Senate Government Operations and Political Subdivisions Committee",
+    "location": "220 Senate Building",
     "agenda_items": [
       "AGENDA"
     ],
@@ -304,6 +380,329 @@
     "action_type": "scheduled"
   },
   {
+    "id": "ut-rss:HSTBUS:2027-02-03T15:00:00+00:00:46bac4c99fef",
+    "title": "House Business, Labor, and Commerce Committee — 2/3/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTBUS",
+    "published": "2027-02-03T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Business, Labor, and Commerce Committee",
+    "location": "445 State Capitol",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:HSTPOL:2027-02-02T16:00:00+00:00:c118734fd07e",
+    "title": "House Political Subdivisions Committee — 2/2/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTPOL",
+    "published": "2027-02-02T16:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Political Subdivisions Committee",
+    "location": "120 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:HSTREV:2027-02-02T16:00:00+00:00:a0929565bc2b",
+    "title": "House Revenue and Taxation Committee — 2/2/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTREV",
+    "published": "2027-02-02T16:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Revenue and Taxation Committee",
+    "location": "445 State Capitol",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:HSTGOC:2027-02-02T15:00:00+00:00:c95078e1e20d",
+    "title": "House Government Operations Committee — 2/2/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTGOC",
+    "published": "2027-02-02T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Government Operations Committee",
+    "location": "30 House Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:HSTPUT:2027-02-02T15:00:00+00:00:0923070bf82e",
+    "title": "House Public Utilities and Energy Committee — 2/2/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTPUT",
+    "published": "2027-02-02T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Public Utilities and Energy Committee",
+    "location": "110 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:SSTBUS:2027-02-02T15:00:00+00:00:7fc39ccb6c11",
+    "title": "Senate Business and Labor Committee — 2/2/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=SSTBUS",
+    "published": "2027-02-02T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "Senate Business and Labor Committee",
+    "location": "220 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:SSTHHS:2027-02-02T15:00:00+00:00:156582f82bad",
+    "title": "Senate Health and Human Services Committee — 2/2/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=SSTHHS",
+    "published": "2027-02-02T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "Senate Health and Human Services Committee",
+    "location": "215 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:HSTLAW:2027-02-01T15:00:00+00:00:70290b6b8b20",
+    "title": "House Law Enforcement and Criminal Justice Committee — 2/1/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTLAW",
+    "published": "2027-02-01T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Law Enforcement and Criminal Justice Committee",
+    "location": "30 House Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:HSTTRA:2027-02-01T15:00:00+00:00:8ba09e9e3441",
+    "title": "House Transportation Committee — 2/1/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTTRA",
+    "published": "2027-02-01T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Transportation Committee",
+    "location": "445 State Capitol",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:SSTEDW:2027-02-01T15:00:00+00:00:ee99c65b26df",
+    "title": "Senate Economic Development and Workforce Services Committee — 2/1/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=SSTEDW",
+    "published": "2027-02-01T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "Senate Economic Development and Workforce Services Committee",
+    "location": "215 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:SSTREV:2027-02-01T15:00:00+00:00:9363090d91e9",
+    "title": "Senate Revenue and Taxation Committee — 2/1/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=SSTREV",
+    "published": "2027-02-01T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "Senate Revenue and Taxation Committee",
+    "location": "210 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:HSTEDW:2027-01-29T15:00:00+00:00:70db5a2605ec",
+    "title": "House Economic Development and Workforce Services Committee — 1/29/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTEDW",
+    "published": "2027-01-29T15:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Economic Development and Workforce Services Committee",
+    "location": "110 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:HSTEDU:2027-01-29T14:00:00+00:00:c08e48d922ca",
+    "title": "House Education Committee — 1/29/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTEDU",
+    "published": "2027-01-29T14:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Education Committee",
+    "location": "120 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:HSTHHS:2027-01-29T14:00:00+00:00:8e8ebc367658",
+    "title": "House Health and Human Services Committee — 1/29/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=HSTHHS",
+    "published": "2027-01-29T14:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Health and Human Services Committee",
+    "location": "30 House Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:SSTJLC:2027-01-29T14:00:00+00:00:96e58d29f08a",
+    "title": "Senate Judiciary, Law Enforcement, and Criminal Justice Committee — 1/29/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=SSTJLC",
+    "published": "2027-01-29T14:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "Senate Judiciary, Law Enforcement, and Criminal Justice Committee",
+    "location": "210 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:SSTNAE:2027-01-29T14:00:00+00:00:04319e8588e2",
+    "title": "Senate Natural Resources, Agriculture, and Environment Committee — 1/29/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=SSTNAE",
+    "published": "2027-01-29T14:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "Senate Natural Resources, Agriculture, and Environment Committee",
+    "location": "215 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:SSTTPT:2027-01-29T14:00:00+00:00:15144c241132",
+    "title": "Senate Transportation, Public Utilities, Energy, and Technology Committee — 1/29/2027",
+    "summary": "AGENDA",
+    "link": "http://le.utah.gov/committee/committee.jsp?year=2027&com=SSTTPT",
+    "published": "2027-01-29T14:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "Senate Transportation, Public Utilities, Energy, and Technology Committee",
+    "location": "220 Senate Building",
+    "agenda_items": [
+      "AGENDA"
+    ],
+    "latest_action": "AGENDA",
+    "action_type": "scheduled"
+  },
+  {
     "id": "ut-rss:SSTEDU:2027-01-25T14:00:00+00:00:ee6e7d450c8c",
     "title": "Senate Education Committee — 1/25/2027",
     "summary": "AGENDA",
@@ -340,6 +739,50 @@
     ],
     "latest_action": "AGENDA",
     "action_type": "scheduled"
+  },
+  {
+    "id": "ut-rss:SPEAUD:2027-01-13T13:30:00+00:00:6d49f96fbae4",
+    "title": "Legislative Audit Subcommittee — 1/13/2027",
+    "summary": "Committee meeting scheduled",
+    "link": "http://le.utah.gov/Interim/2027/html/00000001.htm",
+    "published": "2027-01-13T13:30:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "Legislative Audit Subcommittee",
+    "location": "445 State Capitol",
+    "agenda_items": [],
+    "latest_action": "Committee meeting scheduled",
+    "action_type": "scheduled",
+    "notice_date": "Wednesday, January 13, 2027",
+    "notice_time": "1:30 p.m.",
+    "notice_place": "Room 445 State Capitol",
+    "livestream_url": "https://le.utah.gov/committee/committee.jsp?year=2027&com=SPEAUD",
+    "stream_url": "https://le.utah.gov/committee/committee.jsp?year=2027&com=SPEAUD"
+  },
+  {
+    "id": "ut-rss::2027-01-05T14:00:00+00:00:747aae2f1ca6",
+    "title": "House Legislative Expenses Oversight Committee — 1/5/2027",
+    "summary": "Committee meeting scheduled",
+    "link": "http://le.utah.gov/Interim/2027/html/00000004.htm",
+    "published": "2027-01-05T14:00:00+00:00",
+    "source": "State (Utah)",
+    "category": "Committee",
+    "type": "state_hearing",
+    "state": "UT",
+    "feed": "utah_committee_rss",
+    "committee": "House Legislative Expenses Oversight Committee",
+    "location": "450 State Capitol",
+    "agenda_items": [],
+    "latest_action": "Committee meeting scheduled",
+    "action_type": "scheduled",
+    "notice_date": "Tuesday, January 5, 2027",
+    "notice_time": "2:00 p.m.",
+    "notice_place": "Room 450 State Capitol",
+    "livestream_url": "https://le.utah.gov/committee/committee.jsp?year=2027&com=SPEHEO",
+    "stream_url": "https://le.utah.gov/committee/committee.jsp?year=2027&com=SPEHEO"
   },
   {
     "title": "Congress.gov Notifications Congress.gov Enhancements for December of 2026, Part 2",
@@ -5238,7 +5681,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:22.373583+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:25.641587+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/206b46c8854bb6a9cfe25f5c7fb25f61",
@@ -7835,7 +8278,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:39.467860+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:40.990776+00:00"
   },
   {
     "title": "Congress.gov Notifications Congress.gov Enhancements for April of 2026",
@@ -8532,7 +8975,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:24.995504+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:27.715809+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/conference/conf_committee_20260327131339",
@@ -10084,7 +10527,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:28.953236+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:30.823932+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/99809b64d546e3f20c2b5d9bdb49a847",
@@ -12670,7 +13113,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:28.953236+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:30.823932+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/conference/conf_committee_20260325003735",
@@ -20032,7 +20475,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:12.766030+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:17.269013+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/conference/conf_committee_20260224202003",
@@ -20680,7 +21123,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:21.052018+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:24.598133+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/conference/conf_committee_20250411153714",
@@ -28028,7 +28471,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:15.647510+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:19.394596+00:00"
   },
   {
     "title": "Congress.gov Notifications Register Now to Attend the Congressional Data Task Force Meeting on March 26, 2026",
@@ -30830,7 +31273,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:47.357245+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:48.594118+00:00"
   },
   {
     "id": "https://example.com/li/conference/conf_committee_20260319213455",
@@ -33613,7 +34056,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:34.217525+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:36.303681+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/3f8a06c875bf773ee7689c2e304786fd",
@@ -35050,7 +35493,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:32.914148+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:33.911413+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/e41c14ac6362fd843cd0b2037dc3d80b",
@@ -36079,7 +36522,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:12.766030+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:17.269013+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/b5629b40d68916d1e045ad32a79e2f7b",
@@ -37933,7 +38376,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:16.977594+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:20.427539+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/9ef67d6346c1cfaaeb7974a15b93d329",
@@ -37974,7 +38417,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:43.351565+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:44.776135+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/5cd93c40410a854b93d27d06219e0d71",
@@ -38015,7 +38458,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:38.180946+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:39.435540+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/59e3f173af5cd1f5bb9b9748c7196e58",
@@ -38227,7 +38670,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:44.660457+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:46.192055+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/cb7ce43961ee74953dccec71da6711b6",
@@ -38540,7 +38983,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:31.608456+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:32.912743+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/11188a9512885b8c55b177ccc70318ca",
@@ -38595,7 +39038,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:35.541030+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:37.381293+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/a67d4a7658b588f0eba869a2d6adb3a7",
@@ -39131,7 +39574,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:49.917072+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:51.086806+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/dfb28122b791ca3745aa6fcb39b318fe",
@@ -39330,7 +39773,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:24.995504+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:27.715809+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/6b3bca840509a450d9d7c47f191e8762",
@@ -40001,7 +40444,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:48.623116+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:49.605198+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/5b5df0b1001609a91492abebf3efa15c",
@@ -40897,7 +41340,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:26.316403+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:28.777771+00:00"
   },
   {
     "id": "ut-rss:APPECD:2026-02-06T08:00:00+00:00:9a81e19ca00b",
@@ -44059,7 +44502,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:42.074290+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:43.225499+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/081cadb690d706b68be2db4c31acc848",
@@ -49908,7 +50351,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:40.780515+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:41.999261+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/db39b39a4ea8689dcd768dcf0a656c31",
@@ -53539,7 +53982,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:36.850302+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:38.396025+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/21805a550a1d4e196147278e04d9f128",
@@ -54246,7 +54689,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:27.632847+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:29.782787+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/4391ec3f7b321327099496f7f7c87fb3",
@@ -56064,7 +56507,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:45.963223+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:47.418191+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/97743449a7730e34fdce198e6ca7324e",
@@ -56105,7 +56548,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:18.316396+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:22.363667+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/3689305fe7a0bfe7f6de20eb3fbf612e",
@@ -56146,7 +56589,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:30.276081+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:31.867923+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/2de44928e977769561df896b1b556b36",
@@ -56823,7 +57266,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:21.052018+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:24.598133+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/5bf44c54dd24230cbb61f1327fc61ba8",
@@ -61128,7 +61571,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:23.705158+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:26.671687+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/e9e04871f9b954e428e77831f7b5ac9c",
@@ -62662,7 +63105,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:12.766030+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:17.269013+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/1fb3144e72852f120a68ead1c307ead8",
@@ -63428,7 +63871,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:19.729938+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:23.405272+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/b01f431d6843b8c09dc58b8a4af67fc6",
@@ -64001,7 +64444,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:49.802975+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:41.774072+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/a089b9bb1d583fc7c540c0def59cb022",
@@ -64040,7 +64483,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:48.463972+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:40.770508+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/000ad423fd10d2fd257f2b928a7e0da4",
@@ -64063,7 +64506,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:47.164584+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:39.758908+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/9df10faf0cc3972c862fd48c9cb13f45",
@@ -64116,7 +64559,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:45.844480+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:38.699718+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/31d95b944abc16e224071903b5510d7c",
@@ -64139,7 +64582,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:44.547442+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:37.648428+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/b37a19dbbfe33930f6383a32ff3b2288",
@@ -64162,7 +64605,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:43.261636+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:36.648938+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/d68d0e8fdf7e9035e601d503681c420b",
@@ -64201,7 +64644,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:41.981443+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:35.633477+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/54c2f2125dbb679494c29bd8550bdc50",
@@ -64224,7 +64667,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:40.700334+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:34.551122+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/749b571c7d8bc5a53be511f5dac11c9c",
@@ -65109,7 +65552,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:39.415842+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:33.556485+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/394b7fe5a5e06b5f6b5d9a17bd28efca",
@@ -65132,7 +65575,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:38.050989+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:32.155195+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/2ab4f8a219521450df5e02012b088dc2",
@@ -65277,7 +65720,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:14.083520+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:18.316450+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/15150ed96615a572b0f9cc7db7c6d6ce",
@@ -65496,7 +65939,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:36.772669+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:31.126245+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/8f25227727c69d5374ae7cbe6ae68a22",
@@ -65519,7 +65962,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:35.485795+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:30.101812+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/685f242e2682fc6674e2066326bd8898",
@@ -65542,7 +65985,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:34.248734+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:28.989312+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/afc9d37726e072a80aa8b8fc002b10c2",
@@ -65565,7 +66008,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:32.894929+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:27.989075+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/fa38095d686b8c9f6d3377aa7ee6925c",
@@ -65618,7 +66061,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:31.623931+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:26.982635+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/fd246e27fa9cb975e0fc3f32e714bce9",
@@ -65641,7 +66084,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:30.319996+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:25.645325+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/910390f53c8ace88eef9211af39d6649",
@@ -65680,7 +66123,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:29.066462+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:24.658571+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/7531ea0c80c876238c5e826118a81910",
@@ -65789,7 +66232,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:27.736339+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:23.616926+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/051846b8b6f4d45d36fcc5469c093d72",
@@ -65908,7 +66351,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:26.410347+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:22.516060+00:00"
   },
   {
     "title": "Army Veteran opens his heart",
@@ -66037,7 +66480,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:21.052018+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:24.598133+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/a26af0b156b05bf136431bf297ac3d68",
@@ -66275,7 +66718,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:25.097084+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:21.495998+00:00"
   },
   {
     "title": "Eastern Oklahoma provides flu shots at Tulsa State Fair",
@@ -66562,7 +67005,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:23.791832+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:20.433829+00:00"
   },
   {
     "title": "Live Whole Health #300: Cloud Hands practice tai chi",
@@ -67356,7 +67799,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:22.472920+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:19.377148+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/f2ab2e6cbf8a253a3b5d2cc0bad19ea2",
@@ -67387,7 +67830,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:21.194731+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:18.335741+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/d1fb8679ae2e11a3f1192a8ccd004dbf",
@@ -67418,7 +67861,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:19.890606+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:17.331995+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/6879b0c170ad8f9a9b2b1c255d97ca14",
@@ -67441,7 +67884,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:18.637843+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:16.309503+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/39163f6b9d1265e37d22bd15b41fa1e0",
@@ -67464,7 +67907,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:17.344577+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:15.314646+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/4f15a242246429d8433963ec11343bab",
@@ -67495,7 +67938,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:16.083011+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:14.304790+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/3ff8d9ee96b72a00c272700537ac0b18",
@@ -67534,7 +67977,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:14.796315+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:13.273491+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/48765976d3db6c11d2ec5bf794446ad2",
@@ -67718,7 +68161,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:13.516064+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:12.244554+00:00"
   },
   {
     "title": "Artificial intelligence increases efficiency and quality",
@@ -67801,7 +68244,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:12.258128+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:11.232808+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/c8fd61ba2dbd9ed445c9171095328706",
@@ -67824,7 +68267,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:10.742447+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:10.214484+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/0f7219fbd2a728e34a34bce6dd060c63",
@@ -67847,7 +68290,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:09.427193+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:09.111645+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/81744dccfedbd7a5ac07a25668001aa8",
@@ -67928,7 +68371,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:08.167270+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:08.111951+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/e42c48e61131f16962a8da2a7fa177f6",
@@ -68130,7 +68573,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:06.815195+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:07.027601+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/998326b5d0796cc18472c2d24228d286",
@@ -68153,7 +68596,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:05.475985+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:05.990485+00:00"
   },
   {
     "title": "Veterans find support within Innerworld",
@@ -68183,7 +68626,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:04.201842+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:04.984095+00:00"
   },
   {
     "title": "Cheyenne VA approves first medical foster home in its service area",
@@ -68545,7 +68988,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:02.922179+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:03.981512+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/6bde2ac80b77b64cd42e9beae0299c7f",
@@ -68568,7 +69011,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:01.594299+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:02.927445+00:00"
   },
   {
     "title": "New heart procedure brings hope for Veterans",
@@ -68691,7 +69134,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:09:00.281325+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:01.925109+00:00"
   },
   {
     "title": "Matters of the heart: A pharmacogenomics (PGx) success story",
@@ -71701,7 +72144,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:58.923646+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:43:00.840515+00:00"
   },
   {
     "title": "How do I know if prostate cancer screening is right for me?",
@@ -71752,7 +72195,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:57.658310+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:59.624479+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/f143a2c482af29800fbe097928af116c",
@@ -71837,7 +72280,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:56.341577+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:57.093812+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/f2c182aca2a576047b18b42e3ac80193",
@@ -71918,7 +72361,7 @@
         }
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:55.032759+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:55.981494+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/8910ec9049e3b8c1d6dd0cd65342e09e",
@@ -72142,7 +72585,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:53.718997+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:54.737952+00:00"
   },
   {
     "title": "Congress.gov Notifications Congress.gov Enhancements for November of 2025",
@@ -72172,7 +72615,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:52.408219+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:53.634293+00:00"
   },
   {
     "id": "https://kslegislature.gov/li/data/feeds/rss/events/81a5fde000e929a70fd0b00c518f7c83",
@@ -72195,7 +72638,7 @@
         "role": "primary"
       }
     ],
-    "ks_api_enriched_at": "2026-12-31T07:08:51.149865+00:00"
+    "ks_api_enriched_at": "2027-01-01T11:42:52.539553+00:00"
   },
   {
     "title": "Congress.gov Notifications. Congress.gov Enhancements for August of 2025",
